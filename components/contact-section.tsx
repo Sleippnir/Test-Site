@@ -9,19 +9,19 @@ export function ContactSection() {
     {
       icon: Mail,
       label: "Email",
-      value: "sarah.johnson@email.com",
-      href: "mailto:sarah.johnson@email.com",
+      value: "pantalone.marco@gmail.com",
+      href: "mailto:pantalone.marco@gmail.com",
     },
     {
       icon: Phone,
       label: "Phone",
-      value: "+1 (555) 123-4567",
-      href: "tel:+15551234567",
+      value: "407-535-2025",
+      href: "tel:4075352025",
     },
     {
       icon: MapPin,
       label: "Location",
-      value: "San Francisco, CA",
+      value: "Frederick, MD, USA",
       href: "#",
     },
   ]
@@ -30,17 +30,17 @@ export function ContactSection() {
     {
       icon: Linkedin,
       label: "LinkedIn",
-      href: "https://linkedin.com/in/sarahjohnson",
+      href: "https://www.linkedin.com/in/pantalonemarco",
     },
     {
       icon: Github,
       label: "GitHub",
-      href: "https://github.com/sarahjohnson",
+      href: "#",
     },
     {
       icon: Calendar,
       label: "Schedule Meeting",
-      href: "https://calendly.com/sarahjohnson",
+      href: "#",
     },
   ]
 
@@ -50,8 +50,8 @@ export function ContactSection() {
         <div className="text-center mb-16">
           <h2 className="font-work-sans text-3xl sm:text-4xl font-bold text-foreground mb-4">Let's Connect</h2>
           <p className="font-open-sans text-lg text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            I'm always interested in discussing new opportunities, sharing insights about program management, or
-            exploring how we can work together to drive meaningful results.
+            I'm always interested in discussing new opportunities, sharing insights about technical program management,
+            AI implementation, or exploring how we can work together to drive meaningful digital transformation results.
           </p>
         </div>
 
@@ -136,7 +136,7 @@ export function ContactSection() {
         {/* Footer */}
         <div className="mt-20 pt-8 border-t border-border text-center">
           <p className="font-open-sans text-muted-foreground">
-            © 2024 Sarah Johnson. Built with passion for program management excellence.
+            © 2024 Marco Pantalone. Built with passion for technical program management excellence.
           </p>
         </div>
       </div>

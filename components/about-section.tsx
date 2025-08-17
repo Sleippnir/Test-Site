@@ -4,44 +4,47 @@ import { Users, Target, Lightbulb, TrendingUp } from "lucide-react"
 
 export function AboutSection() {
   const skills = [
-    "Program Management",
-    "Agile/Scrum",
-    "Strategic Planning",
-    "Cross-functional Leadership",
-    "Risk Management",
-    "Stakeholder Management",
-    "Process Optimization",
+    "Technical Program Management",
+    "AI & Data Science",
+    "Agile Methodologies",
+    "Cloud Solutions (AWS)",
     "Data Analysis",
+    "Risk Management",
+    "Infrastructure Modernization",
+    "Cross-functional Leadership",
+    "KPI Development",
+    "Machine Learning",
+    "Docker & Containerization",
+    "Stakeholder Management",
     "Budget Management",
-    "Change Management",
     "Team Development",
-    "Product Strategy",
+    "Process Optimization",
   ]
 
   const competencies = [
     {
       icon: Users,
-      title: "Leadership Excellence",
+      title: "Cross-functional Leadership",
       description:
-        "Led teams of 20+ across engineering, design, and product to deliver complex initiatives on time and under budget.",
+        "Led hybrid teams across government, aerospace, and IT sectors, managing international teams and driving digital transformation for 15,000+ students.",
     },
     {
       icon: Target,
-      title: "Strategic Execution",
+      title: "Technical Excellence",
       description:
-        "Transformed high-level business objectives into actionable roadmaps, achieving 95% on-time delivery rate.",
+        "Architected CNN-based vehicle recognition models and supervised learning ensembles, achieving 82% accuracy and ROC AUC > 0.77 on real-world data.",
     },
     {
       icon: Lightbulb,
-      title: "Innovation Driver",
+      title: "Innovation & AI Adoption",
       description:
-        "Championed process improvements that reduced project delivery time by 30% and increased team productivity.",
+        "Spearheaded AI and data science initiatives, implementing scalable AWS APIs and full ELT pipelines for e-commerce revenue analytics.",
     },
     {
       icon: TrendingUp,
-      title: "Results Focused",
+      title: "Measurable Impact",
       description:
-        "Delivered $50M+ in program value through efficient resource allocation and risk mitigation strategies.",
+        "Delivered 95% satisfaction rates, reduced dropout rates by 20%, improved system performance by 25%, and secured $500K+ in funding.",
     },
   ]
 
@@ -49,10 +52,12 @@ export function AboutSection() {
     <section id="about" className="py-20 bg-card">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="font-work-sans text-3xl sm:text-4xl font-bold text-foreground mb-4">About Me</h2>
+          <h2 className="font-work-sans text-3xl sm:text-4xl font-bold text-foreground mb-4">About Marco</h2>
           <p className="font-open-sans text-lg text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            I'm passionate about bridging the gap between strategy and execution, turning ambitious visions into
-            tangible outcomes through collaborative leadership and systematic program management.
+            With a Master's degree in Computer Science and PMP certification, I specialize in bridging technical
+            innovation with strategic business outcomes. My experience spans AI implementation, infrastructure
+            modernization, and leading multicultural teams to deliver scalable solutions that drive organizational
+            transformation.
           </p>
         </div>
 
@@ -70,9 +75,39 @@ export function AboutSection() {
           ))}
         </div>
 
-        <div className="bg-background rounded-lg p-8 border border-border">
+        <div className="grid md:grid-cols-2 gap-8 mb-8">
+          <div className="bg-background rounded-lg p-6 border border-border">
+            <h3 className="font-work-sans text-lg font-semibold text-foreground mb-4">Education</h3>
+            <div className="space-y-2">
+              <p className="font-open-sans text-foreground font-medium">Master's Degree in Computer Science</p>
+              <p className="font-open-sans text-sm text-muted-foreground">
+                Universidad Nacional de Córdoba | 1999 - 2008
+              </p>
+            </div>
+          </div>
+
+          <div className="bg-background rounded-lg p-6 border border-border">
+            <h3 className="font-work-sans text-lg font-semibold text-foreground mb-4">Languages</h3>
+            <div className="space-y-2">
+              <div className="flex justify-between">
+                <span className="font-open-sans text-foreground">Spanish</span>
+                <span className="font-open-sans text-sm text-muted-foreground">Native</span>
+              </div>
+              <div className="flex justify-between">
+                <span className="font-open-sans text-foreground">English</span>
+                <span className="font-open-sans text-sm text-muted-foreground">Native</span>
+              </div>
+              <div className="flex justify-between">
+                <span className="font-open-sans text-foreground">Italian</span>
+                <span className="font-open-sans text-sm text-muted-foreground">Limited Working</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div className="bg-background rounded-lg p-8 border border-border mb-8">
           <h3 className="font-work-sans text-xl font-semibold text-foreground mb-6 text-center">
-            Core Skills & Expertise
+            Technical Skills & Expertise
           </h3>
           <div className="flex flex-wrap gap-3 justify-center">
             {skills.map((skill, index) => (
@@ -83,6 +118,24 @@ export function AboutSection() {
               >
                 {skill}
               </Badge>
+            ))}
+          </div>
+        </div>
+
+        <div className="bg-background rounded-lg p-8 border border-border">
+          <h3 className="font-work-sans text-xl font-semibold text-foreground mb-6 text-center">Certifications</h3>
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+            {[
+              "Project Management Professional (PMP)",
+              "Generative AI: Introduction and Applications",
+              "Generative AI for Project Managers",
+              "Strategic Project Risk Management",
+              "Risk Response and Reporting Effectively",
+            ].map((cert, index) => (
+              <div key={index} className="flex items-center space-x-2">
+                <div className="w-2 h-2 bg-accent rounded-full"></div>
+                <span className="font-open-sans text-sm text-foreground">{cert}</span>
+              </div>
             ))}
           </div>
         </div>

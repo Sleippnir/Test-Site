@@ -21,13 +21,15 @@ export function HeroSection() {
           <div className="space-y-8">
             <div className="space-y-4">
               <h1 className="font-work-sans text-4xl sm:text-5xl lg:text-6xl font-bold text-foreground leading-tight">
-                Transforming Vision into
-                <span className="text-accent"> Results</span>
+                Marco Pantalone
+                <span className="text-accent"> Technical Program Manager</span>
               </h1>
               <p className="font-open-sans text-lg sm:text-xl text-muted-foreground leading-relaxed">
-                Senior Program Manager with 8+ years of experience leading cross-functional teams, delivering complex
-                initiatives, and driving organizational transformation at scale.
+                Results-driven Technical Program Manager with a Master's degree in Computer Science and 15+ years of
+                experience driving technology programs across government, aerospace, and IT sectors. PMP certified with
+                expertise in AI adoption, infrastructure modernization, and cross-functional team leadership.
               </p>
+              <p className="font-open-sans text-base text-muted-foreground">📍 Frederick, MD, USA</p>
             </div>
 
             <div className="flex flex-col sm:flex-row gap-4">
@@ -47,10 +49,20 @@ export function HeroSection() {
             </div>
 
             <div className="flex space-x-4">
-              <Button variant="ghost" size="sm" className="text-muted-foreground hover:text-accent">
+              <Button
+                variant="ghost"
+                size="sm"
+                className="text-muted-foreground hover:text-accent"
+                onClick={() => window.open("mailto:pantalone.marco@gmail.com", "_blank")}
+              >
                 <Mail className="h-5 w-5" />
               </Button>
-              <Button variant="ghost" size="sm" className="text-muted-foreground hover:text-accent">
+              <Button
+                variant="ghost"
+                size="sm"
+                className="text-muted-foreground hover:text-accent"
+                onClick={() => window.open("https://www.linkedin.com/in/pantalonemarco", "_blank")}
+              >
                 <Linkedin className="h-5 w-5" />
               </Button>
               <Button variant="ghost" size="sm" className="text-muted-foreground hover:text-accent">
@@ -63,8 +75,8 @@ export function HeroSection() {
             <div className="relative">
               <div className="w-80 h-80 rounded-full bg-gradient-to-br from-accent/20 to-primary/20 flex items-center justify-center">
                 <img
-                  src="/placeholder-sj7f3.png"
-                  alt="Sarah Johnson - Program Manager"
+                  src="/placeholder.svg?height=400&width=400&text=Marco+Pantalone"
+                  alt="Marco Pantalone - Technical Program Manager"
                   className="w-72 h-72 rounded-full object-cover border-4 border-background shadow-xl"
                 />
               </div>
