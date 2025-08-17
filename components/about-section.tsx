@@ -54,10 +54,7 @@ export function AboutSection() {
         <div className="text-center mb-16">
           <h2 className="font-work-sans text-3xl sm:text-4xl font-bold text-slate-100 mb-4">About Marco</h2>
           <p className="font-open-sans text-lg text-slate-300 max-w-3xl mx-auto leading-relaxed">
-            With a Master's degree in Computer Science and PMP certification, I specialize in bridging technical
-            innovation with strategic business outcomes. My experience spans AI implementation, infrastructure
-            modernization, and leading multicultural teams to deliver scalable solutions that drive organizational
-            transformation.
+            I specialize in bridging technical innovation with strategic business outcomes. My experience spans AI implementation, infrastructure modernization, and leading multicultural teams to deliver scalable solutions that drive organizational transformation.
           </p>
         </div>
 

@@ -7,7 +7,7 @@ export function TestimonialsSection() {
     {
       name: "David Ponessa",
       role: "Senior Site Reliability Engineer at Booking.com",
-      company: "IBM",
+      company: "Hewlett Packard/IBM",
       image:
         "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/david%20ponessa.jpg-ohovQTvxLnDsFv36wK2JK2F7oCBIxv.jpeg",
       quote:
@@ -70,12 +70,13 @@ export function TestimonialsSection() {
         "Marco's data-driven approach to program management transformed our educational outcomes. His ability to facilitate workshops and align stakeholders across 20+ institutions was exceptional.",
     },
     {
-      name: "Robert Kim",
-      role: "Technical Director",
-      company: "Santex America S.A.",
-      image: "/placeholder.svg?height=60&width=60&text=RK",
+      name: "Rincewind the Wizzard",
+      role: "Chair of Experimental Serendipity",
+      company: "Unseen University",
+      image:
+        "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/rincewind%20linkedin.jpg-fRFqM79XVjHtcBeu2JGhvkSkGXYXJo.png",
       quote:
-        "Marco's leadership during our VoIP migration and B2B network deployments was outstanding. His strategic IT approach improved our operational efficiency by 40% and enhanced customer satisfaction significantly.",
+        "Oh, for crying out loud, you're still scrolling. Is this some kind of endurance test? You've read the proper testimonials from the sensible people. You don't need one from me. This is the bit at the end of the page where the code gets tired and gives up. Go on, shooo. No? Right then. The Pantalone fellow. He has a terrifying knack for managing the impossible. I once saw him get a room full of wizards to agree on a plan so efficiently, no one even threatened to set anyone else on fire. A historic first. His plans were so unnervingly good that for once, things around here actually exploded on schedule.",
     },
   ]
 
