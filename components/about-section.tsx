@@ -49,11 +49,11 @@ export function AboutSection() {
   ]
 
   return (
-    <section id="about" className="py-20 bg-gray-800">
+    <section id="about" className="py-20 bg-slate-900">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="font-work-sans text-3xl sm:text-4xl font-bold text-foreground mb-4">About Marco</h2>
-          <p className="font-open-sans text-lg text-muted-foreground max-w-3xl mx-auto leading-relaxed">
+          <h2 className="font-work-sans text-3xl sm:text-4xl font-bold text-slate-100 mb-4">About Marco</h2>
+          <p className="font-open-sans text-lg text-slate-300 max-w-3xl mx-auto leading-relaxed">
             With a Master's degree in Computer Science and PMP certification, I specialize in bridging technical
             innovation with strategic business outcomes. My experience spans AI implementation, infrastructure
             modernization, and leading multicultural teams to deliver scalable solutions that drive organizational
@@ -63,50 +63,51 @@ export function AboutSection() {
 
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
           {competencies.map((competency, index) => (
-            <Card key={index} className="border-border hover:shadow-lg transition-shadow duration-300">
+            <Card
+              key={index}
+              className="bg-slate-800 border-slate-700 hover:shadow-lg hover:shadow-blue-500/10 transition-all duration-300"
+            >
               <CardContent className="p-6 text-center">
-                <div className="w-12 h-12 bg-accent/10 rounded-lg flex items-center justify-center mx-auto mb-4">
-                  <competency.icon className="h-6 w-6 text-accent" />
+                <div className="w-12 h-12 bg-blue-500/10 rounded-lg flex items-center justify-center mx-auto mb-4">
+                  <competency.icon className="h-6 w-6 text-blue-400" />
                 </div>
-                <h3 className="font-work-sans font-semibold text-foreground mb-2">{competency.title}</h3>
-                <p className="font-open-sans text-sm text-muted-foreground leading-relaxed">{competency.description}</p>
+                <h3 className="font-work-sans font-semibold text-slate-100 mb-2">{competency.title}</h3>
+                <p className="font-open-sans text-sm text-slate-300 leading-relaxed">{competency.description}</p>
               </CardContent>
             </Card>
           ))}
         </div>
 
         <div className="grid md:grid-cols-2 gap-8 mb-8">
-          <div className="bg-gray-900 rounded-lg p-6 border border-gray-700">
-            <h3 className="font-work-sans text-lg font-semibold text-foreground mb-4">Education</h3>
+          <div className="bg-slate-800 rounded-lg p-6 border border-slate-700">
+            <h3 className="font-work-sans text-lg font-semibold text-slate-100 mb-4">Education</h3>
             <div className="space-y-2">
-              <p className="font-open-sans text-foreground font-medium">Master's Degree in Computer Science</p>
-              <p className="font-open-sans text-sm text-muted-foreground">
-                Universidad Nacional de Córdoba | 1999 - 2008
-              </p>
+              <p className="font-open-sans text-slate-100 font-medium">Master's Degree in Computer Science</p>
+              <p className="font-open-sans text-sm text-slate-300">Universidad Nacional de Córdoba | 1999 - 2008</p>
             </div>
           </div>
 
-          <div className="bg-gray-900 rounded-lg p-6 border border-gray-700">
-            <h3 className="font-work-sans text-lg font-semibold text-foreground mb-4">Languages</h3>
+          <div className="bg-slate-800 rounded-lg p-6 border border-slate-700">
+            <h3 className="font-work-sans text-lg font-semibold text-slate-100 mb-4">Languages</h3>
             <div className="space-y-2">
               <div className="flex justify-between">
-                <span className="font-open-sans text-foreground">Spanish</span>
-                <span className="font-open-sans text-sm text-muted-foreground">Native</span>
+                <span className="font-open-sans text-slate-100">Spanish</span>
+                <span className="font-open-sans text-sm text-slate-300">Native</span>
               </div>
               <div className="flex justify-between">
-                <span className="font-open-sans text-foreground">English</span>
-                <span className="font-open-sans text-sm text-muted-foreground">Native</span>
+                <span className="font-open-sans text-slate-100">English</span>
+                <span className="font-open-sans text-sm text-slate-300">Native</span>
               </div>
               <div className="flex justify-between">
-                <span className="font-open-sans text-foreground">Italian</span>
-                <span className="font-open-sans text-sm text-muted-foreground">Limited Working</span>
+                <span className="font-open-sans text-slate-100">Italian</span>
+                <span className="font-open-sans text-sm text-slate-300">Limited Working</span>
               </div>
             </div>
           </div>
         </div>
 
-        <div className="bg-gray-900 rounded-lg p-8 border border-gray-700 mb-8">
-          <h3 className="font-work-sans text-xl font-semibold text-foreground mb-6 text-center">
+        <div className="bg-slate-800 rounded-lg p-8 border border-slate-700 mb-8">
+          <h3 className="font-work-sans text-xl font-semibold text-slate-100 mb-6 text-center">
             Technical Skills & Expertise
           </h3>
           <div className="flex flex-wrap gap-3 justify-center">
@@ -114,7 +115,7 @@ export function AboutSection() {
               <Badge
                 key={index}
                 variant="secondary"
-                className="bg-accent/10 text-accent hover:bg-accent/20 font-open-sans"
+                className="bg-blue-500/10 text-blue-400 hover:bg-blue-500/20 font-open-sans border-blue-500/20"
               >
                 {skill}
               </Badge>
@@ -122,8 +123,8 @@ export function AboutSection() {
           </div>
         </div>
 
-        <div className="bg-gray-900 rounded-lg p-8 border border-gray-700">
-          <h3 className="font-work-sans text-xl font-semibold text-foreground mb-6 text-center">Certifications</h3>
+        <div className="bg-slate-800 rounded-lg p-8 border border-slate-700">
+          <h3 className="font-work-sans text-xl font-semibold text-slate-100 mb-6 text-center">Certifications</h3>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
             {[
               "Project Management Professional (PMP)",
@@ -133,8 +134,8 @@ export function AboutSection() {
               "Risk Response and Reporting Effectively",
             ].map((cert, index) => (
               <div key={index} className="flex items-center space-x-2">
-                <div className="w-2 h-2 bg-accent rounded-full"></div>
-                <span className="font-open-sans text-sm text-foreground">{cert}</span>
+                <div className="w-2 h-2 bg-blue-400 rounded-full"></div>
+                <span className="font-open-sans text-sm text-slate-200">{cert}</span>
               </div>
             ))}
           </div>

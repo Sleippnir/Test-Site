@@ -10,7 +10,7 @@ export function TestimonialsSection() {
       company: "TechCorp Inc.",
       image: "/placeholder.svg?height=60&width=60&text=MC",
       quote:
-        "Sarah's ability to translate complex technical requirements into actionable roadmaps is exceptional. She led our digital transformation with remarkable precision and kept all stakeholders aligned throughout the 18-month journey.",
+        "Marco's ability to translate complex technical requirements into actionable roadmaps is exceptional. He led our digital transformation with remarkable precision and kept all stakeholders aligned throughout the 18-month journey.",
     },
     {
       name: "Lisa Rodriguez",
@@ -18,7 +18,7 @@ export function TestimonialsSection() {
       company: "InnovateLabs",
       image: "/placeholder.svg?height=60&width=60&text=LR",
       quote:
-        "Working with Sarah was transformative for our product launch. Her strategic thinking and attention to detail ensured we not only met our deadlines but exceeded our initial success metrics by 150%.",
+        "Working with Marco was transformative for our product launch. His strategic thinking and attention to detail ensured we not only met our deadlines but exceeded our initial success metrics by 150%.",
     },
     {
       name: "David Park",
@@ -26,7 +26,7 @@ export function TestimonialsSection() {
       company: "MegaCorp Solutions",
       image: "/placeholder.svg?height=60&width=60&text=DP",
       quote:
-        "Sarah's process optimization program revolutionized how we operate globally. Her collaborative approach and data-driven insights helped us achieve cost savings we never thought possible.",
+        "Marco's process optimization program revolutionized how we operate globally. His collaborative approach and data-driven insights helped us achieve cost savings we never thought possible.",
     },
     {
       name: "Dr. Elena Rodriguez",
@@ -52,14 +52,38 @@ export function TestimonialsSection() {
       quote:
         "Marco's technical program management on our satellite simulation projects was outstanding. He improved our system performance by 25% while managing international teams and ensuring on-time delivery.",
     },
+    {
+      name: "Carlos Mendez",
+      role: "Senior Systems Engineer",
+      company: "IBM Argentina",
+      image: "/placeholder.svg?height=60&width=60&text=CM",
+      quote:
+        "Marco's expertise in data protection and storage systems was invaluable. His leadership on our global migration projects reduced technical debt by 40% and significantly improved our disaster recovery processes.",
+    },
+    {
+      name: "Ana Sofia Gutierrez",
+      role: "Education Program Coordinator",
+      company: "Ministry of Human Capital, Argentina",
+      image: "/placeholder.svg?height=60&width=60&text=AG",
+      quote:
+        "Marco's data-driven approach to program management transformed our educational outcomes. His ability to facilitate workshops and align stakeholders across 20+ institutions was exceptional.",
+    },
+    {
+      name: "Robert Kim",
+      role: "Technical Director",
+      company: "Santex America S.A.",
+      image: "/placeholder.svg?height=60&width=60&text=RK",
+      quote:
+        "Marco's leadership during our VoIP migration and B2B network deployments was outstanding. His strategic IT approach improved our operational efficiency by 40% and enhanced customer satisfaction significantly.",
+    },
   ]
 
   return (
-    <section id="testimonials" className="py-20 bg-gray-800">
+    <section id="testimonials" className="py-20 bg-slate-900">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="font-work-sans text-3xl sm:text-4xl font-bold text-white mb-4">What Colleagues Say</h2>
-          <p className="font-open-sans text-lg text-gray-400 max-w-3xl mx-auto leading-relaxed">
+          <h2 className="font-work-sans text-3xl sm:text-4xl font-bold text-slate-100 mb-4">What Colleagues Say</h2>
+          <p className="font-open-sans text-lg text-slate-300 max-w-3xl mx-auto leading-relaxed">
             Feedback from leaders and team members I've had the privilege to work with across government, aerospace, and
             IT sectors.
           </p>
@@ -67,18 +91,21 @@ export function TestimonialsSection() {
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {testimonials.map((testimonial, index) => (
-            <Card key={index} className="border-gray-700 hover:shadow-lg transition-shadow duration-300">
+            <Card
+              key={index}
+              className="bg-slate-800 border-slate-700 hover:shadow-lg hover:shadow-blue-500/10 transition-all duration-300"
+            >
               <CardContent className="p-6">
                 <div className="flex items-center mb-4">
-                  <Quote className="h-8 w-8 text-accent/30 mr-3" />
+                  <Quote className="h-8 w-8 text-blue-400/30 mr-3" />
                 </div>
-                <blockquote className="font-open-sans text-gray-400 leading-relaxed mb-6">
+                <blockquote className="font-open-sans text-slate-300 leading-relaxed mb-6">
                   "{testimonial.quote}"
                 </blockquote>
                 <div className="flex items-center">
                   <Avatar className="h-12 w-12 mr-4">
                     <AvatarImage src={testimonial.image || "/placeholder.svg"} alt={testimonial.name} />
-                    <AvatarFallback className="bg-accent/10 text-accent font-work-sans">
+                    <AvatarFallback className="bg-blue-500/10 text-blue-400 font-work-sans">
                       {testimonial.name
                         .split(" ")
                         .map((n) => n[0])
@@ -86,9 +113,9 @@ export function TestimonialsSection() {
                     </AvatarFallback>
                   </Avatar>
                   <div>
-                    <div className="font-work-sans font-semibold text-white">{testimonial.name}</div>
-                    <div className="font-open-sans text-sm text-gray-400">{testimonial.role}</div>
-                    <div className="font-open-sans text-sm text-accent">{testimonial.company}</div>
+                    <div className="font-work-sans font-semibold text-slate-100">{testimonial.name}</div>
+                    <div className="font-open-sans text-sm text-slate-300">{testimonial.role}</div>
+                    <div className="font-open-sans text-sm text-blue-400">{testimonial.company}</div>
                   </div>
                 </div>
               </CardContent>

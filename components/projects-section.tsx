@@ -80,11 +80,11 @@ export function ProjectsSection() {
   ]
 
   return (
-    <section id="projects" className="py-20 bg-gray-900">
+    <section id="projects" className="py-20 bg-slate-950">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="font-work-sans text-3xl sm:text-4xl font-bold text-white mb-4">Professional Experience</h2>
-          <p className="font-open-sans text-lg text-gray-400 max-w-3xl mx-auto leading-relaxed">
+          <h2 className="font-work-sans text-3xl sm:text-4xl font-bold text-slate-100 mb-4">Professional Experience</h2>
+          <p className="font-open-sans text-lg text-slate-300 max-w-3xl mx-auto leading-relaxed">
             15+ years of technical program management across government, aerospace, and IT sectors, delivering complex
             initiatives that drive organizational transformation and measurable business impact.
           </p>
@@ -92,7 +92,10 @@ export function ProjectsSection() {
 
         <div className="space-y-12">
           {projects.map((project, index) => (
-            <Card key={index} className="overflow-hidden border-white hover:shadow-xl transition-shadow duration-300">
+            <Card
+              key={index}
+              className="overflow-hidden bg-slate-900 border-slate-700 hover:shadow-xl hover:shadow-blue-500/10 transition-all duration-300"
+            >
               <div className="grid lg:grid-cols-2 gap-0">
                 <div className="relative h-64 lg:h-auto">
                   <img
@@ -103,40 +106,40 @@ export function ProjectsSection() {
                 </div>
                 <div className="p-8">
                   <CardHeader className="p-0 mb-6">
-                    <CardTitle className="font-work-sans text-2xl text-white mb-3">{project.title}</CardTitle>
-                    <p className="font-open-sans text-accent font-medium mb-3">{project.company}</p>
+                    <CardTitle className="font-work-sans text-2xl text-slate-100 mb-3">{project.title}</CardTitle>
+                    <p className="font-open-sans text-blue-400 font-medium mb-3">{project.company}</p>
                     <div className="flex flex-wrap gap-2 mb-4">
-                      <Badge variant="secondary" className="bg-accent/10 text-accent">
+                      <Badge variant="secondary" className="bg-blue-500/10 text-blue-400 border-blue-500/20">
                         <Calendar className="w-3 h-3 mr-1" />
                         {project.duration}
                       </Badge>
-                      <Badge variant="secondary" className="bg-accent/10 text-accent">
+                      <Badge variant="secondary" className="bg-blue-500/10 text-blue-400 border-blue-500/20">
                         <Users className="w-3 h-3 mr-1" />
                         {project.teamSize}
                       </Badge>
                       {project.budget && (
-                        <Badge variant="secondary" className="bg-accent/10 text-accent">
+                        <Badge variant="secondary" className="bg-blue-500/10 text-blue-400 border-blue-500/20">
                           <DollarSign className="w-3 h-3 mr-1" />
                           {project.budget}
                         </Badge>
                       )}
                       {project.location && (
-                        <Badge variant="secondary" className="bg-accent/10 text-accent">
+                        <Badge variant="secondary" className="bg-blue-500/10 text-blue-400 border-blue-500/20">
                           <MapPin className="w-3 h-3 mr-1" />
                           {project.location}
                         </Badge>
                       )}
                     </div>
-                    <p className="font-open-sans text-gray-400 leading-relaxed">{project.description}</p>
+                    <p className="font-open-sans text-slate-300 leading-relaxed">{project.description}</p>
                   </CardHeader>
 
                   <CardContent className="p-0">
                     <div className="mb-6">
-                      <h4 className="font-work-sans font-semibold text-white mb-3">Key Achievements</h4>
+                      <h4 className="font-work-sans font-semibold text-slate-100 mb-3">Key Achievements</h4>
                       <ul className="space-y-2">
                         {project.achievements.map((achievement, idx) => (
-                          <li key={idx} className="font-open-sans text-sm text-gray-400 flex items-start">
-                            <span className="w-2 h-2 bg-accent rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                          <li key={idx} className="font-open-sans text-sm text-slate-300 flex items-start">
+                            <span className="w-2 h-2 bg-blue-400 rounded-full mt-2 mr-3 flex-shrink-0"></span>
                             {achievement}
                           </li>
                         ))}
@@ -144,10 +147,14 @@ export function ProjectsSection() {
                     </div>
 
                     <div className="mb-6">
-                      <h4 className="font-work-sans font-semibold text-white mb-3">Technologies & Skills</h4>
+                      <h4 className="font-work-sans font-semibold text-slate-100 mb-3">Technologies & Skills</h4>
                       <div className="flex flex-wrap gap-2">
                         {project.technologies.map((tech, idx) => (
-                          <Badge key={idx} variant="outline" className="font-open-sans text-xs text-white">
+                          <Badge
+                            key={idx}
+                            variant="outline"
+                            className="font-open-sans text-xs text-slate-200 border-slate-600 hover:border-blue-400"
+                          >
                             {tech}
                           </Badge>
                         ))}

@@ -61,11 +61,16 @@ export function HeroSection() {
                 variant="ghost"
                 size="sm"
                 className="text-muted-foreground hover:text-accent"
-                onClick={() => window.open("https://www.linkedin.com/in/pantalonemarco", "_blank")}
+                onClick={() => window.open("https://linkedin.com/in/pantalonemarco", "_blank")}
               >
                 <Linkedin className="h-5 w-5" />
               </Button>
-              <Button variant="ghost" size="sm" className="text-muted-foreground hover:text-accent">
+              <Button
+                variant="ghost"
+                size="sm"
+                className="text-muted-foreground hover:text-accent"
+                onClick={() => window.open("https://github.com/Sleippnir", "_blank")}
+              >
                 <Github className="h-5 w-5" />
               </Button>
             </div>
@@ -75,7 +80,7 @@ export function HeroSection() {
             <div className="relative">
               <div className="w-80 h-80 rounded-full bg-gradient-to-br from-accent/20 to-primary/20 flex items-center justify-center">
                 <img
-                  src="/placeholder.svg?height=400&width=400&text=Marco+Pantalone"
+                  src="https://avatars.githubusercontent.com/u/13057889?s=400&u=a66365234a03e128f48a646216370e1da0eace47&v=4"
                   alt="Marco Pantalone - Technical Program Manager"
                   className="w-72 h-72 rounded-full object-cover border-4 border-background shadow-xl"
                 />

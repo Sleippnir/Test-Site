@@ -46,10 +46,10 @@ export function Navigation() {
   ]
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b border-border">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-slate-950/95 backdrop-blur-sm border-b border-slate-700">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
-          <div className="font-work-sans font-bold text-xl text-primary">Marco Pantalone</div>
+          <div className="font-work-sans font-bold text-xl text-blue-400">Marco Pantalone</div>
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex space-x-8">
@@ -58,7 +58,7 @@ export function Navigation() {
                 key={item.id}
                 onClick={() => scrollToSection(item.id)}
                 className={`font-open-sans transition-colors duration-200 ${
-                  activeSection === item.id ? "text-accent font-medium" : "text-foreground hover:text-accent"
+                  activeSection === item.id ? "text-blue-400 font-medium" : "text-slate-200 hover:text-blue-400"
                 }`}
               >
                 {item.label}
@@ -68,7 +68,12 @@ export function Navigation() {
 
           {/* Mobile Navigation Button */}
           <div className="md:hidden">
-            <Button variant="ghost" size="sm" onClick={() => setIsOpen(!isOpen)}>
+            <Button
+              variant="ghost"
+              size="sm"
+              onClick={() => setIsOpen(!isOpen)}
+              className="text-slate-200 hover:text-blue-400"
+            >
               {isOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
             </Button>
           </div>
@@ -76,14 +81,14 @@ export function Navigation() {
 
         {/* Mobile Navigation Menu */}
         {isOpen && (
-          <div className="md:hidden py-4 border-t border-border">
+          <div className="md:hidden py-4 border-t border-slate-700">
             <div className="flex flex-col space-y-3">
               {navItems.map((item) => (
                 <button
                   key={item.id}
                   onClick={() => scrollToSection(item.id)}
                   className={`font-open-sans text-left py-2 transition-colors duration-200 ${
-                    activeSection === item.id ? "text-accent font-medium" : "text-foreground hover:text-accent"
+                    activeSection === item.id ? "text-blue-400 font-medium" : "text-slate-200 hover:text-blue-400"
                   }`}
                 >
                   {item.label}
