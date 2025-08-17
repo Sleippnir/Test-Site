@@ -5,12 +5,13 @@ import { Quote } from "lucide-react"
 export function TestimonialsSection() {
   const testimonials = [
     {
-      name: "Michael Chen",
-      role: "VP of Engineering",
-      company: "TechCorp Inc.",
-      image: "/placeholder.svg?height=60&width=60&text=MC",
+      name: "David Ponessa",
+      role: "Senior Site Reliability Engineer at Booking.com",
+      company: "IBM",
+      image:
+        "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/david%20ponessa.jpg-ohovQTvxLnDsFv36wK2JK2F7oCBIxv.jpeg",
       quote:
-        "Marco's ability to translate complex technical requirements into actionable roadmaps is exceptional. He led our digital transformation with remarkable precision and kept all stakeholders aligned throughout the 18-month journey.",
+        "I've worked with Marco in two different companies, both of them in quite large environments. Marco is a deeply knowledgeable worker in IT, both Wintel and UNIX platforms. His knowledge is rivaled only by his ability to learn new skills and engage in new tasks with a level of commitment that guarantees quality and timely solutions, exactly what is needed in the Industry. I would recommend Marco for anyone looking out for an IT Expert, and as well for management and organizational tasks, as Marco has a very good ability as a leader.",
     },
     {
       name: "Lisa Rodriguez",
