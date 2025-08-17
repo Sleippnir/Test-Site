@@ -7,7 +7,7 @@ import { ContactSection } from "@/components/contact-section"
 
 export default function Home() {
   return (
-    <main className="min-h-screen">
+    <main className="min-h-screen bg-gray-900">
       <Navigation />
       <HeroSection />
       <AboutSection />

@@ -49,7 +49,7 @@ export function AboutSection() {
   ]
 
   return (
-    <section id="about" className="py-20 bg-card">
+    <section id="about" className="py-20 bg-gray-800">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="font-work-sans text-3xl sm:text-4xl font-bold text-foreground mb-4">About Marco</h2>
@@ -76,7 +76,7 @@ export function AboutSection() {
         </div>
 
         <div className="grid md:grid-cols-2 gap-8 mb-8">
-          <div className="bg-background rounded-lg p-6 border border-border">
+          <div className="bg-gray-900 rounded-lg p-6 border border-gray-700">
             <h3 className="font-work-sans text-lg font-semibold text-foreground mb-4">Education</h3>
             <div className="space-y-2">
               <p className="font-open-sans text-foreground font-medium">Master's Degree in Computer Science</p>
@@ -86,7 +86,7 @@ export function AboutSection() {
             </div>
           </div>
 
-          <div className="bg-background rounded-lg p-6 border border-border">
+          <div className="bg-gray-900 rounded-lg p-6 border border-gray-700">
             <h3 className="font-work-sans text-lg font-semibold text-foreground mb-4">Languages</h3>
             <div className="space-y-2">
               <div className="flex justify-between">
@@ -105,7 +105,7 @@ export function AboutSection() {
           </div>
         </div>
 
-        <div className="bg-background rounded-lg p-8 border border-border mb-8">
+        <div className="bg-gray-900 rounded-lg p-8 border border-gray-700 mb-8">
           <h3 className="font-work-sans text-xl font-semibold text-foreground mb-6 text-center">
             Technical Skills & Expertise
           </h3>
@@ -122,7 +122,7 @@ export function AboutSection() {
           </div>
         </div>
 
-        <div className="bg-background rounded-lg p-8 border border-border">
+        <div className="bg-gray-900 rounded-lg p-8 border border-gray-700">
           <h3 className="font-work-sans text-xl font-semibold text-foreground mb-6 text-center">Certifications</h3>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
             {[

@@ -17,9 +17,9 @@ const openSans = Open_Sans({
 })
 
 export const metadata: Metadata = {
-  title: "Sarah Johnson - Program Manager",
+  title: "Marco Pantalone - Technical Program Manager",
   description:
-    "Professional portfolio showcasing program management expertise, leadership skills, and successful project delivery.",
+    "Professional portfolio showcasing technical program management expertise, AI & Data Science leadership, and successful project delivery across government, aerospace, and IT sectors.",
   generator: "v0.app",
 }
 
