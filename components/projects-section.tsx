@@ -90,8 +90,7 @@ export function ProjectsSection() {
         <div className="text-center mb-16">
           <h2 className="font-work-sans text-3xl sm:text-4xl font-bold text-slate-100 mb-4">Professional Experience</h2>
           <p className="font-open-sans text-lg text-slate-300 max-w-3xl mx-auto leading-relaxed">
-            15+ years of technical program management across government, aerospace, and IT sectors, delivering complex
-            initiatives that drive organizational transformation and measurable business impact.
+            15+ years of technical program management across healthcare, government, aerospace, software development, and education sectors, building teams that deliver complex initiatives, drive organizational transformation, and create measurable business impact.
           </p>
         </div>
 
