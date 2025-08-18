@@ -39,7 +39,8 @@ export function ProjectsSection() {
         "Facilitated 50+ workshops to align goals and secure funding",
       ],
       technologies: ["Data Analysis", "KPI Tracking", "Stakeholder Management", "Workshop Facilitation"],
-      image: "/placeholder.svg?height=300&width=500&text=Education+Transformation",
+      image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/education-oLAmE6WhmSfBL7aGKnfZn5UQARpAwA.png",
+      link: "https://nexos.unc.edu.ar/",
     },
     {
       title: "NASA Remote Sensing & Data Systems",
@@ -57,7 +58,8 @@ export function ProjectsSection() {
         "Managed international teams effectively",
       ],
       technologies: ["Satellite Simulation", "Data Processing", "Infrastructure", "Project Management"],
-      image: "/placeholder.svg?height=300&width=500&text=NASA+Remote+Sensing",
+      image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/hirad-ANjXTpPOWvxHfElsBb7D1FVGls1m4V.avif",
+      link: "https://airbornescience.nasa.gov/instrument/Hurricane_Imaging_Radiometer",
     },
     {
       title: "Global Data Protection & Storage",
@@ -75,7 +77,8 @@ export function ProjectsSection() {
         "Led standardization projects across regions",
       ],
       technologies: ["Data Protection", "ServiceNow", "Disaster Recovery", "System Migration"],
-      image: "/placeholder.svg?height=300&width=500&text=IBM+Data+Protection",
+      image:
+        "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/robot%20library%20ibm.jpg-vzBzCqmxX6zHd9gsyirXHXLGZ0QUWz.jpeg",
     },
   ]
 
@@ -93,16 +96,26 @@ export function ProjectsSection() {
         <div className="space-y-12">
           {projects.map((project, index) => (
             <Card
-              key={index}
+              key={`project-${index}`}
               className="overflow-hidden bg-slate-900 border-slate-700 hover:shadow-xl hover:shadow-blue-500/10 transition-all duration-300"
             >
               <div className="grid lg:grid-cols-2 gap-0">
                 <div className="relative h-64 lg:h-auto">
-                  <img
-                    src={project.image || "/placeholder.svg"}
-                    alt={project.title}
-                    className="w-full h-full object-cover"
-                  />
+                  {project.link ? (
+                    <a href={project.link} target="_blank" rel="noopener noreferrer" className="block w-full h-full">
+                      <img
+                        src={project.image || "/placeholder.svg"}
+                        alt={project.title}
+                        className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
+                      />
+                    </a>
+                  ) : (
+                    <img
+                      src={project.image || "/placeholder.svg"}
+                      alt={project.title}
+                      className="w-full h-full object-cover"
+                    />
+                  )}
                 </div>
                 <div className="p-8">
                   <CardHeader className="p-0 mb-6">
@@ -138,7 +151,10 @@ export function ProjectsSection() {
                       <h4 className="font-work-sans font-semibold text-slate-100 mb-3">Key Achievements</h4>
                       <ul className="space-y-2">
                         {project.achievements.map((achievement, idx) => (
-                          <li key={idx} className="font-open-sans text-sm text-slate-300 flex items-start">
+                          <li
+                            key={`achievement-${index}-${idx}`}
+                            className="font-open-sans text-sm text-slate-300 flex items-start"
+                          >
                             <span className="w-2 h-2 bg-blue-400 rounded-full mt-2 mr-3 flex-shrink-0"></span>
                             {achievement}
                           </li>
@@ -151,7 +167,7 @@ export function ProjectsSection() {
                       <div className="flex flex-wrap gap-2">
                         {project.technologies.map((tech, idx) => (
                           <Badge
-                            key={idx}
+                            key={`tech-${index}-${idx}`}
                             variant="outline"
                             className="font-open-sans text-xs text-slate-200 border-slate-600 hover:border-blue-400"
                           >

@@ -2,8 +2,38 @@
 
 import { Button } from "@/components/ui/button"
 import { ArrowDown, Mail, Linkedin, Github } from "lucide-react"
+import { useState, useEffect } from "react"
 
 export function HeroSection() {
+  const [isHovering, setIsHovering] = useState(false)
+  const [showChaos, setShowChaos] = useState(false)
+  const [hoverTimer, setHoverTimer] = useState<NodeJS.Timeout | null>(null)
+
+  const handleMouseEnter = () => {
+    setIsHovering(true)
+    const timer = setTimeout(() => {
+      setShowChaos(true)
+    }, 2000)
+    setHoverTimer(timer)
+  }
+
+  const handleMouseLeave = () => {
+    setIsHovering(false)
+    setShowChaos(false)
+    if (hoverTimer) {
+      clearTimeout(hoverTimer)
+      setHoverTimer(null)
+    }
+  }
+
+  useEffect(() => {
+    return () => {
+      if (hoverTimer) {
+        clearTimeout(hoverTimer)
+      }
+    }
+  }, [hoverTimer])
+
   const scrollToProjects = () => {
     const element = document.getElementById("projects")
     if (element) {
@@ -22,7 +52,17 @@ export function HeroSection() {
             <div className="space-y-4">
               <h1 className="font-work-sans text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight text-slate-400">
                 Marco Pantalone
-                <span className="text-accent"> Technical Program Manager</span>
+                <span
+                  className={`text-lg sm:text-xl lg:text-2xl block transition-all duration-300 cursor-default ${
+                    showChaos
+                      ? "bg-gradient-to-r from-red-500 via-yellow-500 via-green-500 via-blue-500 via-indigo-500 to-purple-500 bg-clip-text text-transparent animate-pulse"
+                      : "text-accent"
+                  }`}
+                  onMouseEnter={handleMouseEnter}
+                  onMouseLeave={handleMouseLeave}
+                >
+                  {showChaos ? "Chaos Coordinator" : "Technical Program Manager"}
+                </span>
               </h1>
               <p className="font-open-sans text-lg sm:text-xl text-muted-foreground leading-relaxed">
                 Results-driven Technical Program Manager with a Master's degree in Computer Science and 15+ years of

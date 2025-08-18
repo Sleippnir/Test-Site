@@ -14,12 +14,12 @@ export function TestimonialsSection() {
         "I've worked with Marco in two different companies, both of them in quite large environments. Marco is a deeply knowledgeable worker in IT, both Wintel and UNIX platforms. His knowledge is rivaled only by his ability to learn new skills and engage in new tasks with a level of commitment that guarantees quality and timely solutions, exactly what is needed in the Industry. I would recommend Marco for anyone looking out for an IT Expert, and as well for management and organizational tasks, as Marco has a very good ability as a leader.",
     },
     {
-      name: "Lisa Rodriguez",
-      role: "Chief Product Officer",
-      company: "InnovateLabs",
-      image: "/placeholder.svg?height=60&width=60&text=LR",
+      name: "Linwood Jones",
+      role: "Director at CFRSL",
+      company: "University of Central Florida",
+      image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/linwood.jpg-XBsAadqNa3i5kJO5mQKadj84uovnC3.jpeg",
       quote:
-        "Working with Marco was transformative for our product launch. His strategic thinking and attention to detail ensured we not only met our deadlines but exceeded our initial success metrics by 150%.",
+        "Marco possesses a rare blend of extensive knowledge, genuine humility, and an eagerness to learn. He is an exceptional team player who tackles any challenge, and his positive attitude consistently inspires and motivates everyone around him. During his time here, he not only identified problems we didn't know existed but also devised innovative solutions we had never imagined.",
     },
     {
       name: "David Park",
