@@ -81,6 +81,7 @@ export function ProjectsSection() {
       technologies: ["Data Protection", "ServiceNow", "Disaster Recovery", "System Migration"],
       image:
         "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/robot%20library%20ibm.jpg-vzBzCqmxX6zHd9gsyirXHXLGZ0QUWz.jpeg",
+      link: "https://www.youtube.com/watch?v=3Yh9OddmgS0",
     },
   ]
 
@@ -90,7 +91,9 @@ export function ProjectsSection() {
         <div className="text-center mb-16">
           <h2 className="font-work-sans text-3xl sm:text-4xl font-bold text-slate-100 mb-4">Professional Experience</h2>
           <p className="font-open-sans text-lg text-slate-300 max-w-3xl mx-auto leading-relaxed">
-            15+ years of technical program management across healthcare, government, aerospace, software development, and education sectors, building teams that deliver complex initiatives, drive organizational transformation, and create measurable business impact.
+            15+ years of technical program management across healthcare, government, aerospace, software development,
+            and education sectors, building teams that deliver complex initiatives, drive organizational transformation,
+            and create measurable business impact.
           </p>
         </div>
 
