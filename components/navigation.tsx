@@ -40,7 +40,7 @@ export function Navigation() {
   const navItems = [
     { id: "home", label: "Home" },
     { id: "about", label: "About" },
-    { id: "projects", label: "Projects" },
+    { id: "projects", label: "Experience" },
     { id: "testimonials", label: "Testimonials" },
     { id: "contact", label: "Contact" },
   ]

@@ -51,7 +51,7 @@ export function AboutSection() {
       icon: TrendingUp,
       title: "Measurable Impact",
       description:
-        "I don't rely on dreams alone. Any dream, no matter how preposterous, is somewhat achievable if you are willing to set tangible goals to make it a reality. We dreamed of going to space and landing on the Moon, but we only succeeded when we decided to roll up our sleeves and take concrete action, step by step while measuring them.",
+        "I don't rely on dreams alone. Any dream, no matter how preposterous, is somewhat achievable if you are willing to set tangible goals to make it a reality. We dreamed of going to space and landing on the Moon, but we only succeeded when we decided to roll up our sleeves and take concrete action, step by step, while carefully measuring them. That's how you make a difference",
     },
   ]
 
