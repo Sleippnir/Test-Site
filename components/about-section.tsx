@@ -96,7 +96,7 @@ export function AboutSection() {
           <div className="bg-slate-800 rounded-lg p-6 border border-slate-700">
             <h3 className="font-work-sans text-lg font-semibold text-slate-100 mb-4">Education</h3>
             <div className="space-y-2">
-              <p className="font-open-sans text-slate-100 font-medium">Master's Degree in Computer Science</p>
+              <p className="font-open-sans text-slate-100 font-medium"> Computer Science</p>
               <p className="font-open-sans text-sm text-slate-300">Universidad Nacional de Córdoba | 1999 - 2008</p>
             </div>
           </div>
