@@ -65,9 +65,7 @@ export function HeroSection() {
                 </span>
               </h1>
               <p className="font-open-sans text-lg sm:text-xl text-muted-foreground leading-relaxed">
-                Results-driven Technical Program Manager with a Master's degree in Computer Science and 15+ years of
-                experience driving technology programs across government, aerospace, and IT sectors. PMP certified with
-                expertise in AI adoption, infrastructure modernization, and cross-functional team leadership.
+                Eternal tech head, used to think I was just better at googling stuff than the average joe, turns out I have a knack for this. Lovingly referred to as MarcoGPT by friends. Usual last line of defense when a project is about to be declared FUBAR. 
               </p>
               <p className="font-open-sans text-base text-muted-foreground">📍 Frederick, MD, USA</p>
             </div>

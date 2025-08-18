@@ -52,9 +52,19 @@ export function AboutSection() {
     <section id="about" className="py-20 bg-slate-900">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="font-work-sans text-3xl sm:text-4xl font-bold text-slate-100 mb-4">About Marco</h2>
+          <h2 className="font-work-sans text-3xl sm:text-4xl font-bold text-slate-100 mb-4">About Me</h2>
           <p className="font-open-sans text-lg text-slate-300 max-w-3xl mx-auto leading-relaxed">
-            I specialize in bridging technical innovation with strategic business outcomes. My experience spans AI implementation, infrastructure modernization, and leading multicultural teams to deliver scalable solutions that drive organizational transformation.
+            {
+              "I’m the solution to your problem. If you’re here, you’ve either read my CV… or taken a spectacular wrong turn. In the first case, I’m confident I can help. Yes, even if I have no idea who you are. My point still stands. Worst case? We have a great conversation. In the second case, don't worry. "
+            }
+            <a
+              href="https://jumpstick.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-400 hover:text-blue-300 underline transition-colors duration-200"
+            >
+              You are in good hands too.
+            </a>
           </p>
         </div>
 
