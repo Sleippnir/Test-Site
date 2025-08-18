@@ -6,16 +6,23 @@ export function AboutSection() {
   const skills = [
     "Technical Program Management",
     "AI & Data Science",
-    "Agile Methodologies",
-    "Cloud Solutions (AWS)",
-    "Data Analysis",
-    "Risk Management",
-    "Infrastructure Modernization",
+    "Agile Methodology",
+    "Scrum Management",
+    "JIRA",
+    "Confluence",
+    "Risk Assessment",
+    "Stakeholder Engagement",
+    "Roadmap Planning",
+    "DevOps Practices",
+    "Cloud Computing (AWS/Azure/GCP)",
+    "CI/CD Pipeline Management",
+    "Project Scheduling (MS Project)",
+    "Data Analysis (SQL, Python)",
     "Cross-functional Leadership",
     "KPI Development",
     "Machine Learning",
     "Docker & Containerization",
-    "Stakeholder Management",
+    "Infrastructure Modernization",
     "Budget Management",
     "Team Development",
     "Process Optimization",
@@ -26,25 +33,25 @@ export function AboutSection() {
       icon: Users,
       title: "Cross-functional Leadership",
       description:
-        "Led hybrid teams across government, aerospace, and IT sectors, managing international teams and driving digital transformation for 15,000+ students.",
+        "My core belief is that you don't just lead people; you lead the culture. The greatest threat to any project is our natural tendency toward tribalism, which fractures teams and kills talent. I've made one of my core skills the action of actively cultivating a culture of teamwork and mutual understanding that dismantles those silos",
     },
     {
       icon: Target,
       title: "Technical Excellence",
       description:
-        "Architected CNN-based vehicle recognition models and supervised learning ensembles, achieving 82% accuracy and ROC AUC > 0.77 on real-world data.",
+        "For me, technical excellence is the foundation of effective leadership. You cannot strategically manage the 'When, Where, and What-ifs' of a program until you have mastered the technical 'What, How, and Why.' I make it a point to dive as deep as possible into the technologies my teams use. It's impossible to unleash the full potential of a tool or a team, without that fundamental understanding of the craft",
     },
     {
       icon: Lightbulb,
       title: "Innovation & AI Adoption",
       description:
-        "Spearheaded AI and data science initiatives, implementing scalable AWS APIs and full ELT pipelines for e-commerce revenue analytics.",
+        "I believe we are at a pivotal moment in technological history. AI is simultaneously not the simple silver bullet many are being sold, yet it's far more powerful than they can imagine. For me, driving AI adoption isn't just about implementing new features; it's about the responsibility to ethically guide the transformation it will bring. This is the opportunity of a lifetime, and it's why I've moved beyond theory to spearhead tangible initiatives.",
     },
     {
       icon: TrendingUp,
       title: "Measurable Impact",
       description:
-        "Delivered 95% satisfaction rates, reduced dropout rates by 20%, improved system performance by 25%, and secured $500K+ in funding.",
+        "I don't rely on dreams alone. Any dream, no matter how preposterous, is somewhat achievable if you are willing to set tangible goals to make it a reality. We dreamed of going to space and landing on the Moon, but we only succeeded when we decided to roll up our sleeves and take concrete action, step by step while measuring them.",
     },
   ]
 
@@ -55,7 +62,7 @@ export function AboutSection() {
           <h2 className="font-work-sans text-3xl sm:text-4xl font-bold text-slate-100 mb-4">About Me</h2>
           <p className="font-open-sans text-lg text-slate-300 max-w-3xl mx-auto leading-relaxed">
             {
-              "I’m the solution to your problem. If you’re here, you’ve either read my CV… or taken a spectacular wrong turn. In the first case, I’m confident I can help. Yes, even if I have no idea who you are. My point still stands. Worst case? We have a great conversation. In the second case, don't worry. "
+              "I’m the solution to your problem. If you’re here, you’ve either read my CV… or taken a spectacular wrong turn. In the first case, I’m confident I can help. Yes, even if I have no idea who you are, my point still stands. Worst case? We have a great conversation. In the second case, don't worry. "
             }
             <a
               href="https://jumpstick.com/"

@@ -35,12 +35,12 @@ export function ContactSection() {
     {
       icon: Github,
       label: "GitHub",
-      href: "#",
+      href: "https://github.com/Sleippnir",
     },
     {
       icon: Calendar,
       label: "Schedule Meeting",
-      href: "#",
+      href: "https://calendar.app.google/rPhZ1FGSUdQ1Ay5Q9",
     },
   ]
 
