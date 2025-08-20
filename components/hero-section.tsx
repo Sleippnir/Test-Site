@@ -65,7 +65,9 @@ export function HeroSection() {
                 </span>
               </h1>
               <p className="font-open-sans text-lg sm:text-xl text-muted-foreground leading-relaxed">
-                Eternal tech head, used to think I was just better at googling stuff than the average joe, turns out I have a knack for this. Lovingly referred to as MarcoGPT by friends. Usual last line of defense when a project is about to be declared FUBAR. 
+                Eternal tech head, used to think I was just better at googling stuff than the average joe, turns out I
+                have a knack for this. Lovingly referred to as MarcoGPT by friends. Usual last line of defense when a
+                project is about to be declared FUBAR.
               </p>
               <p className="font-open-sans text-base text-muted-foreground">📍 Frederick, MD, USA</p>
             </div>
@@ -80,7 +82,13 @@ export function HeroSection() {
               </Button>
               <Button
                 variant="outline"
-                className="font-open-sans font-medium border-primary text-primary hover:bg-primary hover:text-primary-foreground bg-transparent"
+                className="font-open-sans font-medium border-slate-400 text-slate-100 hover:bg-slate-100 hover:text-slate-900 bg-transparent border-2"
+                onClick={() =>
+                  window.open(
+                    "https://drive.google.com/file/d/1mD0lP04zao1DoU-ArQ2g7an2YsWzNni0/view?usp=sharing",
+                    "_blank",
+                  )
+                }
               >
                 Download Resume
               </Button>
@@ -90,7 +98,7 @@ export function HeroSection() {
               <Button
                 variant="ghost"
                 size="sm"
-                className="text-muted-foreground hover:text-accent"
+                className="text-slate-300 hover:text-accent border border-slate-600 hover:border-accent bg-slate-800/50 hover:bg-slate-700/50"
                 onClick={() => window.open("mailto:pantalone.marco@gmail.com", "_blank")}
               >
                 <Mail className="h-5 w-5" />
@@ -98,7 +106,7 @@ export function HeroSection() {
               <Button
                 variant="ghost"
                 size="sm"
-                className="text-muted-foreground hover:text-accent"
+                className="text-slate-300 hover:text-accent border border-slate-600 hover:border-accent bg-slate-800/50 hover:bg-slate-700/50"
                 onClick={() => window.open("https://linkedin.com/in/pantalonemarco", "_blank")}
               >
                 <Linkedin className="h-5 w-5" />
@@ -106,7 +114,7 @@ export function HeroSection() {
               <Button
                 variant="ghost"
                 size="sm"
-                className="text-muted-foreground hover:text-accent"
+                className="text-slate-300 hover:text-accent border border-slate-600 hover:border-accent bg-slate-800/50 hover:bg-slate-700/50"
                 onClick={() => window.open("https://github.com/Sleippnir", "_blank")}
               >
                 <Github className="h-5 w-5" />
