@@ -1,6 +1,6 @@
 import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { Users, Target, Lightbulb, TrendingUp } from "lucide-react"
+import { Combine, Target, BrainCog, TrendingUp } from "lucide-react"
 
 export function AboutSection() {
   const skills = [
@@ -30,22 +30,22 @@ export function AboutSection() {
 
   const competencies = [
     {
-      icon: Users,
+      icon: Combine,
       title: "Cross-functional Leadership",
       description:
-        "My core belief is that you don't just lead people; you lead the culture. The greatest threat to any project is our natural tendency toward tribalism, which fractures teams and kills talent. I've made one of my core skills the action of actively cultivating a culture of teamwork and mutual understanding that dismantles those silos",
+        "My core belief is that you don't just lead people; you lead the culture. Perhaps the greatest threat to any big project is our natural tendency toward tribalism, which fractures teams and kills talent. I've made one of my core skills the action of actively cultivating a culture of teamwork and mutual understanding that dismantles those silos",
     },
     {
       icon: Target,
       title: "Technical Excellence",
       description:
-        "For me, technical excellence is the foundation of effective leadership. You cannot strategically manage the 'When, Where, and What-ifs' of a program until you have mastered the technical 'What, How, and Why.' I make it a point to dive as deep as possible into the technologies my teams use. It's impossible to unleash the full potential of a tool or a team, without that fundamental understanding of the craft",
+        "For me, technical excellence is a foundation of effective leadership. You cannot strategically manage the 'When, Where, and What-ifs' of a program until you have properly grasped the technical 'What, How, and Why.' I make it a point to dive as deep as possible into the technologies my teams use. It's impossible to unleash the full potential of a tool or a team, without understanding the craft",
     },
     {
-      icon: Lightbulb,
+      icon: BrainCog,
       title: "Innovation & AI Adoption",
       description:
-        "I believe we are at a pivotal moment in technological history. AI is simultaneously not the simple silver bullet many are being sold, yet it's far more powerful than they can imagine. For me, driving AI adoption isn't just about implementing new features; it's about the responsibility to ethically guide the transformation it will bring. This is the opportunity of a lifetime, and it's why I've moved beyond theory to spearhead tangible initiatives.",
+        "I believe we are at a pivotal moment in technological history. AI is simultaneously not the simple silver bullet many are being sold, yet it's far more powerful than they can imagine. For me, driving AI adoption isn't just about implementing new features; it's about the responsibility to ethically guide the transformation it will bring. This is the opportunity of a lifetime, and it's why I've moved beyond theory to make changes in the real world.",
     },
     {
       icon: TrendingUp,
