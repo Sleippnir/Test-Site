@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button"
 import { ArrowDown, Mail, Linkedin, Github } from "lucide-react"
 import { useState, useEffect } from "react"
 
-export default function HeroSection() {
+export function HeroSection() {
   const [isHovering, setIsHovering] = useState(false)
   const [showChaos, setShowChaos] = useState(false)
   const [hoverTimer, setHoverTimer] = useState<NodeJS.Timeout | null>(null)
