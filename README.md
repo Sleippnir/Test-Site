@@ -12,7 +12,7 @@ Any changes you make to your deployed app will be automatically pushed to this r
 
 ## Deployment
 
-Project is live at:
+Your project is live at:
 
 **[https://vercel.com/pantalonemarco-1203s-projects/v0-program-manager-portfolio](https://vercel.com/pantalonemarco-1203s-projects/v0-program-manager-portfolio)**
 

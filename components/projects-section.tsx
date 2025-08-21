@@ -11,18 +11,16 @@ export function ProjectsSection() {
       teamSize: "Junior contributors",
       location: "Remote",
       description:
-        "Leading technical program for AI and data science initiatives, architecting CNN-based vehicle recognition models and supervised learning ensembles for credit risk analysis.",
+        "I’ve always had a genuine interest in ML, but I’d be lying if I said I saw the rise of LLMs coming. As my kids became more independent, I decided to dive in. Lacking formal AI program management experience, I spent five months studying the landscape before joining the team at Anyone AI. It was a familiar feeling: a completely new context. But I had a career's worth of experience connecting the dots between technology and people. I found new team dynamics and new types of projects, but this time I could draw from all my previous roles to tackle mentorship and challenges with a confident smile. I'll let the recent testimonials speak for themselves, as my focus was simply on doing what the team needed. Now, I'm ready for the next challenge.",
       achievements: [
-        "Deployed CNN-based vehicle recognition model as scalable AWS API with 82% accuracy",
-        "Implemented supervised learning ensembles (DecisionTree, XGBoost, LightGBM) for 350,000+ transactions",
-        "Achieved ROC AUC > 0.77 for credit risk segmentation",
-        "Engineered full ELT pipeline for e-commerce revenue analytics",
-        "Mentored junior contributors through end-to-end ML project lifecycles",
+        "Accelerated the ELT pipeline development lifecycle by 30% from end to end.",
+        "Enabled a strategic overhaul of a distribution network by delivering a new analytics system.",
+        "Increased engineer retention and cut onboarding time by 50% through direct mentorship.",
       ],
-      technologies: ["Python", "AWS", "Docker", "CNN", "XGBoost", "LightGBM", "SQL", "SQLite"],
+      technologies: ["Python", "AWS", "Docker", "Data Science", "XGBoost", "LightGBM", "SQL", "SQLite"],
       image:
         "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/anyone%20ai.jpg-DS1cPfe4BD5Imqw3W2BEHPAzxYx5sn.jpeg",
-      link: "https://chatgpt.com/g/g-6866ea704d3c81918bdc1a87274fab00-anyone-ai-sprint-02-tutor-cyber-joao",
+      link: "https://chatgpt.com/g/g-6866ea704d3c81918bdc1a872ยานfab00-anyone-ai-sprint-02-tutor-cyber-joao",
     },
     {
       title: "Digital Transformation for Education",
@@ -31,14 +29,11 @@ export function ProjectsSection() {
       teamSize: "Hybrid teams",
       budget: "$500K+ secured",
       description:
-        "Directed education-focused digital transformation program, improving transition outcomes for 15,000+ students and increasing first-year university enrollment by 10%.",
+        "Parenthood and the need for more flexibility led me to 'scale back' (or so I thought) and take a fully remote position with the Ministry of Human Capital in my home country. By now, I was more seasoned, so the redefined stakes and challenges were less of a surprise. Managing long-term projects in an inherently unstable economy made budgeting and logistics a true exercise in ingenuity, requiring near-oracular levels of forecasting and risk management. Influencing principals and directors at over 20 institutions to join the initiative, all while holding no formal power, was demanding. But seeing the results of that change directly impact students was by far the most satisfying part of any program I've led. My other endeavors certainly changed lives, but here, instead of just proudly overachieving on KPIs, I got to see the human results first-hand and be thanked by the people we were helping.",
       achievements: [
-        "Improved transition outcomes for 15,000+ students",
-        "Increased first-year university enrollment by 10%",
-        "Achieved 95% satisfaction rate among students and educators",
-        "Reduced student dropout rates by 20% through data-informed enhancements",
-        "Managed stakeholder engagement with 20+ educational institutions",
-        "Facilitated 50+ workshops to align goals and secure funding",
+        "Achieved 95% on-time, on-budget project delivery via a new governance framework.",
+        "Cut procurement costs by 15% and inventory spoilage by 25% by directing the supply chain.",
+        "Aligned cross-team dependencies for 15+ concurrent projects through quarterly planning.",
       ],
       technologies: ["Data Analysis", "KPI Tracking", "Stakeholder Management", "Workshop Facilitation"],
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/education-oLAmE6WhmSfBL7aGKnfZn5UQARpAwA.png",
@@ -51,39 +46,35 @@ export function ProjectsSection() {
       teamSize: "International teams",
       location: "USA",
       description:
-        "Spearheaded technical infrastructure upgrades supporting satellite simulation and data processing, managing NASA-awarded project resources.",
+        "After a stint managing tech and information architecture for a software company, an opportunity took me to what I thought was a 'small' lab at UCF. Boy, was I wrong. The data was immense, and the stakes were astronomical. That 20-person lab was part of a constellation of brilliant international collaborators. That more decentralized yet still global scope brought new challenges. While I had experience in procurement, moving sensitive equipment between borders and dealing with diverse government institutions was a whole new endeavor, not only in matters of a very particular kind of red tape, but in understanding an industry that wasn't always purely driven by profit. Observing and encouraging people in their academic growth was a surprisingly contrasting dynamic compared to helping colleagues in the private sector. Most importantly, it was my first time working hand-in-hand with people from wonderfully diverse cultures and backgrounds. While I'd collaborated remotely before, I never fully grasped the depth of that diversity until I was there, dealing with their worries, sharing their needs, and, in some cases, forming friendships I'll cherish for life.",
       achievements: [
-        "Improved system performance and reduced timelines by 25%",
-        "Enhanced data workflows by 25% through KPI implementation",
-        "Accelerated decision-making processes across teams",
-        "Ensured on-time, within-budget delivery of NASA projects",
-        "Managed international teams effectively",
+        "Orchestrated global logistics for $5M+ in sensitive satellite components, ensuring zero delays.",
+        "Spearheaded infrastructure upgrades that doubled the lab's research capacity.",
+        "Delivered all project milestones on time and 5% under budget.",
       ],
       technologies: ["Satellite Simulation", "Data Processing", "Infrastructure", "Project Management"],
       image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/hirad-ANjXTpPOWvxHfElsBb7D1FVGls1m4V.avif",
       link: "https://airbornescience.nasa.gov/instrument/Hurricane_Imaging_Radiometer",
     },
     {
-      title: "Global Data Protection & Storage",
+      title: "Global Data Protection & Storage in the Pharmaceutical Industry",
       company: "IBM Argentina",
       duration: "April 2009 - May 2012",
       teamSize: "Global teams",
       location: "Argentina",
       description:
-        "Managed global data protection initiatives, maintaining high system availability and optimizing disaster recovery processes.",
+        "This was my first time in charge of a truly massive system—one that, I confess, I didn't fully understand at the time. The program's goal was to consolidate diverse global sites into a unified platform, something that had never been done at this scale in the field. When I arrived, and for some time after, everything felt constantly on the verge of going belly-up. It was also my first encounter with global procurement, and I saw how quickly silos formed between teams. I didn't have a name for it back then, but I instinctively worked to break them down, noticing that teams perform best when they understand each other's needs instead of 'othering' them. Something broke and I learned something new almost every day. It was so much fun.",
       achievements: [
-        "Maintained 99.9% system availability",
-        "Reduced technical debt by 40% through migration projects",
-        "Improved ticket resolution time by 25% with ServiceNow",
-        "Optimized disaster recovery processes globally",
-        "Led standardization projects across regions",
+        "Established 'fire-and-forget' reliability for on-time, on-budget hardware procurement.",
+        "Led ServiceNow migration, achieving 95% adoption and 25% faster ticket resolution.",
+        "Headed a unification program that cut deployment cycles by 50% and reduced defects.",
       ],
-      technologies: ["Data Protection", "ServiceNow", "Disaster Recovery", "System Migration"],
+      technologies: ["Data Protection", "Global Compliance", "Disaster Recovery", "Procurement"],
       image:
         "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/robot%20library%20ibm.jpg-vzBzCqmxX6zHd9gsyirXHXLGZ0QUWz.jpeg",
       link: "https://www.youtube.com/watch?v=3Yh9OddmgS0",
     },
-  ]
+  ];
 
   return (
     <section id="projects" className="py-20 bg-slate-950">
@@ -91,9 +82,7 @@ export function ProjectsSection() {
         <div className="text-center mb-16">
           <h2 className="font-work-sans text-3xl sm:text-4xl font-bold text-slate-100 mb-4">Professional Experience</h2>
           <p className="font-open-sans text-lg text-slate-300 max-w-3xl mx-auto leading-relaxed">
-            15+ years of technical program management across healthcare, government, aerospace, software development,
-            and education sectors, building teams that deliver complex initiatives, drive organizational transformation,
-            and create measurable business impact.
+            This is not a section for KPMs and ROI (ok, I will use them a little as a TL;DR, but not the purpose), This is the human side of my professional experience, if you happen to want to know me better. After all the most immeasurable impact of my carrer was the one on myself.
           </p>
         </div>
 
