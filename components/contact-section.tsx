@@ -9,8 +9,8 @@ export function ContactSection() {
     {
       icon: Mail,
       label: "Email",
-      value: "pantalone.marco@gmail.com",
-      href: "mailto:pantalone.marco@gmail.com",
+      value: "me@pantalonemarco.com",
+      href: "mailto:me@pantalonemarco.com",
     },
     {
       icon: Phone,
@@ -108,14 +108,14 @@ export function ContactSection() {
                 <div>
                   <label className="font-open-sans text-sm font-medium text-white mb-2 block">First Name</label>
                   <Input
-                    placeholder="John"
+                    placeholder="Warren"
                     className="font-open-sans bg-gray-700 border-gray-600 text-white placeholder-gray-400"
                   />
                 </div>
                 <div>
                   <label className="font-open-sans text-sm font-medium text-white mb-2 block">Last Name</label>
                   <Input
-                    placeholder="Doe"
+                    placeholder="Buffet"
                     className="font-open-sans bg-gray-700 border-gray-600 text-white placeholder-gray-400"
                   />
                 </div>
@@ -124,7 +124,7 @@ export function ContactSection() {
                 <label className="font-open-sans text-sm font-medium text-white mb-2 block">Email</label>
                 <Input
                   type="email"
-                  placeholder="john.doe@example.com"
+                  placeholder="warren.buffet@acme.com"
                   className="font-open-sans bg-gray-700 border-gray-600 text-white placeholder-gray-400"
                 />
               </div>
@@ -152,7 +152,7 @@ export function ContactSection() {
         {/* Footer */}
         <div className="mt-20 pt-8 border-t border-gray-700 text-center">
           <p className="font-open-sans text-gray-400">
-            © 2024 Marco Pantalone. Built with passion for technical program management excellence.
+            © 2025 Marco Pantalone. Built with passion for technical program management excellence.
           </p>
         </div>
       </div>
