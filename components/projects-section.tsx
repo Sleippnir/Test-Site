@@ -82,7 +82,7 @@ export function ProjectsSection() {
         <div className="text-center mb-16">
           <h2 className="font-work-sans text-3xl sm:text-4xl font-bold text-slate-100 mb-4">Professional Experience</h2>
           <p className="font-open-sans text-lg text-slate-300 max-w-3xl mx-auto leading-relaxed">
-            This is not a section for KPMs and ROIs (ok, I migt use them a little as a TL;DR, but not the purpose). This is the human side of my professional experience, if you happen to want to know me better. After all, the most immeasurable impact of my carrer was the one on myself.
+            This is not a section for KPMs and ROIs (ok, I migth use them a little as a TL;DR, but not the purpose). This is the human side of my professional experience, if you happen to want to know me better. After all, the most immeasurable impact of my carrer was the one it ha on myself.
           </p>
         </div>
 
