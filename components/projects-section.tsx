@@ -20,7 +20,7 @@ export function ProjectsSection() {
       technologies: ["Python", "AWS", "Docker", "Data Science", "XGBoost", "LightGBM", "SQL", "SQLite"],
       image:
         "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/anyone%20ai.jpg-DS1cPfe4BD5Imqw3W2BEHPAzxYx5sn.jpeg",
-      link: "https://chatgpt.com/g/g-6866ea704d3c81918bdc1a872ยานfab00-anyone-ai-sprint-02-tutor-cyber-joao",
+      link: "https://chatgpt.com/g/g-6866ea704d3c81918bdc1a87274fab00-anyone-ai-sprint-02-tutor-cyber-joao",
     },
     {
       title: "Digital Transformation for Education",
