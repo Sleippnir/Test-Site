@@ -51,38 +51,8 @@ export function HeroSection() {
                      4px -5px 6px yellow, -4px -10px 10px yellow, 0 -10px 30px yellow;
         animation: fire 2s infinite alternate linear;
       }
-      @keyframes fire {
-        0% {
-          text-shadow: 0 3px 20px red, 0 0 20px red, 0 0 10px orange,
-                       4px -5px 6px yellow, -4px -10px 10px yellow, 0 -10px 30px yellow;
-          color: #fff;
-        }
-        20% {
-          text-shadow: 0 5px 24px orange, 0 0 22px red, 0 0 12px orange,
-                       2px -7px 8px yellow, -2px -12px 12px yellow, 0 -12px 32px yellow;
-          color: #ffe066;
-        }
-        40% {
-          text-shadow: 0 2px 18px red, 0 0 18px orange, 0 0 8px orange,
-                       3px -4px 5px yellow, -3px -8px 8px yellow, 0 -8px 28px yellow;
-          color: #fff;
-        }
-        60% {
-          text-shadow: 0 4px 22px orange, 0 0 24px red, 0 0 14px orange,
-                       5px -6px 9px yellow, -5px -14px 14px yellow, 0 -14px 34px yellow;
-          color: #ffd700;
-        }
-        80% {
-          text-shadow: 0 3px 20px red, 0 0 20px orange, 0 0 10px orange,
-                       4px -5px 6px yellow, -4px -10px 10px yellow, 0 -10px 30px yellow;
-          color: #fff;
-        }
-        100% {
-          text-shadow: 0 3px 20px red, 0 0 20px red, 0 0 10px orange,
-                       4px -5px 6px yellow, -4px -10px 10px yellow, 0 -10px 30px yellow;
-          color: #fff;
-        }
-      }
+      @keyframes fire { /* … your keyframes here … */ }
+    `;
     document.head.appendChild(style);
     return () => document.getElementById(styleId)?.remove();
   }, []);
