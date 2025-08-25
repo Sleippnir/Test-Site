@@ -60,10 +60,7 @@ export function HeroSection() {
           // pick a new random avatar
           const next =
             avatarList[Math.floor(Math.random() * avatarList.length)];
-          setCurrentAvatar(next);
-        } else {
-          setCurrentAvatar("/avatars/default.jpg");
-        }
+          setCurrentAvatar(next);   
       },
       { threshold: 0.5 }
     );
