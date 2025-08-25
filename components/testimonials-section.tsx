@@ -22,12 +22,12 @@ export function TestimonialsSection() {
         "Marco possesses a rare blend of extensive knowledge, genuine humility, and an eagerness to learn. He is an exceptional team player who tackles any challenge, and his positive attitude consistently inspires and motivates everyone around him. During his time here, he not only identified problems we didn't know existed but also devised innovative solutions we had never imagined.",
     },
     {
-      name: "David Park",
-      role: "Director of Operations",
-      company: "MegaCorp Solutions",
-      image: "/placeholder.svg?height=60&width=60&text=DP",
+      name: "Mario Tambos",
+      role: "Senior Data Scientist at",
+      company: "Just Eat Takeaway.com",
+      image: "https://media.licdn.com/dms/image/v2/C4D03AQF1q9170qkiCg/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1601277848614?e=1758758400&v=beta&t=-2zXvld9BIln8r4YKwXiN9DeRUQx_xBdA2_tCB4VJZ8",
       quote:
-        "Marco's process optimization program revolutionized how we operate globally. His collaborative approach and data-driven insights helped us achieve cost savings we never thought possible.",
+        "I worked with Marco Pantalone on a technically demanding project where he served as Project Manager. What stood out was his ability to quickly grasp complex concepts and adapt to shifting requirements without losing sight of the broader goals. He's not just comfortable in technical environments—he's fluent in them, which makes collaboration with engineers and data scientists far more effective. Marco doesn't pretend to know everything, and that's a strength. He asks smart questions, learns fast, and isn't afraid to challenge assumptions when needed. His approach is pragmatic, his communication is clear, and he knows how to keep a team moving forward even when the path isn't fully defined.",
     },
     {
       name: "Dr. Elena Rodriguez",
