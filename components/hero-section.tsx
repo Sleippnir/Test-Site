@@ -4,6 +4,8 @@ import { Button } from "@/components/ui/button";
 import { ArrowDown, Mail, Linkedin, Github } from "lucide-react";
 import { useState, useEffect, useRef } from "react";
 
+// your GitHub avatar as the on-load image
+const originalAvatar = "https://avatars.githubusercontent.com/u/13057889?v=4";
 // 1. Full list of everything in public/avatars:
 const avatarList = [
   "/avatars/AdventureTimestyle.png",
@@ -19,6 +21,9 @@ const avatarList = [
   "/avatars/simpsonsstyle.png",
   "/avatars/stevenuniversestyl.png",
 ];
+
+// start with your GitHub avatar
+const [currentAvatar, setCurrentAvatar] = useState(originalAvatar);
 
 export function HeroSection() {
   // existing state…
