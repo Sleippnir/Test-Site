@@ -1,103 +1,130 @@
-"use client";
+"use client"
 
-import { Button } from "@/components/ui/button";
-import { ArrowDown, Mail, Linkedin, Github } from "lucide-react";
-import { useState, useEffect, useRef } from "react";
-
-const avatarList = [
-  "/avatars/avatar1.jpg",
-  "/avatars/avatar2.jpg",
-  "/avatars/avatar3.jpg",
-  "/avatars/avatar4.jpg",
-];
+import { Button } from "@/components/ui/button"
+import { ArrowDown, Mail, Linkedin, Github } from "lucide-react"
+import { useState, useEffect } from "react"
 
 export function HeroSection() {
-  const [isHovering, setIsHovering] = useState(false);
-  const [showChaos, setShowChaos] = useState(false);
-  const [hoverTimer, setHoverTimer] = useState<NodeJS.Timeout | null>(null);
-  const [currentAvatar, setCurrentAvatar] = useState("/avatars/default.jpg");
-  const avatarRef = useRef<HTMLDivElement>(null);
+  const [isHovering, setIsHovering] = useState(false)
+  const [showChaos, setShowChaos] = useState(false)
+  const [hoverTimer, setHoverTimer] = useState<NodeJS.Timeout | null>(null)
 
-  // 🔥 Inject fire-text CSS
+  // This useEffect hook injects the custom CSS for the fire effect into the document's head.
+  // It runs only once when the component mounts and cleans up after itself when it unmounts.
   useEffect(() => {
     const styleId = "fire-text-style";
-    if (document.getElementById(styleId)) return;
+    // Avoid adding the style if it already exists
+    if (document.getElementById(styleId)) {
+      return;
+    }
 
     const style = document.createElement("style");
     style.id = styleId;
+    // The new CSS for the fire effect, provided by the user.
+    // It has been adapted to use a class selector (.fire-text) for better targeting.
     style.innerHTML = `
       @import url('https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&display=swap');
+
       .fire-text {
         font-family: 'UnifrakturMaguntia', cursive;
-        font-size: 2rem;
+        font-size: 2rem; /* Adjusted font size for the new font */
         color: #fff;
-        text-shadow: 0 3px 20px red, 0 0 20px red, 0 0 10px orange,
-                     4px -5px 6px yellow, -4px -10px 10px yellow, 0 -10px 30px yellow;
+        text-shadow: 0 3px 20px red,
+                     0 0 20px red,
+                     0 0 10px orange,
+                     4px -5px 6px yellow,
+                     -4px -10px 10px yellow,
+                     0 -10px 30px yellow;
         animation: fire 2s infinite alternate linear;
       }
+
       @keyframes fire {
-        0% { text-shadow: 0 3px 20px red, 0 0 20px red, 0 0 10px orange,
-             4px -5px 6px yellow, -4px -10px 10px yellow, 0 -10px 30px yellow; }
-        25% { text-shadow: 0 3px 20px red, 0 0 20px red, 0 0 10px orange,
-              -2px -5px 5px yellow, 3px -10px 10px yellow, -4px -15px 20px yellow; }
-        50% { text-shadow: 0 3px 20px red, 0 0 20px red, 0 -5px 10px orange,
-              3px -10px 10px yellow, -4px -15px 20px yellow, 2px -20px 30px yellow; }
-        75% { text-shadow: 0 3px 20px red, 0 0 20px red, 0 -5px 10px orange,
-              3px -10px 5px yellow, 2px -20px 30px yellow, 0 -25px 40px yellow; }
-        100% { text-shadow: 0 3px 20px red, 0 0 10px red, 0 0 0 orange,
-               0 0 5px yellow, -2px -5px 5px yellow, 4px -10px 10px yellow; }
+          0% {
+              text-shadow: 0 3px 20px red,
+                           0 0 20px red,
+                           0 0 10px orange,
+                           4px -5px 6px yellow,
+                           -4px -10px 10px yellow,
+                           0 -10px 30px yellow;
+            }
+          25% {
+                text-shadow: 0 3px 20px red,
+                             0 0 20px red,
+                             0 0 10px orange,
+                             -2px -5px 5px yellow,
+                             3px -10px 10px yellow,
+                             -4px -15px 20px yellow;
+            }
+          50% {
+                text-shadow: 0 3px 20px red,
+                             0 0 20px red,
+                             0 -5px 10px orange,
+                             3px -10px 10px yellow,
+                             -4px -15px 20px yellow,
+                             2px -20px 30px yellow;
+            }
+          75% {
+                text-shadow: 0 3px 20px red,
+                             0 0 20px red,
+                             0 -5px 10px orange,
+                             3px -10px 5px yellow,
+                             2px -20px 30px yellow,
+                             0 -25px 40px yellow;
+            }
+          100% {
+                text-shadow: 0 3px 20px red,
+                             0 0 10px red,
+                             0 0 0 orange,
+                             0 0 5px yellow,
+                             -2px -5px 5px yellow,
+                             4px -10px 10px yellow;
+            }
       }
     `;
     document.head.appendChild(style);
+
+    // Cleanup function to remove the style when the component unmounts
     return () => {
       const styleElement = document.getElementById(styleId);
-      if (styleElement) document.head.removeChild(styleElement);
+      if (styleElement) {
+        document.head.removeChild(styleElement);
+      }
     };
   }, []);
 
-  // 🌀 Avatar scroll observer
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (!entry.isIntersecting) {
-          const nextAvatar = avatarList[Math.floor(Math.random() * avatarList.length)];
-          setCurrentAvatar(nextAvatar);
-        } else {
-          setCurrentAvatar("/avatars/default.jpg");
-        }
-      },
-      { threshold: 0.5 }
-    );
-    if (avatarRef.current) observer.observe(avatarRef.current);
-    return () => observer.disconnect();
-  }, []);
 
-  // 🧠 Chaos hover logic
   const handleMouseEnter = () => {
-    setIsHovering(true);
-    const timer = setTimeout(() => setShowChaos(true), 2000);
-    setHoverTimer(timer);
-  };
+    setIsHovering(true)
+    const timer = setTimeout(() => {
+      setShowChaos(true)
+    }, 2000)
+    setHoverTimer(timer)
+  }
 
   const handleMouseLeave = () => {
-    setIsHovering(false);
-    setShowChaos(false);
+    setIsHovering(false)
+    setShowChaos(false)
     if (hoverTimer) {
-      clearTimeout(hoverTimer);
-      setHoverTimer(null);
+      clearTimeout(hoverTimer)
+      setHoverTimer(null)
     }
-  };
+  }
 
   useEffect(() => {
+    // Cleanup timer on component unmount
     return () => {
-      if (hoverTimer) clearTimeout(hoverTimer);
-    };
-  }, [hoverTimer]);
+      if (hoverTimer) {
+        clearTimeout(hoverTimer)
+      }
+    }
+  }, [hoverTimer])
 
   const scrollToProjects = () => {
-    const element = document.getElementById("projects");
-    if (element) element.scrollIntoView({ behavior: "smooth" });
-  };
+    const element = document.getElementById("projects")
+    if (element) {
+      element.scrollIntoView({ behavior: "smooth" })
+    }
+  }
 
   return (
     <section
@@ -106,14 +133,15 @@ export function HeroSection() {
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
-          {/* Text Section */}
           <div className="space-y-8">
             <div className="space-y-4">
               <h1 className="font-work-sans text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight text-slate-400">
                 Marco Pantalone
                 <span
                   className={`block transition-all duration-500 cursor-default mt-2 font-open-sans ${
-                    showChaos ? "fire-text" : "text-accent text-lg sm:text-xl lg:text-2xl"
+                    showChaos
+                      ? "fire-text"
+                      : "text-accent text-lg sm:text-xl lg:text-2xl"
                   }`}
                   onMouseEnter={handleMouseEnter}
                   onMouseLeave={handleMouseLeave}
@@ -143,7 +171,7 @@ export function HeroSection() {
                 onClick={() =>
                   window.open(
                     "https://drive.google.com/file/d/1vKNb41hGzb6LEHgFsBPlgQF7i6VJChb6/view?usp=drive_link",
-                    "_blank"
+                    "_blank",
                   )
                 }
               >
@@ -156,7 +184,7 @@ export function HeroSection() {
                 variant="ghost"
                 size="icon"
                 className="text-slate-300 hover:text-accent border border-slate-600 hover:border-accent bg-slate-800/50 hover:bg-slate-700/50 rounded-full"
-                onClick={() => window.open("mailto:pantalone.marco@gmail.com")}
+                onClick={() => window.open("mailto:pantalone.marco@gmail.com", "_blank")}
               >
                 <Mail className="h-5 w-5" />
               </Button>
@@ -176,4 +204,22 @@ export function HeroSection() {
               >
                 <Github className="h-5 w-5" />
               </Button>
-            </div
+            </div>
+          </div>
+
+          <div className="flex justify-center lg:justify-end">
+            <div className="relative">
+              <div className="w-80 h-80 rounded-full bg-gradient-to-br from-accent/20 to-primary/20 flex items-center justify-center">
+                <img
+                  src="https://avatars.githubusercontent.com/u/13057889?s=400&u=a66365234a03e128f48a646216370e1da0eace47&v=4"
+                  alt="Marco Pantalone - Technical Program Manager"
+                  className="w-72 h-72 rounded-full object-cover border-4 border-gray-800 shadow-xl"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  )
+}
