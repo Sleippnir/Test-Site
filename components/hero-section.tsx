@@ -23,13 +23,13 @@ const avatarList = [
 ];
 
 // start with your GitHub avatar
-const [currentAvatar, setCurrentAvatar] = useState(originalAvatar);
 
 export function HeroSection() {
   // existing state…
   const [isHovering, setIsHovering] = useState(false);
   const [showChaos, setShowChaos] = useState(false);
   const [hoverTimer, setHoverTimer] = useState<NodeJS.Timeout | null>(null);
+  const [currentAvatar, setCurrentAvatar] = useState(originalAvatar);
 
   // new avatar‐swap state + ref
   const [currentAvatar, setCurrentAvatar] = useState("/avatars/default.jpg");
