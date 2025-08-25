@@ -29,10 +29,10 @@ export function HeroSection() {
   const [isHovering, setIsHovering] = useState(false);
   const [showChaos, setShowChaos] = useState(false);
   const [hoverTimer, setHoverTimer] = useState<NodeJS.Timeout | null>(null);
-  const [currentAvatar, setCurrentAvatar] = useState(originalAvatar);
+
 
   // new avatar‐swap state + ref
-  const [currentAvatar, setCurrentAvatar] = useState("/avatars/default.jpg");
+  const [currentAvatar, setCurrentAvatar] = useState(originalAvatar);
   const avatarRef = useRef<HTMLDivElement>(null);
 
   // fire‐text CSS injection (unchanged)…
