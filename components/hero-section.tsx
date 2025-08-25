@@ -6,18 +6,18 @@ import { useState, useEffect, useRef } from "react";
 
 // 1. Full list of everything in public/avatars:
 const avatarList = [
-  "/avatars/Adventure Time style.png",
-  "/avatars/Berserk style.png",
+  "/avatars/AdventureTimestyle.png",
+  "/avatars/Berserkstyle.png",
   "/avatars/CLAMP.png",
-  "/avatars/fist of the nort.png",
-  "/avatars/Gravity Falls style.png",
+  "/avatars/fistofthenort.png",
+  "/avatars/GravityFallsstyle.png",
   "/avatars/jojo.png",
-  "/avatars/kaiji ultimate survi.png",
+  "/avatars/kaijiultimatesurvi.png",
   "/avatars/MarcoGhibli.jpg",
-  "/avatars/minecraft .png",
-  "/avatars/Osamu tezuka.png",
-  "/avatars/simpsons style.png",
-  "/avatars/steven universe styl.png",
+  "/avatars/minecraft.png",
+  "/avatars/Osamutezuka.png",
+  "/avatars/simpsonsstyle.png",
+  "/avatars/stevenuniversestyl.png",
 ];
 
 export function HeroSection() {
