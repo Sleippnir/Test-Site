@@ -195,10 +195,6 @@ export function HeroSection() {
                 />
               </div>
             </div>
-            {/* 3. Filename on screen */}
-            <p className="mt-4 text-sm text-slate-400">
-              {currentFilename}
-            </p>
           </div>
         </div>
       </div>
