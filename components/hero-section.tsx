@@ -94,9 +94,7 @@ export function HeroSection() {
     document.getElementById("projects")?.scrollIntoView({ behavior: "smooth" });
   };
 
-  // helper to strip path → filename
-  const currentFilename = currentAvatar.split("/").pop();
-
+ 
   return (
     <section
       id="home"
