@@ -120,7 +120,7 @@ export function HeroSection() {
                 </span>
               </h1>
               <p className="font-open-sans text-lg sm:text-xl text-slate-400 leading-relaxed">
-                Eternal tech head… project is about to be declared FUBAR.
+                Eternal tech head, used to think I was just better at googling stuff than the average joe, turns out I have a knack for this. Lovingly referred to as MarcoGPT by friends. Usual last line of defense when a project is about to be declared FUBAR.
               </p>
               <p className="font-open-sans text-base text-slate-500">
                 📍 Frederick, MD, USA
