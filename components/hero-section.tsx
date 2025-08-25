@@ -65,13 +65,15 @@ export function HeroSection() {
           // pick a new random avatar
           const next =
             avatarList[Math.floor(Math.random() * avatarList.length)];
-          setCurrentAvatar(next);   
-      },
+          setCurrentAvatar(next);
+        }                   // ← close the `if` block
+      },                    // ← close the arrow function here
       { threshold: 0.5 }
     );
-    avatarRef.current && obs.observe(avatarRef.current);
+
+    if (avatarRef.current) obs.observe(avatarRef.current);
     return () => obs.disconnect();
-  }, []);
+  }, [currentAvatar]);
 
   // chaos hover logic (unchanged)…
   const handleMouseEnter = () => {
