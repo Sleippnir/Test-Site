@@ -6,7 +6,7 @@ const MenuIcon = ({ className }) => (
     xmlns="http://www.w3.org/2000/svg"
     width="24"
     height="24"
-    viewBox="0 0 24 24"
+    viewBox="0 0 24"
     fill="none"
     stroke="currentColor"
     strokeWidth="2"
@@ -25,7 +25,7 @@ const XIcon = ({ className }) => (
     xmlns="http://www.w3.org/2000/svg"
     width="24"
     height="24"
-    viewBox="0 0 24 24"
+    viewBox="0 0 24"
     fill="none"
     stroke="currentColor"
     strokeWidth="2"
@@ -43,7 +43,7 @@ const SendIcon = ({ className }) => (
         xmlns="http://www.w3.org/2000/svg"
         width="24"
         height="24"
-        viewBox="0 0 24 24"
+        viewBox="0 0 24"
         fill="none"
         stroke="currentColor"
         strokeWidth="2"
@@ -93,45 +93,25 @@ function ChatModal({ isOpen, onClose }) {
         setIsLoading(true);
 
         try {
-            // API call with exponential backoff
-            let response;
-            let retries = 0;
-            const maxRetries = 5;
-            while (retries < maxRetries) {
-                const apiKey = "";
-                const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${apiKey}`;
-                
-                const systemPrompt = `You are MarcoGPT, a friendly and professional AI assistant for Marco Pantalone's portfolio website. Answer questions about his skills (React, JavaScript, modern web development), experience, and projects. Be concise and helpful. If you don't know something, say so politely. The portfolio sections are: Home, About, Experience, Testimonials, Contact.`;
-
-                const payload = {
-                    contents: [{ parts: [{ text: input }] }],
-                    systemInstruction: { parts: [{ text: systemPrompt }] },
-                };
-
-                response = await fetch(apiUrl, {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify(payload),
-                });
-
-                if (response.ok) break;
-
-                retries++;
-                const delay = Math.pow(2, retries) * 100;
-                await new Promise(res => setTimeout(res, delay));
-            }
+            // Call your own backend endpoint
+            const response = await fetch('/api/chat', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ userInput: input }), // Send only the user's input
+            });
             
             if (!response.ok) {
-                throw new Error("API request failed after multiple retries.");
+                throw new Error("API request to backend failed.");
             }
 
+            // Your backend forwards the Gemini API's response
             const result = await response.json();
             const botText = result.candidates?.[0]?.content?.parts?.[0]?.text || "Sorry, I couldn't process that. Please try again.";
             const botMessage = { sender: 'bot', text: botText };
             setMessages(prev => [...prev, botMessage]);
 
         } catch (error) {
-            console.error("Error calling Gemini API:", error);
+            console.error("Error calling backend API:", error);
             const errorMessage = { sender: 'bot', text: "Apologies, I'm having trouble connecting right now. Please try again later." };
             setMessages(prev => [...prev, errorMessage]);
         } finally {
