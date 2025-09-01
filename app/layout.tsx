@@ -3,7 +3,7 @@
 import { useState } from "react";
 import type { Metadata } from "next";
 // Corrected the import path to be relative
-import InteractiveNavigation from "../components/navigation-section";
+import InteractiveNavigation from "../components/navigation";
 
 // Metadata can't be exported from a client component,
 // but Next.js is smart enough to still use it.
