@@ -141,7 +141,7 @@ export function ProjectsSection() {
 
                   <CardContent className="p-0">
                     <div className="mb-6">
-                      <h4 className="font-work-sans font-semibold text-slate-100 mb-3">PM Impact</h4>
+                      <h4 className="font-work-sans font-semibold text-slate-100 mb-3">Key Achievements</h4>
                       <ul className="space-y-2">
                         {project.achievements.map((achievement, idx) => (
                           <li
