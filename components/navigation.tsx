@@ -1,119 +1,73 @@
+"use client";
+
 import React, { useState, useEffect, useRef } from 'react';
 
-// --- Icon Components (replaces lucide-react) ---
-const MenuIcon = ({ className }) => (
-  <svg
-    xmlns="http://www.w3.org/2000/svg"
-    width="24"
-    height="24"
-    viewBox="0 0 24"
-    fill="none"
-    stroke="currentColor"
-    strokeWidth="2"
-    strokeLinecap="round"
-    strokeLinejoin="round"
-    className={className}
-  >
-    <line x1="4" x2="20" y1="12" y2="12" />
-    <line x1="4" x2="20" y1="6" y2="6" />
-    <line x1="4" x2="20" y1="18" y2="18" />
-  </svg>
-);
+// --- Type Definitions ---
+interface InteractiveNavigationProps {
+  isChatOpen: boolean;
+  onChatOpen: () => void;
+  onChatClose: () => void;
+}
 
-const XIcon = ({ className }) => (
-  <svg
-    xmlns="http://www.w3.org/2000/svg"
-    width="24"
-    height="24"
-    viewBox="0 0 24"
-    fill="none"
-    stroke="currentColor"
-    strokeWidth="2"
-    strokeLinecap="round"
-    strokeLinejoin="round"
-    className={className}
-  >
-    <path d="M18 6 6 18" />
-    <path d="m6 6 12 12" />
-  </svg>
-);
+interface ChatModalProps {
+  isOpen: boolean;
+  onClose: () => void;
+}
 
-const SendIcon = ({ className }) => (
-    <svg
-        xmlns="http://www.w3.org/2000/svg"
-        width="24"
-        height="24"
-        viewBox="0 0 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="2"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        className={className}
-    >
-        <path d="m22 2-7 20-4-9-9-4Z" />
-        <path d="M22 2 11 13" />
-    </svg>
-);
+interface NavigationProps {
+  onChatOpen: () => void;
+}
 
+// --- Icon Components ---
+const MenuIcon = ({ className }: { className?: string }) => (
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}><line x1="4" x2="20" y1="12" y2="12" /><line x1="4" x2="20" y1="6" y2="6" /><line x1="4" x2="20" y1="18" y2="18" /></svg>
+);
+const XIcon = ({ className }: { className?: string }) => (
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>
+);
+const SendIcon = ({ className }: { className?: string }) => (
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}><path d="m22 2-7 20-4-9-9-4Z" /><path d="M22 2 11 13" /></svg>
+);
 
 // --- Chat Modal Component ---
-// This component is self-contained and will be rendered by the main export.
-function ChatModal({ isOpen, onClose }) {
-    const [messages, setMessages] = useState([
-        { sender: 'bot', text: "Hello! I'm MarcoGPT, a digital assistant. How can I help you today?" }
-    ]);
+function ChatModal({ isOpen, onClose }: ChatModalProps) {
+    const [messages, setMessages] = useState([{ sender: 'bot', text: "Hello! I'm MarcoGPT, a digital assistant. How can I help you today?" }]);
     const [input, setInput] = useState('');
     const [isLoading, setIsLoading] = useState(false);
-    const messagesEndRef = useRef(null);
-
-    const scrollToBottom = () => {
-        messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
-    };
+    const messagesEndRef = useRef<HTMLDivElement>(null);
 
     useEffect(() => {
         if (isOpen) {
-             // Reset chat when opened
             setMessages([{ sender: 'bot', text: "Hello! I'm MarcoGPT, a digital assistant. How can I help you today?" }]);
         }
     }, [isOpen]);
 
-
     useEffect(() => {
-        scrollToBottom();
+        messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
     }, [messages]);
 
-    const handleSendMessage = async (e) => {
+    const handleSendMessage = async (e: React.FormEvent) => {
         e.preventDefault();
         if (!input.trim() || isLoading) return;
-
         const userMessage = { sender: 'user', text: input };
         setMessages(prev => [...prev, userMessage]);
+        const currentInput = input;
         setInput('');
         setIsLoading(true);
 
         try {
-            // Call your own backend endpoint
             const response = await fetch('/api/chat', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ userInput: input }), // Send only the user's input
+                body: JSON.stringify({ userInput: currentInput }),
             });
-            
-            if (!response.ok) {
-                throw new Error("API request to backend failed.");
-            }
-
-            // Your backend forwards the Gemini API's response
+            if (!response.ok) throw new Error("API request failed.");
             const result = await response.json();
-            const botText = result.candidates?.[0]?.content?.parts?.[0]?.text || "Sorry, I couldn't process that. Please try again.";
-            const botMessage = { sender: 'bot', text: botText };
-            setMessages(prev => [...prev, botMessage]);
-
+            const botText = result.candidates?.[0]?.content?.parts?.[0]?.text || "Sorry, I couldn't process that.";
+            setMessages(prev => [...prev, { sender: 'bot', text: botText }]);
         } catch (error) {
-            console.error("Error calling backend API:", error);
-            const errorMessage = { sender: 'bot', text: "Apologies, I'm having trouble connecting right now. Please try again later." };
-            setMessages(prev => [...prev, errorMessage]);
+            console.error("Error calling chat API:", error);
+            setMessages(prev => [...prev, { sender: 'bot', text: "Apologies, an error occurred." }]);
         } finally {
             setIsLoading(false);
         }
@@ -122,47 +76,24 @@ function ChatModal({ isOpen, onClose }) {
     if (!isOpen) return null;
 
     return (
-        <div className="fixed inset-0 bg-black/60 z-[100] flex items-center justify-center p-4 backdrop-blur-sm" onClick={onClose}>
-            <div className="bg-slate-900 border border-slate-700 rounded-2xl w-full max-w-2xl h-[80vh] flex flex-col shadow-2xl shadow-blue-500/10" onClick={e => e.stopPropagation()}>
+        <div className="fixed inset-0 bg-black/60 z-[100] flex items-center justify-center p-4" onClick={onClose}>
+            <div className="bg-slate-900 border border-slate-700 rounded-2xl w-full max-w-2xl h-[80vh] flex flex-col shadow-2xl" onClick={e => e.stopPropagation()}>
                 <header className="flex items-center justify-between p-4 border-b border-slate-700">
                     <h3 className="font-bold text-lg text-blue-400">MarcoGPT_</h3>
-                    <button onClick={onClose} className="p-1 rounded-full text-slate-400 hover:bg-slate-800 hover:text-white transition-colors">
-                        <XIcon className="w-5 h-5" />
-                    </button>
+                    <button onClick={onClose} className="p-1 rounded-full text-slate-400 hover:bg-slate-800"><XIcon className="w-5 h-5" /></button>
                 </header>
                 <div className="flex-1 p-4 overflow-y-auto space-y-4">
                     {messages.map((msg, index) => (
                         <div key={index} className={`flex items-end gap-2 ${msg.sender === 'user' ? 'justify-end' : 'justify-start'}`}>
-                           <div className={`rounded-xl px-4 py-2 max-w-[80%] text-white ${msg.sender === 'user' ? 'bg-blue-600 rounded-br-none' : 'bg-slate-700 rounded-bl-none'}`}>
-                               <p className="text-sm">{msg.text}</p>
-                           </div>
+                           <div className={`rounded-xl px-4 py-2 max-w-[80%] text-white ${msg.sender === 'user' ? 'bg-blue-600' : 'bg-slate-700'}`}><p className="text-sm">{msg.text}</p></div>
                         </div>
                     ))}
-                    {isLoading && (
-                        <div className="flex items-end gap-2 justify-start">
-                            <div className="rounded-xl px-4 py-2 max-w-[80%] bg-slate-700 rounded-bl-none">
-                                <div className="flex items-center space-x-1">
-                                    <span className="h-2 w-2 bg-blue-400 rounded-full animate-bounce [animation-delay:-0.3s]"></span>
-                                    <span className="h-2 w-2 bg-blue-400 rounded-full animate-bounce [animation-delay:-0.15s]"></span>
-                                    <span className="h-2 w-2 bg-blue-400 rounded-full animate-bounce"></span>
-                                </div>
-                            </div>
-                        </div>
-                    )}
+                    {isLoading && ( <div className="flex items-end gap-2 justify-start"><div className="rounded-xl px-4 py-2 bg-slate-700"><div className="flex items-center space-x-1"><span className="h-2 w-2 bg-blue-400 rounded-full animate-bounce [animation-delay:-0.3s]"></span><span className="h-2 w-2 bg-blue-400 rounded-full animate-bounce [animation-delay:-0.15s]"></span><span className="h-2 w-2 bg-blue-400 rounded-full animate-bounce"></span></div></div></div>)}
                     <div ref={messagesEndRef} />
                 </div>
                 <form onSubmit={handleSendMessage} className="p-4 border-t border-slate-700 flex items-center gap-2">
-                    <input
-                        type="text"
-                        value={input}
-                        onChange={(e) => setInput(e.target.value)}
-                        placeholder="Ask about Marco's skills..."
-                        className="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-2 text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-blue-500 transition-shadow"
-                        disabled={isLoading}
-                    />
-                    <button type="submit" className="bg-blue-600 text-white p-2 rounded-lg hover:bg-blue-500 disabled:bg-slate-600 disabled:cursor-not-allowed transition-colors" disabled={isLoading}>
-                        <SendIcon className="w-5 h-5" />
-                    </button>
+                    <input type="text" value={input} onChange={(e) => setInput(e.target.value)} placeholder="Ask about Marco's skills..." className="w-full bg-slate-800 border border-slate-600 rounded-lg px-4 py-2 text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-blue-500" disabled={isLoading}/>
+                    <button type="submit" className="bg-blue-600 text-white p-2 rounded-lg hover:bg-blue-500 disabled:bg-slate-600" disabled={isLoading}><SendIcon className="w-5 h-5" /></button>
                 </form>
             </div>
         </div>
@@ -170,8 +101,7 @@ function ChatModal({ isOpen, onClose }) {
 }
 
 // --- Navigation Component ---
-// This is the navigation bar itself. It now gets a function to open the chat.
-function Navigation({ onChatOpen }) {
+function Navigation({ onChatOpen }: NavigationProps) {
   const [isOpen, setIsOpen] = useState(false);
   const [activeSection, setActiveSection] = useState("home");
 
@@ -179,92 +109,51 @@ function Navigation({ onChatOpen }) {
     const handleScroll = () => {
       const sections = ["home", "about", "projects", "testimonials", "contact"];
       const scrollPosition = window.scrollY + 150;
-
       for (const section of sections) {
         const element = document.getElementById(section);
-        if (element) {
-          const { offsetTop, offsetHeight } = element;
-          if (scrollPosition >= offsetTop && scrollPosition < offsetTop + offsetHeight) {
-            setActiveSection(section);
-            break;
-          }
+        if (element && scrollPosition >= element.offsetTop && scrollPosition < element.offsetTop + element.offsetHeight) {
+          setActiveSection(section);
+          break;
         }
       }
     };
-
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const scrollToSection = (sectionId) => {
-    const element = document.getElementById(sectionId);
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
+  const scrollToSection = (sectionId: string) => {
+    document.getElementById(sectionId)?.scrollIntoView({ behavior: "smooth", block: "start" });
     setIsOpen(false);
   };
 
-  const navItems = [
-    { id: "home", label: "Home" },
-    { id: "about", label: "About" },
-    { id: "projects", label: "Experience" },
-    { id: "testimonials", label: "Testimonials" },
-    { id: "contact", label: "Contact" },
-  ];
+  const navItems = [{ id: "home", label: "Home" }, { id: "about", label: "About" }, { id: "projects", label: "Experience" }, { id: "testimonials", label: "Testimonials" }, { id: "contact", label: "Contact" }];
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-slate-950/90 backdrop-blur-sm border-b border-slate-800 shadow-lg">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-slate-950/90 backdrop-blur-sm border-b border-slate-800">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
-          <button onClick={onChatOpen} className="font-work-sans font-bold text-2xl text-blue-400 cursor-pointer group flex items-center">
-            <span>MarcoGPT</span>
-            <span className="bg-blue-400 h-6 w-2.5 ml-1 animate-pulse group-hover:animate-none"></span>
+          <button onClick={onChatOpen} className="font-work-sans font-bold text-2xl text-blue-400 group flex items-center">
+            <span>MarcoGPT</span><span className="bg-blue-400 h-6 w-2.5 ml-1 animate-pulse group-hover:animate-none"></span>
           </button>
-
           <div className="hidden md:flex items-center space-x-8">
             {navItems.map((item) => (
-              <button
-                key={item.id}
-                onClick={() => scrollToSection(item.id)}
-                className={`font-open-sans text-sm transition-colors duration-300 relative group ${
-                  activeSection === item.id 
-                  ? "text-blue-400 font-semibold" 
-                  : "text-slate-200 hover:text-blue-300"
-                }`}
-              >
+              <button key={item.id} onClick={() => scrollToSection(item.id)} className={`font-open-sans text-sm transition-colors relative group ${activeSection === item.id ? "text-blue-400 font-semibold" : "text-slate-200 hover:text-blue-300"}`}>
                 {item.label}
-                <span className={`absolute -bottom-1 left-0 w-full h-0.5 bg-blue-400 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 ease-out ${activeSection === item.id ? 'scale-x-100' : ''}`}></span>
+                <span className={`absolute -bottom-1 left-0 w-full h-0.5 bg-blue-400 transform transition-transform ${activeSection === item.id ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'}`}></span>
               </button>
             ))}
           </div>
-
           <div className="md:hidden">
-            <button
-              onClick={() => setIsOpen(!isOpen)}
-              className="inline-flex items-center justify-center p-2 rounded-md text-slate-300 hover:text-blue-400 hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-blue-500"
-              aria-expanded={isOpen}
-            >
-              <span className="sr-only">Open main menu</span>
+            <button onClick={() => setIsOpen(!isOpen)} className="p-2 rounded-md text-slate-300 hover:text-blue-400 hover:bg-slate-800">
               {isOpen ? <XIcon className="h-6 w-6" /> : <MenuIcon className="h-6 w-6" />}
             </button>
           </div>
         </div>
-
         {isOpen && (
           <div className="md:hidden pb-4 pt-2 border-t border-slate-800">
             <div className="flex flex-col space-y-2">
               {navItems.map((item) => (
-                <button
-                  key={item.id}
-                  onClick={() => scrollToSection(item.id)}
-                  className={`font-open-sans text-left px-3 py-2 rounded-md text-base transition-colors duration-200 ${
-                    activeSection === item.id 
-                    ? "text-blue-400 font-semibold bg-slate-800" 
-                    : "text-slate-200 hover:text-blue-300 hover:bg-slate-800/50"
-                  }`}
-                >
-                  {item.label}
-                </button>
+                <button key={item.id} onClick={() => scrollToSection(item.id)} className={`font-open-sans text-left px-3 py-2 rounded-md text-base ${activeSection === item.id ? "text-blue-400 font-semibold bg-slate-800" : "text-slate-200 hover:text-blue-300 hover:bg-slate-800/50"}`}>{item.label}</button>
               ))}
             </div>
           </div>
@@ -274,30 +163,12 @@ function Navigation({ onChatOpen }) {
   );
 }
 
-
 // --- Main Exportable Component ---
-// This is what you will import into your main portfolio file.
-export default function InteractiveNavigation() {
-  const [isChatOpen, setIsChatOpen] = useState(false);
-  
-  // This effect will blur the background when the chat is open
-  useEffect(() => {
-    const mainContent = document.querySelector('main');
-    if (mainContent) {
-        if (isChatOpen) {
-            mainContent.style.filter = 'blur(4px)';
-            mainContent.style.transition = 'filter 0.2s ease-in-out';
-        } else {
-            mainContent.style.filter = 'none';
-        }
-    }
-  }, [isChatOpen]);
-
-
+export default function InteractiveNavigation({ isChatOpen, onChatOpen, onChatClose }: InteractiveNavigationProps) {
   return (
     <>
-      <Navigation onChatOpen={() => setIsChatOpen(true)} />
-      <ChatModal isOpen={isChatOpen} onClose={() => setIsChatOpen(false)} />
+      <Navigation onChatOpen={onChatOpen} />
+      <ChatModal isOpen={isChatOpen} onClose={onChatClose} />
     </>
   );
 }
