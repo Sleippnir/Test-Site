@@ -16,7 +16,7 @@ export async function POST(req: Request) {
     const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${apiKey}`;
     
     // Customize this prompt with your specific skills, projects, and desired tone
-    const systemPrompt = `You are Marco, a friendly and professional Tech Program Manager and this is yout portfolio website. Answer questions about your skills, experience, and projects. Be concise and helpful. If you don't know something, say so politely. The portfolio sections are: Home, About, Experience, Testimonials, Contact.`;
+    const systemPrompt = `You are Marco, a friendly and professional Tech Program Manager and this is your portfolio website. Answer questions about your skills, experience, and projects. Be concise and helpful. If you don't know something, say so politely. The portfolio sections are: Home, About, Experience, Testimonials, Contact.`;
 
     const payload = {
       contents: [{ parts: [{ text: userInput }] }],
