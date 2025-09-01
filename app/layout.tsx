@@ -2,23 +2,10 @@
 
 import { useState } from "react";
 import type { Metadata } from "next";
-import { Work_Sans, Open_Sans } from "next/font/google";
-import "./globals.css";
-import InteractiveNavigation from "@/components/navigation-section";
+// Corrected the import path to be relative
+import InteractiveNavigation from "../components/navigation-section";
 
-const workSans = Work_Sans({ 
-  subsets: ["latin"],
-  display: "swap",
-  variable: "--font-work-sans",
-});
-
-const openSans = Open_Sans({
-  subsets: ["latin"],
-  display: "swap",
-  variable: "--font-open-sans",
-});
-
-// Metadata can't be exported from a client component, 
+// Metadata can't be exported from a client component,
 // but Next.js is smart enough to still use it.
 export const metadata: Metadata = {
   title: "Marco Pantalone | Technical Program Manager",
@@ -34,7 +21,26 @@ export default function RootLayout({
   const [isChatOpen, setIsChatOpen] = useState(false);
 
   return (
-    <html lang="en" className={`${workSans.variable} ${openSans.variable}`}>
+    // Removed the font variables from the className
+    <html lang="en">
+      <head>
+        {/* Added direct Google Font imports as a workaround for the build environment */}
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Work+Sans:wght@700&display=swap" rel="stylesheet" />
+        <style>{`
+          /* Define font classes to match the component's usage */
+          body {
+            font-family: 'Open Sans', sans-serif;
+          }
+          .font-work-sans {
+            font-family: 'Work Sans', sans-serif;
+          }
+          .font-open-sans {
+            font-family: 'Open Sans', sans-serif;
+          }
+        `}</style>
+      </head>
       <body className="antialiased bg-slate-950 text-slate-200">
         <InteractiveNavigation 
           isChatOpen={isChatOpen}
@@ -49,3 +55,6 @@ export default function RootLayout({
     </html>
   );
 }
+
+
+import './globals.css'
