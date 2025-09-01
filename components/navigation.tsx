@@ -31,14 +31,14 @@ const SendIcon = ({ className }: { className?: string }) => (
 
 // --- Chat Modal Component ---
 function ChatModal({ isOpen, onClose }: ChatModalProps) {
-    const [messages, setMessages] = useState([{ sender: 'bot', text: "Hello! I'm MarcoGPT, a digital assistant. How can I help you today?" }]);
+    const [messages, setMessages] = useState([{ sender: 'bot', text: "Oh? You actually found me! Ok, how can I help you today?" }]);
     const [input, setInput] = useState('');
     const [isLoading, setIsLoading] = useState(false);
     const messagesEndRef = useRef<HTMLDivElement>(null);
 
     useEffect(() => {
         if (isOpen) {
-            setMessages([{ sender: 'bot', text: "Hello! I'm MarcoGPT, a digital assistant. How can I help you today?" }]);
+            setMessages([{ sender: 'bot', text: "Oh? You actually found me! Ok, how can I help you today?" }]);
         }
     }, [isOpen]);
 
