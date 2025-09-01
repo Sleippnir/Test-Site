@@ -236,7 +236,7 @@ function Navigation({ onChatOpen }) {
     <nav className="fixed top-0 left-0 right-0 z-50 bg-slate-950/90 backdrop-blur-sm border-b border-slate-800 shadow-lg">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
-          <button onClick={onChatOpen} className="font-sans font-bold text-2xl text-blue-400 cursor-pointer group flex items-center">
+          <button onClick={onChatOpen} className="font-work-sans font-bold text-2xl text-blue-400 cursor-pointer group flex items-center">
             <span>MarcoGPT</span>
             <span className="bg-blue-400 h-6 w-2.5 ml-1 animate-pulse group-hover:animate-none"></span>
           </button>
@@ -246,7 +246,7 @@ function Navigation({ onChatOpen }) {
               <button
                 key={item.id}
                 onClick={() => scrollToSection(item.id)}
-                className={`font-sans text-sm transition-colors duration-300 relative group ${
+                className={`font-open-sans text-sm transition-colors duration-300 relative group ${
                   activeSection === item.id 
                   ? "text-blue-400 font-semibold" 
                   : "text-slate-200 hover:text-blue-300"
@@ -277,7 +277,7 @@ function Navigation({ onChatOpen }) {
                 <button
                   key={item.id}
                   onClick={() => scrollToSection(item.id)}
-                  className={`font-sans text-left px-3 py-2 rounded-md text-base transition-colors duration-200 ${
+                  className={`font-open-sans text-left px-3 py-2 rounded-md text-base transition-colors duration-200 ${
                     activeSection === item.id 
                     ? "text-blue-400 font-semibold bg-slate-800" 
                     : "text-slate-200 hover:text-blue-300 hover:bg-slate-800/50"
