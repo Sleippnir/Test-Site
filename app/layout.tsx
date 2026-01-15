@@ -1,7 +1,6 @@
 import type React from "react"
 import type { Metadata } from "next"
-import { GeistMono } from "geist/font/mono"
-import { Work_Sans, Open_Sans } from "next/font/google"
+import { Work_Sans, Open_Sans, Geist_Mono } from "next/font/google"
 import "./globals.css"
 
 const workSans = Work_Sans({
@@ -14,6 +13,12 @@ const openSans = Open_Sans({
   subsets: ["latin"],
   display: "swap",
   variable: "--font-open-sans",
+})
+
+const geistMono = Geist_Mono({
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-geist-mono",
 })
 
 export const metadata: Metadata = {
@@ -35,13 +40,13 @@ export default function RootLayout({
 html {
   font-family: ${openSans.style.fontFamily};
   --font-sans: ${openSans.variable};
-  --font-mono: ${GeistMono.variable};
+  --font-mono: ${geistMono.variable};
   --font-work-sans: ${workSans.variable};
   --font-open-sans: ${openSans.variable};
 }
         `}</style>
       </head>
-      <body className={`${workSans.variable} ${openSans.variable} antialiased`}>{children}</body>
+      <body className={`${workSans.variable} ${openSans.variable} ${geistMono.variable} antialiased`}>{children}</body>
     </html>
   )
 }

@@ -142,7 +142,7 @@ export function HeroSection() {
                 className="font-open-sans font-medium border-slate-400 text-slate-100 hover:bg-slate-100 hover:text-slate-900 bg-transparent border-2"
                 onClick={() =>
                   window.open(
-                    "https://drive.google.com/file/d/1vKNb41hGzb6LEHgFsBPlgQF7i6VJChb6/view?usp=drive_link",
+                    "https://drive.google.com/file/d/1WyEBVP0jxfm-qGkgTU8prNhbd3gsC8PI/view?usp=sharing",
                     "_blank"
                   )
                 }
