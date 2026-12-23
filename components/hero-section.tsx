@@ -1,8 +1,9 @@
 "use client"
 
 import { useEffect, useRef, useState } from "react"
-import { ArrowDown, Github, Linkedin, Mail } from "lucide-react"
+import { ArrowDown, BadgeCheck, Github, Linkedin, Mail } from "lucide-react"
 import { Button } from "@/components/ui/button"
+import { CREDLY_PROFILE_URL } from "@/lib/links"
 
 // Easter egg: the hero starts on the GitHub avatar, and every time it is
 // scrolled fully out of view it comes back as a different art-style portrait.
@@ -120,7 +121,15 @@ export function HeroSection() {
                 project is about to be declared FUBAR.
               </p>
               <p className="font-open-sans text-base text-slate-300">
-                🏅 Certified by Google Cloud, AWS, NVIDIA, Anthropic, and PMI
+                🏅{" "}
+                <a
+                  href={CREDLY_PROFILE_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline decoration-slate-500 underline-offset-4 transition-colors hover:text-blue-400 hover:decoration-blue-400"
+                >
+                  Certified by Google Cloud, AWS, NVIDIA, Anthropic, and PMI
+                </a>
               </p>
               <p className="font-open-sans text-base text-slate-500">📍 Frederick, MD, USA</p>
             </div>
@@ -172,6 +181,16 @@ export function HeroSection() {
                   aria-label="Marco on GitHub"
                 >
                   <Github className="h-5 w-5" />
+                </a>
+              </Button>
+              <Button variant="ghost" size="icon" className={iconLinkClass} asChild>
+                <a
+                  href={CREDLY_PROFILE_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Marco’s certifications on Credly"
+                >
+                  <BadgeCheck className="h-5 w-5" />
                 </a>
               </Button>
             </div>

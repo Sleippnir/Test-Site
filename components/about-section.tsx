@@ -1,6 +1,7 @@
 import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { Combine, Target, BrainCog, TrendingUp } from "lucide-react"
+import { CREDLY_PROFILE_URL } from "@/lib/links"
 
 export function AboutSection() {
   const skills = [
@@ -154,6 +155,16 @@ export function AboutSection() {
               </div>
             ))}
           </div>
+          <p className="mt-6 text-center">
+            <a
+              href={CREDLY_PROFILE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-open-sans text-sm text-blue-400 hover:text-blue-300 underline transition-colors duration-200"
+            >
+              View all badges on Credly
+            </a>
+          </p>
         </div>
       </div>
     </section>
