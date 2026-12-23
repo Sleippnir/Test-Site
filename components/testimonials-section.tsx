@@ -61,6 +61,7 @@ const featured: Testimonial[] = [
     name: "David Ponessa",
     role: "Senior Site Reliability Engineer at Booking.com",
     company: "Hewlett Packard/IBM",
+    relationship: "Different teams · Apr 2011",
     image:
       "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/david%20ponessa.jpg-ohovQTvxLnDsFv36wK2JK2F7oCBIxv.jpeg",
     quote:
