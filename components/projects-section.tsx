@@ -1,13 +1,68 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { Calendar, Users, DollarSign, MapPin } from "lucide-react"
+import { Calendar, Users, DollarSign, MapPin, BrainCircuit, Cloud, type LucideIcon } from "lucide-react"
+
+type Project = {
+  title: string
+  company: string
+  duration: string
+  teamSize: string
+  location?: string
+  budget?: string
+  description: string
+  achievements: string[]
+  technologies: string[]
+  image?: string
+  // Shown on a gradient panel when there is no image.
+  icon?: LucideIcon
+  link?: string
+}
 
 export function ProjectsSection() {
-  const projects = [
+  const projects: Project[] = [
+    {
+      title: "Production GenAI on Google Cloud",
+      company: "66degrees",
+      duration: "September 2026 - Present",
+      teamSize: "Concurrent client programs",
+      description:
+        "Bridge Partners taught me how to make AI accountable on paper; 66degrees is where I get to prove it in production. As a principal architect at a Google Cloud consulting partner, I lead concurrent client programs across retail technology, distribution, telecom, and data storage, taking each one from requirements to something people actually use. The work I’m proudest of is a Gemini agent that reviews around 150 project milestones a day. Instead of letting the model do everything, I built the guardrails into its structure: tested rules handle the routine cases, Gemini only looks at what they flag, and nothing is written back without the user’s confirmation. It turns out the oldest lesson of my career still holds: the technology is the easy part; trust is what you actually have to build.",
+      achievements: [
+        "Shipped a production Gemini agent that reviews ~150 milestones a day at ~1,900 tokens per record, versus ~2.1 million for a playbook-only agent.",
+        "Led delivery of a Teams meeting-summarization solution for a large U.S. distributor, now deployed and in adoption.",
+        "Wrote a multi-vendor AI architecture brief that converted directly into a sale, and started the firm’s AI governance practice.",
+      ],
+      technologies: ["Gemini Enterprise", "Vertex AI", "Google ADK", "MCP", "Cloud Run", "Model Armor", "Python", "BigQuery"],
+      icon: Cloud,
+    },
+    {
+      title: "Enterprise AI Governance & Agent Delivery",
+      company: "Bridge Partners",
+      duration: "January 2026 - August 2026",
+      teamSize: "PM team & client teams",
+      location: "Remote",
+      description:
+        "After years of building AI products from the inside, I joined Bridge Partners to help large organizations answer a harder question: what exactly are we deploying, and who is accountable for it? For a Fortune 20 technology client’s security business, I designed a four-tier framework that separates plain automation from AI-enabled features, assistants, and true agents, built on one principle: agency requires consequence. In parallel, I built an end-to-end methodology for designing and shipping AI agents that held up across nine enterprise platforms, from Copilot Studio and Azure AI Foundry to Amazon Bedrock and Vertex AI. Along the way I led the product-management team and mentored junior consultants. It was the first role where every thread of my career, from governance and infrastructure to people and AI, showed up in the same week.",
+      achievements: [
+        "Designed a four-tier AI classification framework mapping 30+ AI capabilities by tier, identity class, and threat surface.",
+        "Built an AI agent delivery methodology from scratch: a 15-section design template, six intake forms, and adapters for nine platforms.",
+        "Led the product-management team, provided the performance input behind its reviews, and mentored junior consultants.",
+      ],
+      technologies: [
+        "Azure AI Foundry",
+        "Copilot Studio",
+        "Amazon Bedrock",
+        "Vertex AI",
+        "Google ADK",
+        "LangGraph",
+        "AI Governance",
+      ],
+      icon: BrainCircuit,
+    },
     {
       title: "AI & Data Science Program Leadership",
       company: "Anyone AI",
-      duration: "May 2025 - Present",
+      duration: "May 2025 - November 2025",
       teamSize: "Junior contributors",
       location: "Remote",
       description:
@@ -94,20 +149,25 @@ export function ProjectsSection() {
             >
               <div className="grid lg:grid-cols-2 gap-0">
                 <div className="relative h-64 lg:h-auto">
-                  {project.link ? (
+                  {!project.image ? (
+                    <div className="w-full h-full min-h-64 flex flex-col items-center justify-center gap-4 bg-gradient-to-br from-blue-500/20 via-slate-900 to-purple-500/20">
+                      {project.icon ? (
+                        <project.icon className="h-16 w-16 text-blue-400" aria-hidden="true" />
+                      ) : (
+                        <BrainCircuit className="h-16 w-16 text-blue-400" aria-hidden="true" />
+                      )}
+                      <span className="font-work-sans text-xl font-semibold text-slate-200">{project.company}</span>
+                    </div>
+                  ) : project.link ? (
                     <a href={project.link} target="_blank" rel="noopener noreferrer" className="block w-full h-full">
                       <img
-                        src={project.image || "/placeholder.svg"}
+                        src={project.image}
                         alt={project.title}
                         className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
                       />
                     </a>
                   ) : (
-                    <img
-                      src={project.image || "/placeholder.svg"}
-                      alt={project.title}
-                      className="w-full h-full object-cover"
-                    />
+                    <img src={project.image} alt={project.title} className="w-full h-full object-cover" />
                   )}
                 </div>
                 <div className="p-8">
