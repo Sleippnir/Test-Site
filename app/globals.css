@@ -77,6 +77,10 @@
 }
 
 @theme inline {
+  --font-sans: var(--font-open), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
+  --font-work-sans: var(--font-work), ui-sans-serif, system-ui, sans-serif;
+  --font-open-sans: var(--font-open), ui-sans-serif, system-ui, sans-serif;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
