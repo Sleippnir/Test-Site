@@ -112,7 +112,7 @@ export function HeroSection() {
                   onMouseEnter={handleMouseEnter}
                   onMouseLeave={handleMouseLeave}
                 >
-                  {showChaos ? "Chaos Coordinator" : "AI Engineering Leadership"}
+                  {showChaos ? "Chaos Coordinator, Agent Herder" : "Solutions Architecture, AI Leadership"}
                 </span>
               </h1>
               <p className="font-open-sans text-lg sm:text-xl text-slate-400 leading-relaxed">
