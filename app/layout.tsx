@@ -6,13 +6,13 @@ import "./globals.css"
 const workSans = Work_Sans({
   subsets: ["latin"],
   display: "swap",
-  variable: "--font-work-sans",
+  variable: "--font-work",
 })
 
 const openSans = Open_Sans({
   subsets: ["latin"],
   display: "swap",
-  variable: "--font-open-sans",
+  variable: "--font-open",
 })
 
 const geistMono = Geist_Mono({
@@ -34,19 +34,12 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en">
-      <head>
-        <style>{`
-html {
-  font-family: ${openSans.style.fontFamily};
-  --font-sans: ${openSans.variable};
-  --font-mono: ${geistMono.variable};
-  --font-work-sans: ${workSans.variable};
-  --font-open-sans: ${openSans.variable};
-}
-        `}</style>
-      </head>
-      <body className={`${workSans.variable} ${openSans.variable} ${geistMono.variable} antialiased`}>{children}</body>
+    <html lang="en" className="bg-background">
+      <body
+        className={`${workSans.variable} ${openSans.variable} ${geistMono.variable} font-sans antialiased`}
+      >
+        {children}
+      </body>
     </html>
   )
 }
