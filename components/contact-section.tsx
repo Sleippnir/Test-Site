@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button"
 import { ContactForm } from "@/components/contact-form"
+import { CurrentYear } from "@/components/current-year"
 import { Mail, Phone, MapPin, Linkedin, Github, Calendar } from "lucide-react"
 
 const CONTACT_EMAIL = "me@pantalonemarco.com"
@@ -107,7 +108,7 @@ export function ContactSection() {
         {/* Footer */}
         <div className="mt-20 pt-8 border-t border-gray-700 text-center">
           <p className="font-open-sans text-gray-400">
-            © {new Date().getFullYear()} Marco Pantalone. Built with passion for technical program management excellence.
+            © <CurrentYear buildYear={new Date().getFullYear()} /> Marco Pantalone. Built with passion for technical program management excellence.
           </p>
         </div>
       </div>

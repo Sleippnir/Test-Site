@@ -13,8 +13,17 @@ const labelClass = "font-open-sans text-sm font-medium text-white mb-2 block"
 export function ContactForm({ email }: { email: string }) {
   const handleSubmit = (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault()
-    const data = new FormData(event.currentTarget)
+    const form = event.currentTarget
+    const data = new FormData(form)
     const field = (name: string) => String(data.get(name) ?? "").trim()
+
+    // "required" accepts a message of only spaces, so check the trimmed text.
+    const messageInput = form.elements.namedItem("message") as HTMLTextAreaElement
+    if (!field("message")) {
+      messageInput.setCustomValidity("Please write a message.")
+      messageInput.reportValidity()
+      return
+    }
 
     const name = [field("firstName"), field("lastName")].filter(Boolean).join(" ")
     const from = [name, field("email") && `<${field("email")}>`].filter(Boolean).join(" ")
@@ -72,6 +81,7 @@ export function ContactForm({ email }: { email: string }) {
               id="contact-message"
               name="message"
               required
+              onInput={(event) => event.currentTarget.setCustomValidity("")}
               placeholder="Tell me about your project or opportunity..."
               className={`${fieldClass} min-h-[120px]`}
             />

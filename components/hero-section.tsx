@@ -41,23 +41,29 @@ export function HeroSection() {
     const element = avatarRef.current
     if (!element) return
 
-    // Swap only after the avatar has been on screen and has then left it
-    // completely. On phones the avatar often starts below the fold, and the
-    // browser bar resizing the viewport must not count as a scroll-away.
+    // Swap only after the avatar has actually been on screen and has then
+    // moved well clear of it. On phones the avatar often starts below the
+    // fold, and the browser bar resizing the viewport must not count as a
+    // scroll-away, so "seen" uses the real viewport and "gone" a wider one.
     let seen = false
-    const observer = new IntersectionObserver(
+    const visibility = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) seen = true
+    })
+    const departure = new IntersectionObserver(
       ([entry]) => {
-        if (entry.isIntersecting) {
-          seen = true
-        } else if (seen) {
+        if (!entry.isIntersecting && seen) {
           seen = false
           setCurrentAvatar(pickDifferentAvatar)
         }
       },
       { rootMargin: "120px 0px" },
     )
-    observer.observe(element)
-    return () => observer.disconnect()
+    visibility.observe(element)
+    departure.observe(element)
+    return () => {
+      visibility.disconnect()
+      departure.disconnect()
+    }
   }, [])
 
   const clearChaosTimer = () => {
