@@ -33,13 +33,13 @@ export function AboutSection() {
       icon: Combine,
       title: "Cross-functional Leadership",
       description:
-        "My core belief is that you don't just lead people; you lead the culture. Perhaps the greatest threat to any big project is our natural tendency toward tribalism, which fractures teams and kills talent. I've made one of my core skills the action of actively cultivating a culture of teamwork and mutual understanding that dismantles those silos",
+        "My core belief is that you don't just lead people; you lead the culture. Perhaps the greatest threat to any big project is our natural tendency toward tribalism, which fractures teams and kills talent. I've made one of my core skills the action of actively cultivating a culture of teamwork and mutual understanding that dismantles those silos.",
     },
     {
       icon: Target,
       title: "Technical Excellence",
       description:
-        "For me, technical excellence is a foundation of effective leadership. You cannot strategically manage the 'When, Where, and What-ifs' of a program until you have properly grasped the technical 'What, How, and Why.' I make it a point to dive as deep as possible into the technologies my teams use. It's impossible to unleash the full potential of a tool or a team, without understanding the craft",
+        "For me, technical excellence is a foundation of effective leadership. You cannot strategically manage the 'When, Where, and What-ifs' of a program until you have properly grasped the technical 'What, How, and Why.' I make it a point to dive as deep as possible into the technologies my teams use. It's impossible to unleash the full potential of a tool or a team without understanding the craft.",
     },
     {
       icon: BrainCog,
@@ -51,7 +51,7 @@ export function AboutSection() {
       icon: TrendingUp,
       title: "Measurable Impact",
       description:
-        "I don't rely on dreams alone. Any dream, no matter how preposterous, is somewhat achievable if you are willing to set tangible goals to make it a reality. We dreamed of going to space and landing on the Moon, but we only succeeded when we decided to roll up our sleeves and take concrete action, step by step, while carefully measuring them. That's how you make a difference",
+        "I don't rely on dreams alone. Any dream, no matter how preposterous, is somewhat achievable if you are willing to set tangible goals to make it a reality. We dreamed of going to space and landing on the Moon, but we only succeeded when we decided to roll up our sleeves and take concrete action, step by step, while carefully measuring them. That's how you make a difference.",
     },
   ]
 
@@ -62,7 +62,7 @@ export function AboutSection() {
           <h2 className="font-work-sans text-3xl sm:text-4xl font-bold text-slate-100 mb-4">About Me</h2>
           <p className="font-open-sans text-lg text-slate-300 max-w-3xl mx-auto leading-relaxed">
             {
-              "I’m the solution to your problem. If you’re here, you’ve either read my CV… or taken a spectacular wrong turn. In the first case, I’m confident I can help. Yes, even if I have no idea who you are, my point still stands. Worst case? We have a great conversation. In the second case, don't worry. "
+              "I’m the solution to your problem. If you’re here, you’ve either read my CV… or taken a spectacular wrong turn. In the first case, I’m confident I can help. Yes, even if I have no idea who you are, my point still stands. Worst case? We have a great conversation. In the second case, don’t worry. "
             }
             <a
               href="https://jumpstick.com/"
@@ -96,7 +96,7 @@ export function AboutSection() {
           <div className="bg-slate-800 rounded-lg p-6 border border-slate-700">
             <h3 className="font-work-sans text-lg font-semibold text-slate-100 mb-4">Education</h3>
             <div className="space-y-2">
-              <p className="font-open-sans text-slate-100 font-medium"> Computer Science</p>
+              <p className="font-open-sans text-slate-100 font-medium">Computer Science</p>
               <p className="font-open-sans text-sm text-slate-300">Universidad Nacional de Córdoba | 1999 - 2008</p>
             </div>
           </div>
