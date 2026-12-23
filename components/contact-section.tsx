@@ -1,16 +1,17 @@
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
-import { Input } from "@/components/ui/input"
-import { Textarea } from "@/components/ui/textarea"
+import { ContactForm } from "@/components/contact-form"
+import { CurrentYear } from "@/components/current-year"
 import { Mail, Phone, MapPin, Linkedin, Github, Calendar } from "lucide-react"
 
+const CONTACT_EMAIL = "me@pantalonemarco.com"
+
 export function ContactSection() {
-  const contactInfo = [
+  const contactInfo: { icon: typeof Mail; label: string; value: string; href?: string }[] = [
     {
       icon: Mail,
       label: "Email",
-      value: "me@pantalonemarco.com",
-      href: "mailto:me@pantalonemarco.com",
+      value: CONTACT_EMAIL,
+      href: `mailto:${CONTACT_EMAIL}`,
     },
     {
       icon: Phone,
@@ -22,7 +23,6 @@ export function ContactSection() {
       icon: MapPin,
       label: "Location",
       value: "Frederick, MD, USA",
-      href: "#",
     },
   ]
 
@@ -48,9 +48,9 @@ export function ContactSection() {
     <section id="contact" className="py-20 bg-gray-900">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="font-work-sans text-3xl sm:text-4xl font-bold text-white mb-4">Let's Connect</h2>
+          <h2 className="font-work-sans text-3xl sm:text-4xl font-bold text-white mb-4">Let’s Connect</h2>
           <p className="font-open-sans text-lg text-gray-300 max-w-3xl mx-auto leading-relaxed">
-            I'm always interested in discussing new opportunities, sharing insights about technical program management,
+            I’m always interested in discussing new opportunities, sharing insights about technical program management,
             AI implementation, or exploring how we can work together to drive meaningful digital transformation results.
           </p>
         </div>
@@ -68,9 +68,13 @@ export function ContactSection() {
                     </div>
                     <div>
                       <div className="font-open-sans text-sm text-gray-400">{item.label}</div>
-                      <a href={item.href} className="font-open-sans text-white hover:text-purple-400 transition-colors">
-                        {item.value}
-                      </a>
+                      {item.href ? (
+                        <a href={item.href} className="font-open-sans text-white hover:text-purple-400 transition-colors">
+                          {item.value}
+                        </a>
+                      ) : (
+                        <span className="font-open-sans text-white">{item.value}</span>
+                      )}
                     </div>
                   </div>
                 ))}
@@ -98,61 +102,13 @@ export function ContactSection() {
             </div>
           </div>
 
-          {/* Contact Form */}
-          <Card className="bg-gray-800 border-gray-700">
-            <CardHeader>
-              <CardTitle className="font-work-sans text-xl text-white">Send a Message</CardTitle>
-            </CardHeader>
-            <CardContent className="space-y-4">
-              <div className="grid sm:grid-cols-2 gap-4">
-                <div>
-                  <label className="font-open-sans text-sm font-medium text-white mb-2 block">First Name</label>
-                  <Input
-                    placeholder="Warren"
-                    className="font-open-sans bg-gray-700 border-gray-600 text-white placeholder-gray-400"
-                  />
-                </div>
-                <div>
-                  <label className="font-open-sans text-sm font-medium text-white mb-2 block">Last Name</label>
-                  <Input
-                    placeholder="Buffet"
-                    className="font-open-sans bg-gray-700 border-gray-600 text-white placeholder-gray-400"
-                  />
-                </div>
-              </div>
-              <div>
-                <label className="font-open-sans text-sm font-medium text-white mb-2 block">Email</label>
-                <Input
-                  type="email"
-                  placeholder="warren.buffet@acme.com"
-                  className="font-open-sans bg-gray-700 border-gray-600 text-white placeholder-gray-400"
-                />
-              </div>
-              <div>
-                <label className="font-open-sans text-sm font-medium text-white mb-2 block">Subject</label>
-                <Input
-                  placeholder="Let's discuss a potential collaboration"
-                  className="font-open-sans bg-gray-700 border-gray-600 text-white placeholder-gray-400"
-                />
-              </div>
-              <div>
-                <label className="font-open-sans text-sm font-medium text-white mb-2 block">Message</label>
-                <Textarea
-                  placeholder="Tell me about your project or opportunity..."
-                  className="font-open-sans min-h-[120px] bg-gray-700 border-gray-600 text-white placeholder-gray-400"
-                />
-              </div>
-              <Button className="w-full bg-purple-600 hover:bg-purple-700 text-white font-open-sans font-medium">
-                Send Message
-              </Button>
-            </CardContent>
-          </Card>
+          <ContactForm email={CONTACT_EMAIL} />
         </div>
 
         {/* Footer */}
         <div className="mt-20 pt-8 border-t border-gray-700 text-center">
           <p className="font-open-sans text-gray-400">
-            © 2025 Marco Pantalone. Built with passion for technical program management excellence.
+            © <CurrentYear buildYear={new Date().getFullYear()} /> Marco Pantalone. Built with passion for technical program management excellence.
           </p>
         </div>
       </div>
