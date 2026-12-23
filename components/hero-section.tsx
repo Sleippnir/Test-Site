@@ -119,6 +119,9 @@ export function HeroSection() {
                 have a knack for this. Lovingly referred to as MarcoGPT by friends. Usual last line of defense when a
                 project is about to be declared FUBAR.
               </p>
+              <p className="font-open-sans text-base text-slate-300">
+                🏅 Certified by Google Cloud, AWS, NVIDIA, Anthropic, and PMI
+              </p>
               <p className="font-open-sans text-base text-slate-500">📍 Frederick, MD, USA</p>
             </div>
 
