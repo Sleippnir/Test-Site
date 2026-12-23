@@ -123,3 +123,32 @@
     @apply bg-background text-foreground;
   }
 }
+
+/* "Chaos Coordinator" easter egg in the hero */
+.fire-text {
+  font-family: var(--font-fraktur), cursive;
+  font-size: 2rem;
+  color: #fff;
+  animation: fire 1.5s infinite alternate ease-in-out;
+}
+
+@keyframes fire {
+  0% {
+    text-shadow: 0 3px 20px red, 0 0 20px red, 0 0 10px orange, 4px -5px 6px yellow, -4px -10px 10px yellow,
+      0 -10px 30px yellow;
+  }
+  50% {
+    text-shadow: 0 3px 20px red, 0 0 20px red, 0 0 10px orange, -4px -8px 6px yellow, 4px -14px 12px yellow,
+      0 -16px 30px yellow;
+  }
+  100% {
+    text-shadow: 0 3px 20px red, 0 0 20px red, 0 0 10px orange, 2px -11px 6px yellow, -2px -18px 12px yellow,
+      0 -22px 34px yellow;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fire-text {
+    animation: none;
+  }
+}

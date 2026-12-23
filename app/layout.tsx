@@ -1,6 +1,6 @@
 import type React from "react"
 import type { Metadata } from "next"
-import { Work_Sans, Open_Sans, Geist_Mono } from "next/font/google"
+import { Work_Sans, Open_Sans, Geist_Mono, UnifrakturMaguntia } from "next/font/google"
 import "./globals.css"
 
 const workSans = Work_Sans({
@@ -19,6 +19,15 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
   display: "swap",
   variable: "--font-geist-mono",
+})
+
+// Only used by the "Chaos Coordinator" easter egg, so it is fetched on demand.
+const fraktur = UnifrakturMaguntia({
+  weight: "400",
+  subsets: ["latin"],
+  display: "swap",
+  preload: false,
+  variable: "--font-fraktur",
 })
 
 export const metadata: Metadata = {
@@ -46,7 +55,7 @@ html {
 }
         `}</style>
       </head>
-      <body className={`${workSans.variable} ${openSans.variable} ${geistMono.variable} antialiased`}>{children}</body>
+      <body className={`${workSans.variable} ${openSans.variable} ${geistMono.variable} ${fraktur.variable} antialiased`}>{children}</body>
     </html>
   )
 }
