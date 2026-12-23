@@ -29,7 +29,7 @@ export function ProjectsSection() {
         "Bridge Partners taught me how to make AI accountable on paper; 66degrees is where I get to prove it in production. As a principal architect at a Google Cloud consulting partner, I lead concurrent client programs across retail technology, distribution, telecom, and data storage, taking each one from requirements to something people actually use. The work I’m proudest of is a Gemini agent that reviews around 150 project milestones a day. Instead of letting the model do everything, I built the guardrails into its structure: tested rules handle the routine cases, Gemini only looks at what they flag, and nothing is written back without the user’s confirmation. It turns out the oldest lesson of my career still holds: the technology is the easy part; trust is what you actually have to build.",
       achievements: [
         "Shipped a production Gemini agent that reviews ~150 milestones a day at ~1,900 tokens per record, versus ~2.1 million for a playbook-only agent.",
-        "Led delivery of a Teams meeting-summarization solution for a large U.S. distributor, now deployed and in adoption.",
+        "Led a Teams meeting-summarization build for a large U.S. distributor, then recommended Google’s new native connector over it; approved in two days.",
         "Wrote a multi-vendor AI architecture brief that converted directly into a sale, and started the firm’s AI governance practice.",
       ],
       technologies: ["Gemini Enterprise", "Vertex AI", "Google ADK", "MCP", "Cloud Run", "Model Armor", "Python", "BigQuery"],
