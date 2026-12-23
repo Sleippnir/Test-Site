@@ -112,11 +112,12 @@ function FlowDiagram({ flow }: { flow: Flow }) {
       {flow.label && (
         <div className="font-open-sans text-xs uppercase tracking-wide text-slate-400 mb-2">{flow.label}</div>
       )}
-      <ol className="flex flex-col md:flex-row md:flex-wrap md:items-center gap-2" aria-label={flow.label ?? "How it works"}>
+      {/* Vertical until there's room for every step on one row; long labels wrap inside their box. */}
+      <ol className="flex flex-col lg:flex-row lg:items-stretch gap-2" aria-label={flow.label ?? "How it works"}>
         {flow.steps.map((step, index) => (
-          <li key={step} className="flex flex-col md:flex-row items-center gap-2">
+          <li key={step} className="flex flex-col lg:flex-row items-center gap-2 lg:flex-1 lg:min-w-0">
             <span
-              className={`w-full md:w-auto rounded-md border px-3 py-2 text-center font-open-sans text-sm ${
+              className={`w-full lg:flex-1 lg:self-stretch flex items-center justify-center rounded-md border px-3 py-2 text-center font-open-sans text-sm ${
                 index === flow.highlight
                   ? "border-blue-400 bg-blue-500/10 text-blue-300"
                   : "border-slate-600 bg-slate-800 text-slate-200"
@@ -126,8 +127,8 @@ function FlowDiagram({ flow }: { flow: Flow }) {
             </span>
             {index < flow.steps.length - 1 && (
               <>
-                <ArrowDown className="md:hidden h-4 w-4 text-slate-500" aria-hidden="true" />
-                <ArrowRight className="hidden md:block h-4 w-4 text-slate-500" aria-hidden="true" />
+                <ArrowDown className="lg:hidden h-4 w-4 shrink-0 text-slate-500" aria-hidden="true" />
+                <ArrowRight className="hidden lg:block h-4 w-4 shrink-0 text-slate-500" aria-hidden="true" />
               </>
             )}
           </li>
@@ -149,10 +150,10 @@ function CaseStudyCard({ study }: { study: CaseStudy }) {
 
         <dl className="grid grid-cols-2 lg:grid-cols-4 gap-4">
           {study.metrics.map((metric) => (
-            <div key={metric.label} className="rounded-lg border border-slate-700 bg-slate-800/60 p-4">
-              <dt className="sr-only">{metric.label}</dt>
-              <dd className="font-work-sans text-2xl font-bold text-blue-400">{metric.value}</dd>
-              <dd className="font-open-sans text-sm text-slate-300 mt-1">{metric.label}</dd>
+            <div key={metric.label} className="flex flex-col rounded-lg border border-slate-700 bg-slate-800/60 p-4">
+              {/* The label is the term and the value its definition; CSS order keeps the value on top. */}
+              <dt className="order-2 font-open-sans text-sm text-slate-300 mt-1">{metric.label}</dt>
+              <dd className="order-1 font-work-sans text-2xl font-bold text-blue-400">{metric.value}</dd>
             </div>
           ))}
         </dl>
