@@ -19,6 +19,7 @@ type CaseStudy = {
   result: string
   flows: Flow[]
   technologies: string[]
+  writeUp?: string
 }
 
 // Client names, people, fees and internal system names are left out on purpose.
@@ -67,6 +68,7 @@ const caseStudies: CaseStudy[] = [
       "Snowflake",
       "Python",
     ],
+    writeUp: "https://github.com/Sleippnir/enterprise-ai-case-studies/tree/main/milestone-review-agent",
   },
   {
     eyebrow: "66degrees · Gemini Enterprise · 2026",
@@ -100,6 +102,7 @@ const caseStudies: CaseStudy[] = [
       },
     ],
     technologies: ["Gemini Enterprise", "MCP", "Cloud Run", "Model Armor", "Microsoft Graph", "Entra ID", "Python"],
+    writeUp: "https://github.com/Sleippnir/enterprise-ai-case-studies/tree/main/teams-meeting-summaries",
   },
 ]
 
@@ -183,16 +186,28 @@ function CaseStudyCard({ study }: { study: CaseStudy }) {
           ))}
         </div>
 
-        <div className="flex flex-wrap gap-2">
-          {study.technologies.map((tech) => (
-            <Badge
-              key={tech}
-              variant="outline"
-              className="font-open-sans text-xs text-slate-200 border-slate-600 hover:border-blue-400"
+        <div className="flex flex-wrap items-center justify-between gap-4">
+          <div className="flex flex-wrap gap-2">
+            {study.technologies.map((tech) => (
+              <Badge
+                key={tech}
+                variant="outline"
+                className="font-open-sans text-xs text-slate-200 border-slate-600 hover:border-blue-400"
+              >
+                {tech}
+              </Badge>
+            ))}
+          </div>
+          {study.writeUp && (
+            <a
+              href={study.writeUp}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-open-sans text-sm font-medium text-blue-400 hover:text-blue-300 underline transition-colors duration-200"
             >
-              {tech}
-            </Badge>
-          ))}
+              Read the full case study →
+            </a>
+          )}
         </div>
       </CardContent>
     </Card>

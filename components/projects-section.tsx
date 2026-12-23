@@ -16,6 +16,8 @@ type Project = {
   // Shown on a gradient panel when there is no image.
   icon?: LucideIcon
   link?: string
+  // Shown on the icon panel when there is a link but no image.
+  linkLabel?: string
 }
 
 export function ProjectsSection() {
@@ -34,6 +36,8 @@ export function ProjectsSection() {
       ],
       technologies: ["Gemini Enterprise", "Vertex AI", "Google ADK", "MCP", "Cloud Run", "Model Armor", "Python", "BigQuery"],
       icon: Cloud,
+      link: "https://github.com/Sleippnir/enterprise-ai-case-studies",
+      linkLabel: "Read the case studies",
     },
     {
       title: "Enterprise AI Governance & Agent Delivery",
@@ -150,14 +154,30 @@ export function ProjectsSection() {
               <div className="grid lg:grid-cols-2 gap-0">
                 <div className="relative h-64 lg:h-auto">
                   {!project.image ? (
-                    <div className="w-full h-full min-h-64 flex flex-col items-center justify-center gap-4 bg-gradient-to-br from-blue-500/20 via-slate-900 to-purple-500/20">
-                      {project.icon ? (
-                        <project.icon className="h-16 w-16 text-blue-400" aria-hidden="true" />
+                    (() => {
+                      const panel = (
+                        <div className="w-full h-full min-h-64 flex flex-col items-center justify-center gap-4 bg-gradient-to-br from-blue-500/20 via-slate-900 to-purple-500/20">
+                          {project.icon ? (
+                            <project.icon className="h-16 w-16 text-blue-400" aria-hidden="true" />
+                          ) : (
+                            <BrainCircuit className="h-16 w-16 text-blue-400" aria-hidden="true" />
+                          )}
+                          <span className="font-work-sans text-xl font-semibold text-slate-200">{project.company}</span>
+                          {project.link && project.linkLabel && (
+                            <span className="font-open-sans text-sm text-blue-400 group-hover:underline">
+                              {project.linkLabel} →
+                            </span>
+                          )}
+                        </div>
+                      )
+                      return project.link ? (
+                        <a href={project.link} target="_blank" rel="noopener noreferrer" className="group block w-full h-full">
+                          {panel}
+                        </a>
                       ) : (
-                        <BrainCircuit className="h-16 w-16 text-blue-400" aria-hidden="true" />
-                      )}
-                      <span className="font-work-sans text-xl font-semibold text-slate-200">{project.company}</span>
-                    </div>
+                        panel
+                      )
+                    })()
                   ) : project.link ? (
                     <a href={project.link} target="_blank" rel="noopener noreferrer" className="block w-full h-full">
                       <img
