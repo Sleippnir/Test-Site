@@ -13,6 +13,8 @@ type Testimonial = {
   image?: string
   // Paragraphs are separated by line breaks. LinkedIn quotes are verbatim.
   quote: string
+  // English translation, shown under a quote written in another language.
+  translation?: string
 }
 
 // Shown first.
@@ -156,6 +158,45 @@ const more: Testimonial[] = [
     quote:
       "I would recommend Marco because he is a really cooperative co-worker, always lead to the objectives and the common good of the team. And great person!",
   },
+  {
+    name: "Nicolas Gabrielli",
+    role: "Senior Storage & Backup Engineer",
+    relationship: "Different teams · Jul 2012",
+    quote:
+      "I used to work with Marco, and he is a person that is continually training about technology and systems related, is a very capable person.",
+  },
+  {
+    name: "Hernán Avellaneda",
+    role: "Site Reliability Engineer",
+    company: "IBM",
+    relationship: "Same team · Jun 2012",
+    quote:
+      "I've worked with Marco at IBM Backup & Recovery Team. Marco is great person to work with, he has both: technical and human skills. He always demonstrated high technical skills, excellent English level and well disposed to facilitate the team's work and provide his technical background to get the goal.",
+  },
+  {
+    name: "Federico Almada",
+    role: "Staff Engineer Lead",
+    company: "Avature",
+    relationship: "Different teams · Mar 2011",
+    quote:
+      "Marco is a great colleague, a responsible person that learns quickly and works hard to achieve whatever task he has to work on. On the human side, he is a great person and tech saavy.",
+  },
+  {
+    name: "Carlos Federico Kiwam",
+    role: "Atlassian Migration Lead & Solutions Architect",
+    relationship: "Same team · Mar 2011",
+    quote:
+      "Marcos es una persona proactiva y centrada. Aprende rapido y es responsable en sus tareas. Es muy sociable y comunicativo.",
+    translation:
+      "Marco is a proactive, grounded person. He learns quickly and is responsible in his work. He is very sociable and communicative.",
+  },
+  {
+    name: "Ramiro Garcia",
+    role: "DevSecOps Security Engineer",
+    relationship: "Same team · Mar 2011",
+    quote:
+      "Marco is a great person to work with doing an outstanding team work, also he has a great ability to overcome technically complex situations and a very good will to improve himself.",
+  },
 ]
 
 // Always last.
@@ -191,6 +232,11 @@ function TestimonialCard({ testimonial }: { testimonial: Testimonial }) {
             </p>
           ))}
         </blockquote>
+        {testimonial.translation && (
+          <p className="font-open-sans text-sm text-slate-400 italic -mt-3 mb-6">
+            Translated from Spanish: “{testimonial.translation}”
+          </p>
+        )}
         <div className="flex items-center">
           <Avatar className="h-12 w-12 mr-4">
             <AvatarImage src={testimonial.image} alt={testimonial.name} />
@@ -222,7 +268,7 @@ export function TestimonialsSection() {
           <h2 className="font-work-sans text-3xl sm:text-4xl font-bold text-slate-100 mb-4">What Colleagues Say</h2>
           <p className="font-open-sans text-lg text-slate-300 max-w-3xl mx-auto leading-relaxed">
             Feedback from leaders and team members I’ve had the privilege to work with across government, aerospace,
-            IT, and AI. You can also read these recommendations{" "}
+            IT, and AI. Most of them are also{" "}
             <a
               href={LINKEDIN_RECOMMENDATIONS}
               target="_blank"
