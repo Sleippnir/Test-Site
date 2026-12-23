@@ -31,9 +31,9 @@ const fraktur = UnifrakturMaguntia({
 })
 
 export const metadata: Metadata = {
-  title: "Marco Pantalone - Technical Program Manager",
+  title: "Marco Pantalone - AI Engineering Leadership",
   description:
-    "Professional portfolio showcasing technical program management expertise, AI & Data Science leadership, and successful project delivery across government, aerospace, and IT sectors.",
+    "Portfolio of Marco Pantalone: AI engineering leadership, enterprise AI architecture and delivery, and successful programs across government, aerospace, and IT.",
   generator: "v0.app",
 }
 

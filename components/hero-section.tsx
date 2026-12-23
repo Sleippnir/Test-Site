@@ -111,7 +111,7 @@ export function HeroSection() {
                   onMouseEnter={handleMouseEnter}
                   onMouseLeave={handleMouseLeave}
                 >
-                  {showChaos ? "Chaos Coordinator" : "Technical Program Manager"}
+                  {showChaos ? "Chaos Coordinator" : "AI Engineering Leadership"}
                 </span>
               </h1>
               <p className="font-open-sans text-lg sm:text-xl text-slate-400 leading-relaxed">
@@ -180,7 +180,7 @@ export function HeroSection() {
               <div className="w-64 h-64 sm:w-80 sm:h-80 rounded-full bg-gradient-to-br from-accent/20 to-primary/20 flex items-center justify-center">
                 <img
                   src={currentAvatar}
-                  alt="Marco Pantalone – Technical Program Manager"
+                  alt="Portrait of Marco Pantalone"
                   decoding="async"
                   className="w-56 h-56 sm:w-72 sm:h-72 rounded-full object-cover border-4 border-gray-800 shadow-xl transition-all duration-500 ease-in-out"
                 />
