@@ -16,6 +16,8 @@ type Project = {
   // Shown on a gradient panel when there is no image.
   icon?: LucideIcon
   link?: string
+  // Shown on the icon panel when there is a link but no image.
+  linkLabel?: string
 }
 
 export function ProjectsSection() {
@@ -29,11 +31,13 @@ export function ProjectsSection() {
         "Bridge Partners taught me how to make AI accountable on paper; 66degrees is where I get to prove it in production. As a principal architect at a Google Cloud consulting partner, I lead concurrent client programs across retail technology, distribution, telecom, and data storage, taking each one from requirements to something people actually use. The work I’m proudest of is a Gemini agent that reviews around 150 project milestones a day. Instead of letting the model do everything, I built the guardrails into its structure: tested rules handle the routine cases, Gemini only looks at what they flag, and nothing is written back without the user’s confirmation. It turns out the oldest lesson of my career still holds: the technology is the easy part; trust is what you actually have to build.",
       achievements: [
         "Shipped a production Gemini agent that reviews ~150 milestones a day at ~1,900 tokens per record, versus ~2.1 million for a playbook-only agent.",
-        "Led delivery of a Teams meeting-summarization solution for a large U.S. distributor, now deployed and in adoption.",
+        "Led a Teams meeting-summarization build for a large U.S. distributor, then recommended Google’s new native connector over it; approved in two days.",
         "Wrote a multi-vendor AI architecture brief that converted directly into a sale, and started the firm’s AI governance practice.",
       ],
       technologies: ["Gemini Enterprise", "Vertex AI", "Google ADK", "MCP", "Cloud Run", "Model Armor", "Python", "BigQuery"],
       icon: Cloud,
+      link: "https://github.com/Sleippnir/enterprise-ai-case-studies",
+      linkLabel: "Read the case studies",
     },
     {
       title: "Enterprise AI Governance & Agent Delivery",
@@ -66,7 +70,7 @@ export function ProjectsSection() {
       teamSize: "Junior contributors",
       location: "Remote",
       description:
-        "I’ve always had a genuine interest in ML, but I’d be lying if I said I saw the rise of LLMs coming. As my kids became more independent, I decided to dive in. Lacking formal AI program management experience, I spent five months studying the landscape before joining the team at Anyone AI. It was a paradoxically familiar feeling: a completely new context again. But I had a career's worth of experience connecting the dots between technology and people. I found new team dynamics and new types of projects, but by now I could draw from all my previous roles to tackle mentorship and challenges with a confident smile. I'll let the recent testimonials speak for themselves, as my focus was simply on doing what the team needed. Now, I'm ready for the next challenge.",
+        "I’ve always had a genuine interest in ML, but I’d be lying if I said I saw the rise of LLMs coming. As my kids became more independent, I decided to dive in. Lacking formal AI program management experience, I spent five months studying the landscape before joining the team at Anyone AI. It was a paradoxically familiar feeling: a completely new context again. But I had a career's worth of experience connecting the dots between technology and people. I found new team dynamics and new types of projects, but by now I could draw from all my previous roles to tackle mentorship and challenges with a confident smile. I'll let the recent testimonials speak for themselves, as my focus was simply on doing what the team needed. It turned out to be the launchpad for everything that came next.",
       achievements: [
         "Accelerated the ELT pipeline development lifecycle by 30% from end to end.",
         "Enabled a strategic overhaul of a distribution network by delivering a new analytics system.",
@@ -150,14 +154,30 @@ export function ProjectsSection() {
               <div className="grid lg:grid-cols-2 gap-0">
                 <div className="relative h-64 lg:h-auto">
                   {!project.image ? (
-                    <div className="w-full h-full min-h-64 flex flex-col items-center justify-center gap-4 bg-gradient-to-br from-blue-500/20 via-slate-900 to-purple-500/20">
-                      {project.icon ? (
-                        <project.icon className="h-16 w-16 text-blue-400" aria-hidden="true" />
+                    (() => {
+                      const panel = (
+                        <div className="w-full h-full min-h-64 flex flex-col items-center justify-center gap-4 bg-gradient-to-br from-blue-500/20 via-slate-900 to-purple-500/20">
+                          {project.icon ? (
+                            <project.icon className="h-16 w-16 text-blue-400" aria-hidden="true" />
+                          ) : (
+                            <BrainCircuit className="h-16 w-16 text-blue-400" aria-hidden="true" />
+                          )}
+                          <span className="font-work-sans text-xl font-semibold text-slate-200">{project.company}</span>
+                          {project.link && project.linkLabel && (
+                            <span className="font-open-sans text-sm text-blue-400 group-hover:underline">
+                              {project.linkLabel} →
+                            </span>
+                          )}
+                        </div>
+                      )
+                      return project.link ? (
+                        <a href={project.link} target="_blank" rel="noopener noreferrer" className="group block w-full h-full">
+                          {panel}
+                        </a>
                       ) : (
-                        <BrainCircuit className="h-16 w-16 text-blue-400" aria-hidden="true" />
-                      )}
-                      <span className="font-work-sans text-xl font-semibold text-slate-200">{project.company}</span>
-                    </div>
+                        panel
+                      )
+                    })()
                   ) : project.link ? (
                     <a href={project.link} target="_blank" rel="noopener noreferrer" className="block w-full h-full">
                       <img
@@ -201,7 +221,7 @@ export function ProjectsSection() {
 
                   <CardContent className="p-0">
                     <div className="mb-6">
-                      <h4 className="font-work-sans font-semibold text-slate-100 mb-3">PM Impact</h4>
+                      <h4 className="font-work-sans font-semibold text-slate-100 mb-3">Impact</h4>
                       <ul className="space-y-2">
                         {project.achievements.map((achievement, idx) => (
                           <li

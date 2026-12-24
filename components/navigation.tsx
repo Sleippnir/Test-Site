@@ -10,7 +10,7 @@ export function Navigation() {
 
   useEffect(() => {
     const handleScroll = () => {
-      const sections = ["home", "about", "projects", "testimonials", "contact"]
+      const sections = ["home", "about", "work", "projects", "testimonials", "contact"]
       const scrollPosition = window.scrollY + 100
 
       for (const section of sections) {
@@ -40,6 +40,7 @@ export function Navigation() {
   const navItems = [
     { id: "home", label: "Home" },
     { id: "about", label: "About" },
+    { id: "work", label: "Featured Work" },
     { id: "projects", label: "Experience" },
     { id: "testimonials", label: "Testimonials" },
     { id: "contact", label: "Contact" },
@@ -52,7 +53,7 @@ export function Navigation() {
           <div className="font-work-sans font-bold text-xl text-blue-400">Marco Pantalone</div>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex space-x-8">
+          <div className="hidden lg:flex space-x-8">
             {navItems.map((item) => (
               <button
                 key={item.id}
@@ -67,7 +68,7 @@ export function Navigation() {
           </div>
 
           {/* Mobile Navigation Button */}
-          <div className="md:hidden">
+          <div className="lg:hidden">
             <Button
               variant="ghost"
               size="sm"
@@ -83,7 +84,7 @@ export function Navigation() {
 
         {/* Mobile Navigation Menu */}
         {isOpen && (
-          <div className="md:hidden py-4 border-t border-slate-700">
+          <div className="lg:hidden py-4 border-t border-slate-700">
             <div className="flex flex-col space-y-3">
               {navItems.map((item) => (
                 <button

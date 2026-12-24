@@ -1,8 +1,12 @@
 "use client"
 
+import type React from "react"
 import { useEffect, useRef, useState } from "react"
-import { ArrowDown, Github, Linkedin, Mail } from "lucide-react"
+import { ArrowDown, BadgeCheck, Github, Linkedin, Mail } from "lucide-react"
 import { Button } from "@/components/ui/button"
+import { RobotCats } from "@/components/robot-cats"
+import { unlockAudio } from "@/lib/robot-meow"
+import { CREDLY_PROFILE_URL } from "@/lib/links"
 
 // Easter egg: the hero starts on the GitHub avatar, and every time it is
 // scrolled fully out of view it comes back as a different art-style portrait.
@@ -71,15 +75,46 @@ export function HeroSection() {
     chaosTimer.current = null
   }
 
-  const handleMouseEnter = () => {
+  const startChaos = () => {
     clearChaosTimer()
-    chaosTimer.current = setTimeout(() => setShowChaos(true), 2000)
+    chaosTimer.current = setTimeout(() => {
+      chaosTimer.current = null
+      setShowChaos(true)
+    }, 2000)
   }
 
-  const handleMouseLeave = () => {
+  const stopChaos = () => {
     clearChaosTimer()
     setShowChaos(false)
   }
+
+  // Mouse: hover for two seconds. Touch screens send "enter" and "leave"
+  // together on a tap, so there a tap starts the same wait and another tap
+  // ends it. The tap also counts as the gesture browsers need before sound.
+  const handlePointerEnter = (event: React.PointerEvent) => {
+    if (event.pointerType === "mouse") startChaos()
+  }
+
+  const handlePointerLeave = (event: React.PointerEvent) => {
+    if (event.pointerType === "mouse") stopChaos()
+  }
+
+  const handlePointerUp = (event: React.PointerEvent) => {
+    if (event.pointerType === "mouse") return
+    unlockAudio()
+    if (showChaos || chaosTimer.current) stopChaos()
+    else startChaos()
+  }
+
+  // Any click, tap or key press on the page allows the cats' meow to play later.
+  useEffect(() => {
+    window.addEventListener("pointerdown", unlockAudio, { once: true })
+    window.addEventListener("keydown", unlockAudio, { once: true })
+    return () => {
+      window.removeEventListener("pointerdown", unlockAudio)
+      window.removeEventListener("keydown", unlockAudio)
+    }
+  }, [])
 
   useEffect(
     () => () => {
@@ -97,6 +132,7 @@ export function HeroSection() {
       id="home"
       className="min-h-screen flex items-center justify-center bg-gradient-to-br from-gray-900 to-gray-800 text-white"
     >
+      <RobotCats active={showChaos} />
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* TEXT BLOCK */}
@@ -108,16 +144,28 @@ export function HeroSection() {
                   className={`block transition-all duration-500 cursor-default mt-2 font-open-sans ${
                     showChaos ? "fire-text" : "text-accent text-lg sm:text-xl lg:text-2xl"
                   }`}
-                  onMouseEnter={handleMouseEnter}
-                  onMouseLeave={handleMouseLeave}
+                  onPointerEnter={handlePointerEnter}
+                  onPointerLeave={handlePointerLeave}
+                  onPointerUp={handlePointerUp}
                 >
-                  {showChaos ? "Chaos Coordinator" : "Technical Program Manager"}
+                  {showChaos ? "Chaos Coordinator, Agent Herder" : "Solutions Architecture, AI Leadership"}
                 </span>
               </h1>
               <p className="font-open-sans text-lg sm:text-xl text-slate-400 leading-relaxed">
                 Eternal tech head, used to think I was just better at googling stuff than the average Joe, turns out I
                 have a knack for this. Lovingly referred to as MarcoGPT by friends. Usual last line of defense when a
                 project is about to be declared FUBAR.
+              </p>
+              <p className="font-open-sans text-base text-slate-300">
+                🏅{" "}
+                <a
+                  href={CREDLY_PROFILE_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline decoration-slate-500 underline-offset-4 transition-colors hover:text-blue-400 hover:decoration-blue-400"
+                >
+                  Certified by Google Cloud, AWS, NVIDIA, Anthropic, and PMI
+                </a>
               </p>
               <p className="font-open-sans text-base text-slate-500">📍 Frederick, MD, USA</p>
             </div>
@@ -171,6 +219,16 @@ export function HeroSection() {
                   <Github className="h-5 w-5" />
                 </a>
               </Button>
+              <Button variant="ghost" size="icon" className={iconLinkClass} asChild>
+                <a
+                  href={CREDLY_PROFILE_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Marco’s certifications on Credly"
+                >
+                  <BadgeCheck className="h-5 w-5" />
+                </a>
+              </Button>
             </div>
           </div>
 
@@ -180,7 +238,7 @@ export function HeroSection() {
               <div className="w-64 h-64 sm:w-80 sm:h-80 rounded-full bg-gradient-to-br from-accent/20 to-primary/20 flex items-center justify-center">
                 <img
                   src={currentAvatar}
-                  alt="Marco Pantalone – Technical Program Manager"
+                  alt="Portrait of Marco Pantalone"
                   decoding="async"
                   className="w-56 h-56 sm:w-72 sm:h-72 rounded-full object-cover border-4 border-gray-800 shadow-xl transition-all duration-500 ease-in-out"
                 />

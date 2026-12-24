@@ -156,3 +156,96 @@
     animation: none;
   }
 }
+
+/* Robot cats that trot across the screen with "Chaos Coordinator, Agent Herder" */
+.robot-cat {
+  position: absolute;
+  bottom: 8px;
+  left: 0;
+  animation: robot-cat-run var(--cat-duration) linear var(--cat-delay) both;
+}
+
+.robot-cat--reverse {
+  animation-name: robot-cat-run-back;
+}
+
+.robot-cat--reverse svg {
+  transform: scaleX(-1);
+}
+
+.robot-cat__hop {
+  animation: robot-cat-hop 0.3s ease-in-out infinite alternate;
+}
+
+.robot-cat__legs {
+  transform-box: fill-box;
+  transform-origin: 50% 0;
+  animation: robot-cat-step 0.3s ease-in-out infinite alternate;
+}
+
+.robot-cat__legs--alt {
+  animation-direction: alternate-reverse;
+}
+
+.robot-cat__led {
+  animation: robot-cat-blink 1s ease-in-out infinite;
+}
+
+@keyframes robot-cat-run {
+  from {
+    transform: translateX(-80px);
+  }
+  to {
+    transform: translateX(calc(100vw + 80px));
+  }
+}
+
+@keyframes robot-cat-run-back {
+  from {
+    transform: translateX(calc(100vw + 80px));
+  }
+  to {
+    transform: translateX(-80px);
+  }
+}
+
+@keyframes robot-cat-hop {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-3px);
+  }
+}
+
+@keyframes robot-cat-step {
+  from {
+    transform: rotate(18deg);
+  }
+  to {
+    transform: rotate(-18deg);
+  }
+}
+
+@keyframes robot-cat-blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.2;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .robot-cat,
+  .robot-cat--reverse {
+    animation: none;
+    left: var(--cat-rest);
+  }
+  .robot-cat__hop,
+  .robot-cat__legs,
+  .robot-cat__led {
+    animation: none;
+  }
+}

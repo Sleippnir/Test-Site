@@ -1,6 +1,7 @@
 import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { Combine, Target, BrainCog, TrendingUp } from "lucide-react"
+import { CREDLY_PROFILE_URL } from "@/lib/links"
 
 export function AboutSection() {
   const skills = [
@@ -141,11 +142,12 @@ export function AboutSection() {
           <h3 className="font-work-sans text-xl font-semibold text-slate-100 mb-6 text-center">Certifications</h3>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
             {[
+              "Google Cloud Professional Cloud Architect",
+              "Google Cloud Professional Agentic Architect",
+              "Claude Certified Architect – Professional (Anthropic)",
+              "AWS Certified AI Business Strategist",
+              "NVIDIA Certified Professional: Agentic AI",
               "Project Management Professional (PMP)",
-              "Generative AI: Introduction and Applications",
-              "Generative AI for Project Managers",
-              "Strategic Project Risk Management",
-              "Risk Response and Reporting Effectively",
             ].map((cert, index) => (
               <div key={index} className="flex items-center space-x-2">
                 <div className="w-2 h-2 bg-blue-400 rounded-full"></div>
@@ -153,6 +155,16 @@ export function AboutSection() {
               </div>
             ))}
           </div>
+          <p className="mt-6 text-center">
+            <a
+              href={CREDLY_PROFILE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-open-sans text-sm text-blue-400 hover:text-blue-300 underline transition-colors duration-200"
+            >
+              View all badges on Credly
+            </a>
+          </p>
         </div>
       </div>
     </section>

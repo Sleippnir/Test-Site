@@ -108,7 +108,7 @@ export function ContactSection() {
         {/* Footer */}
         <div className="mt-20 pt-8 border-t border-gray-700 text-center">
           <p className="font-open-sans text-gray-400">
-            © <CurrentYear buildYear={new Date().getFullYear()} /> Marco Pantalone. Built with passion for technical program management excellence.
+            © <CurrentYear buildYear={new Date().getFullYear()} /> Marco Pantalone. Built with passion — and coffee... lots of coffee.
           </p>
         </div>
       </div>
