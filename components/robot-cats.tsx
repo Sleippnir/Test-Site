@@ -53,9 +53,9 @@ function RobotCat({ size }: { size: number }) {
 export function RobotCats({ active }: { active: boolean }) {
   useEffect(() => {
     if (!active) return
-    playRobotMeow()
+    void playRobotMeow()
     const wrongWay = CATS.find((cat) => cat.reverse)
-    const timer = wrongWay ? setTimeout(() => playRobotMeow(1.35), wrongWay.delay * 1000) : undefined
+    const timer = wrongWay ? setTimeout(() => void playRobotMeow(1.35), wrongWay.delay * 1000) : undefined
     return () => clearTimeout(timer)
   }, [active])
 
