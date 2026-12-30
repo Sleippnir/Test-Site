@@ -50,6 +50,8 @@ export const OCCASIONS: Occasion[] = [
   { name: "Easter", image: "/avatars/occasions/easter.webp", matches: onEaster },
   { name: "Fourth of July", image: "/avatars/occasions/july-4th.webp", matches: on(7, 4) },
   { name: "Programmers' Day", image: "/avatars/occasions/programmers-day.webp", matches: (now) => dayOfYear(now) === 256 },
+  // Reuses the first-coffee portrait until Coffee Day has its own.
+  { name: "International Coffee Day", image: "/avatars/occasions/first-coffee.webp", matches: on(10, 1) },
   { name: "Halloween", image: "/avatars/occasions/halloween.webp", matches: on(10, 31) },
   { name: "Thanksgiving", image: "/avatars/occasions/thanksgiving.webp", matches: nthWeekday(11, 4, 4) },
   { name: "Christmas", image: "/avatars/occasions/christmas.webp", matches: (now) => on(12, 24)(now) || on(12, 25)(now) },
