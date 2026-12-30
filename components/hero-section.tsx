@@ -8,6 +8,7 @@ import { RobotCats } from "@/components/robot-cats"
 import { unlockAudio } from "@/lib/robot-meow"
 import { CREDLY_PROFILE_URL } from "@/lib/links"
 import { EVERYDAY_AVATAR, startingAvatar, subscribeToHourChanges } from "@/lib/avatar-occasions"
+import { LivePortrait } from "@/components/live-portrait"
 
 // Easter egg: the hero starts on the everyday portrait, or an occasion's
 // (see lib/avatar-occasions.ts), and every time it is scrolled fully out of
@@ -242,12 +243,20 @@ export function HeroSection() {
           <div className="flex flex-col items-center lg:items-end" ref={avatarRef}>
             <div className="relative">
               <div className="w-64 h-92 sm:w-80 sm:h-116 rounded-[2rem] bg-gradient-to-br from-accent/20 to-primary/20 flex items-center justify-center">
-                <img
-                  src={currentAvatar}
-                  alt="Portrait of Marco Pantalone"
-                  decoding="async"
-                  className="w-56 h-84 sm:w-72 sm:h-108 rounded-3xl object-cover object-top border-4 border-gray-800 shadow-xl transition-all duration-500 ease-in-out"
-                />
+                {currentAvatar === EVERYDAY_AVATAR ? (
+                  <LivePortrait
+                    src={currentAvatar}
+                    alt="Portrait of Marco Pantalone"
+                    className="w-56 h-84 sm:w-72 sm:h-108 rounded-3xl border-4 border-gray-800 shadow-xl"
+                  />
+                ) : (
+                  <img
+                    src={currentAvatar}
+                    alt="Portrait of Marco Pantalone"
+                    decoding="async"
+                    className="w-56 h-84 sm:w-72 sm:h-108 rounded-3xl object-cover object-top border-4 border-gray-800 shadow-xl transition-all duration-500 ease-in-out"
+                  />
+                )}
               </div>
             </div>
           </div>
