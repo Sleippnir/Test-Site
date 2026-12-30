@@ -35,7 +35,7 @@ const featured: Testimonial[] = [
     company: "Google Cloud",
     relationship: "Project feedback · Nov 2026",
     quote:
-      "Marco was communicative and patient from start to finish, and I was impressed by how respectfully he led the client, especially through all the access runaround. When he pitched what the client needed next, I liked it and thought it would be beneficial. Thank you for the hard work and the communication.",
+      "Very communicative and patient. I was impressed how he was able to lead the client in a respectful way — especially with all the access runarounds. He pitched what the client needed next, I liked it and thought it would be beneficial. Thank you for your work. We have more coming and look forward to staying in touch.",
   },
   {
     name: "Arindom D.",
