@@ -83,3 +83,28 @@ export const OCCASIONS: Occasion[] = [
 export function startingAvatar(now: Date) {
   return OCCASIONS.find((occasion) => occasion.matches(now))?.image ?? EVERYDAY_AVATAR
 }
+
+// Every rule changes on a local hour boundary (a new date starts at midnight),
+// so an open page re-checks on the hour, and when it comes back into view
+// (timers can run late while a laptop sleeps).
+export function subscribeToHourChanges(onChange: () => void) {
+  let timer: ReturnType<typeof setTimeout>
+  const schedule = () => {
+    const now = new Date()
+    const nextHour = new Date(now)
+    nextHour.setHours(now.getHours() + 1, 0, 0, 0)
+    timer = setTimeout(() => {
+      onChange()
+      schedule()
+    }, nextHour.getTime() - now.getTime() + 1000)
+  }
+  const onVisible = () => {
+    if (document.visibilityState === "visible") onChange()
+  }
+  schedule()
+  document.addEventListener("visibilitychange", onVisible)
+  return () => {
+    clearTimeout(timer)
+    document.removeEventListener("visibilitychange", onVisible)
+  }
+}
