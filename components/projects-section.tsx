@@ -19,8 +19,7 @@ type Project = {
   image?: string
   // A wider version for the full-width banner on phones and tablets.
   imageWide?: string
-  // "contain" shows the whole image, on `fill` around it; "cover" (the default) fills the banner and crops.
-  fit?: "cover" | "contain"
+  // For images whose edges are one flat colour: shows the whole image on that colour at every size.
   fill?: string
   // Shown on a gradient panel when there is no image.
   icon?: LucideIcon
@@ -45,7 +44,6 @@ export function ProjectsSection() {
       icon: Cloud,
       image: "/experience/66degrees.webp",
       imageWide: "/experience/66degrees-wide.webp",
-      fit: "contain",
       fill: "#00061b",
     },
     {
@@ -71,6 +69,8 @@ export function ProjectsSection() {
         "AI Governance",
       ],
       icon: BrainCircuit,
+      image: "/experience/bridge-partners.webp",
+      imageWide: "/experience/bridge-partners-wide.webp",
     },
     {
       title: "AI & Data Science Program Leadership",
@@ -205,18 +205,36 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
     </div>
   )
 
-  // The banner image: the wide version below the two-column layout (lg), the
-  // regular one beside the text above it.
-  const contain = project.fit === "contain"
-  const picture = project.image && (
+  // The banner image. The wide version is used below the two-column layout
+  // (lg), where the banner is a full-width strip. With `fill`, the whole image
+  // shows on that colour at every size. Otherwise it fills the banner, except
+  // on tablets, where the strip is too wide and short to crop well: there the
+  // wide image shows whole, its sides fading into a blurred copy of itself.
+  const alt = studies ? project.company : project.title
+  const hover = project.link ? "hover:scale-105 transition-transform duration-300" : ""
+  const wideSource = project.imageWide && <source media="(max-width: 1023px)" srcSet={project.imageWide} />
+  const picture = !project.image ? null : project.fill ? (
     <picture>
-      {project.imageWide && <source media="(max-width: 1023px)" srcSet={project.imageWide} />}
-      <img
-        src={project.image}
-        alt={studies ? project.company : project.title}
-        className={`w-full h-full ${contain ? "object-contain" : "object-cover"} ${project.link ? "hover:scale-105 transition-transform duration-300" : ""}`}
-      />
+      {wideSource}
+      <img src={project.image} alt={alt} className={`h-full w-full object-contain ${hover}`} />
     </picture>
+  ) : project.imageWide ? (
+    <>
+      <img
+        src={project.imageWide}
+        alt=""
+        aria-hidden="true"
+        className="absolute inset-0 hidden h-full w-full scale-110 object-cover blur-2xl brightness-75 md:block lg:hidden"
+      />
+      <div className="relative mx-auto h-full w-full md:aspect-[4/3] md:w-auto md:[mask-image:linear-gradient(to_right,transparent,black_8%,black_82%,transparent)] lg:aspect-auto lg:w-full lg:[mask-image:none]">
+        <picture>
+          {wideSource}
+          <img src={project.image} alt={alt} className={`h-full w-full object-cover ${hover}`} />
+        </picture>
+      </div>
+    </>
+  ) : (
+    <img src={project.image} alt={alt} className={`h-full w-full object-cover ${hover}`} />
   )
 
   return (
@@ -225,7 +243,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
       className="scroll-mt-20 overflow-hidden bg-slate-900 border-slate-700 hover:shadow-xl hover:shadow-blue-500/10 transition-all duration-300"
     >
       <div className="grid lg:grid-cols-2 gap-0">
-        <div className="relative h-64 lg:h-auto" style={contain ? { backgroundColor: project.fill } : undefined}>
+        <div className="relative h-64 overflow-hidden lg:h-auto" style={project.fill ? { backgroundColor: project.fill } : undefined}>
           {studies ? (
             <button
               ref={bannerRef}

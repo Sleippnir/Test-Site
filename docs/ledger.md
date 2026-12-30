@@ -20,7 +20,7 @@ Update the status as things move; add new items at the end of their section.
 | Bridge Partners case studies | Waiting | Materials are on another PC. They would open from the Bridge Partners banner, like the 66degrees ones. |
 | Testimonial photos | Waiting | Marco to provide. |
 | Credly links | Waiting | Three links (hero icon, bio line, About). Marco to review before calling the site final. |
-| Experience banners for the other cards | Waiting | 66degrees has a desktop and a wide image shown whole (`fit: "contain"` on a matching `fill`). Anyone AI, Ministry, NASA and IBM still crop badly on tablets (a 718 × 256 strip) and IBM on desktop. Needed per card: a portrait image for desktop (2:3 works) and a wide one for phones and tablets (4:3 or wider), with important content centred and plain, flat-coloured edges so the space around a contained image blends in. |
+| Experience banners for the other cards | Waiting | 66degrees and Bridge Partners have a portrait image for desktop and a wide one for phones and tablets. Anyone AI, Ministry, NASA and IBM still crop badly on tablets (a 718 × 256 strip) and IBM on desktop. Needed per card: a portrait image (2:3 works) and a wide one (4:3 or wider), with important content centred and away from the left and right edges. Images with plain, flat-coloured edges can be shown whole everywhere on that colour (`fill`, as 66degrees); others fill the banner, and on tablets show whole with their sides fading into a blurred copy (as Bridge Partners). |
 
 ## Easter eggs
 
@@ -54,4 +54,4 @@ Update the status as things move; add new items at the end of their section.
 | Moving eyes on the everyday portrait, new Coffee Day image | #10 |
 | Click on the title brings the robot cats with a meow | #11 |
 | Builds fail on type errors; date-rule tests | #12 |
-| 66degrees banner: desktop and wide images, shown whole | this ledger's PR |
+| 66degrees and Bridge Partners banners: desktop and wide images | this ledger's PR |
