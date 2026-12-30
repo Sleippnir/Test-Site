@@ -142,14 +142,14 @@ function FlowDiagram({ flow }: { flow: Flow }) {
 export function CaseStudyCard({ study }: { study: CaseStudy }) {
   return (
     <Card className="bg-slate-950/60 border-slate-800">
-      <CardContent className="p-6 sm:p-8 space-y-8">
+      <CardContent className="p-4 sm:p-8 space-y-8">
         <div>
           <p className="font-open-sans text-sm font-medium uppercase tracking-wide text-blue-400 mb-2">{study.eyebrow}</p>
           <h3 className="font-work-sans text-2xl font-semibold text-slate-100 mb-2">{study.title}</h3>
           <p className="font-open-sans text-slate-400">{study.context}</p>
         </div>
 
-        <dl className="grid grid-cols-2 lg:grid-cols-4 gap-4">
+        <dl className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           {study.metrics.map((metric) => (
             <div key={metric.label} className="flex flex-col rounded-lg border border-slate-700 bg-slate-800/60 p-4">
               {/* The label is the term and the value its definition; CSS order keeps the value on top. */}

@@ -162,6 +162,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
   const [open, setOpen] = useState(false)
   const cardRef = useRef<HTMLDivElement>(null)
   const studiesRef = useRef<HTMLDivElement>(null)
+  const bannerRef = useRef<HTMLButtonElement>(null)
   const toggled = useRef(false)
   const studiesId = `case-studies-${index}`
 
@@ -204,6 +205,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
         <div className="relative h-64 lg:h-auto">
           {studies ? (
             <button
+              ref={bannerRef}
               type="button"
               onClick={toggle}
               aria-expanded={open}
@@ -294,7 +296,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
           id={studiesId}
           ref={studiesRef}
           hidden={!open}
-          className="scroll-mt-20 border-t border-slate-700 bg-slate-950/40 p-6 sm:p-8 space-y-8"
+          className="scroll-mt-20 border-t border-slate-700 bg-slate-950/40 p-3 sm:p-8 space-y-8"
         >
           {studies.map((study) => (
             <CaseStudyCard key={study.title} study={study} />
@@ -302,7 +304,11 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
           <div className="text-center">
             <button
               type="button"
-              onClick={toggle}
+              onClick={() => {
+                toggle()
+                // This button is about to be hidden; keep keyboard focus on the banner.
+                bannerRef.current?.focus({ preventScroll: true })
+              }}
               aria-controls={studiesId}
               className="font-open-sans text-sm text-blue-400 hover:text-blue-300 underline transition-colors duration-200 cursor-pointer"
             >
