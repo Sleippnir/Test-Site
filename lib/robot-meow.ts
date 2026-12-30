@@ -41,7 +41,13 @@ function loadMeow(ctx: AudioContext) {
 // more confused cat. Does nothing if the browser hasn't allowed sound yet.
 export async function playRobotMeow(pitch = 1) {
   const ctx = audioContext()
-  if (!ctx || ctx.state !== "running") return
+  if (!ctx) return
+  // A click that just allowed sound may still be resuming the audio. Wait a
+  // moment for it, but no longer: without a click, resuming never finishes.
+  if (ctx.state === "suspended") {
+    await Promise.race([ctx.resume().catch(() => {}), new Promise((resolve) => setTimeout(resolve, 300))])
+  }
+  if (ctx.state !== "running") return
   const buffer = await loadMeow(ctx)
   if (!buffer) return
   const source = ctx.createBufferSource()
