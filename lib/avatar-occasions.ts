@@ -13,6 +13,20 @@ type Occasion = {
 // `month` is 1–12.
 const on = (month: number, day: number) => (now: Date) => now.getMonth() + 1 === month && now.getDate() === day
 
+// Easter Sunday (Western), by the anonymous Gregorian algorithm.
+const onEaster = (now: Date) => {
+  const y = now.getFullYear()
+  const a = y % 19, b = Math.floor(y / 100), c = y % 100
+  const d = Math.floor(b / 4), e = b % 4, f = Math.floor((b + 8) / 25), g = Math.floor((b - f + 1) / 3)
+  const h = (19 * a + b - d - g + 15) % 30
+  const i = Math.floor(c / 4), k = c % 4
+  const l = (32 + 2 * e + 2 * i - h - k) % 7
+  const m = Math.floor((a + 11 * h + 22 * l) / 451)
+  const month = Math.floor((h + l - 7 * m + 114) / 31)
+  const day = ((h + l - 7 * m + 114) % 31) + 1
+  return on(month, day)(now)
+}
+
 // From `fromHour` up to, but not including, `toHour`; wraps past midnight
 // when `fromHour` is the larger one (20 to 2 means 8 p.m. to 1:59 a.m.).
 const between = (fromHour: number, toHour: number) => (now: Date) => {
@@ -21,7 +35,15 @@ const between = (fromHour: number, toHour: number) => (now: Date) => {
 }
 
 export const OCCASIONS: Occasion[] = [
-  { name: "New Year", image: "/avatars/occasions/new-year.webp", matches: (now) => on(12, 31)(now) || on(1, 1)(now) },
+  // Holidays, all day.
+  { name: "New Year's Day", image: "/avatars/occasions/new-years-day.webp", matches: on(1, 1) },
+  { name: "Valentine's Day", image: "/avatars/occasions/valentines.webp", matches: on(2, 14) },
+  { name: "St. Patrick's Day", image: "/avatars/occasions/st-patricks.webp", matches: on(3, 17) },
+  { name: "Easter", image: "/avatars/occasions/easter.webp", matches: onEaster },
+  { name: "Fourth of July", image: "/avatars/occasions/july-4th.webp", matches: on(7, 4) },
+  { name: "Halloween", image: "/avatars/occasions/halloween.webp", matches: on(10, 31) },
+  { name: "Christmas", image: "/avatars/occasions/christmas.webp", matches: (now) => on(12, 24)(now) || on(12, 25)(now) },
+  { name: "New Year's Eve", image: "/avatars/occasions/new-years-eve.webp", matches: on(12, 31) },
 
   // Times of day; any hour not listed shows the everyday portrait.
   { name: "Early bird", image: "/avatars/occasions/early-bird.webp", matches: between(5, 7) },
