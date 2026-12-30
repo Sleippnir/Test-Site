@@ -1,5 +1,5 @@
 // Which portrait the hero starts on, by the visitor's own local date and time.
-// The first rule that matches wins: holidays, then tech days, then times of day.
+// The first rule that matches wins: personal dates, holidays, tech days, then times of day.
 // To add one: put a 576×864 WebP in public/avatars/occasions and add a rule.
 
 export const EVERYDAY_AVATAR = "/avatars/marco.webp"
@@ -49,8 +49,15 @@ const between = (fromHour: number, toHour: number) => (now: Date) => {
 }
 
 export const OCCASIONS: Occasion[] = [
-  // Holidays, all day.
+  // Personal dates, all day. Listed first so they win over everything else
+  // (May 4 can also be World Password Day).
   { name: "Birthday", image: "/avatars/occasions/birthday.webp", matches: on(11, 3) },
+  { name: "Star Wars Day, and a family birthday", image: "/avatars/occasions/may-the-4th.webp", matches: on(5, 4) },
+  { name: "Family birthday", image: "/avatars/occasions/family-june-6.webp", matches: on(6, 6) },
+  { name: "Family birthday", image: "/avatars/occasions/family-july-10.webp", matches: on(7, 10) },
+  { name: "Anniversary", image: "/avatars/occasions/anniversary.webp", matches: on(7, 18) },
+
+  // Holidays, all day.
   { name: "New Year's Day", image: "/avatars/occasions/new-years-day.webp", matches: on(1, 1) },
   { name: "Valentine's Day", image: "/avatars/occasions/valentines.webp", matches: on(2, 14) },
   { name: "St. Patrick's Day", image: "/avatars/occasions/st-patricks.webp", matches: on(3, 17) },
