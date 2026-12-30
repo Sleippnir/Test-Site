@@ -1,16 +1,17 @@
 "use client"
 
 import type React from "react"
-import { useEffect, useRef, useState } from "react"
+import { useEffect, useRef, useState, useSyncExternalStore } from "react"
 import { ArrowDown, BadgeCheck, Github, Linkedin, Mail } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { RobotCats } from "@/components/robot-cats"
 import { unlockAudio } from "@/lib/robot-meow"
 import { CREDLY_PROFILE_URL } from "@/lib/links"
+import { EVERYDAY_AVATAR, startingAvatar } from "@/lib/avatar-occasions"
 
-// Easter egg: the hero starts on the GitHub avatar, and every time it is
-// scrolled fully out of view it comes back as a different art-style portrait.
-const ORIGINAL_AVATAR = "https://avatars.githubusercontent.com/u/13057889?v=4"
+// Easter egg: the hero starts on the everyday portrait, or an occasion's
+// (see lib/avatar-occasions.ts), and every time it is scrolled fully out of
+// view it comes back as a different art-style portrait.
 const AVATARS = [
   "/avatars/adventure-time.webp",
   "/avatars/berserk.webp",
@@ -24,9 +25,12 @@ const AVATARS = [
   "/avatars/osamu-tezuka.webp",
   "/avatars/simpsons.webp",
   "/avatars/steven-universe.webp",
+  "/avatars/ghibli-198.webp",
 ]
 
-function pickDifferentAvatar(current: string) {
+const subscribeNever = () => () => {}
+
+function pickDifferentAvatar(current: string | null) {
   const options = AVATARS.filter((avatar) => avatar !== current)
   return options[Math.floor(Math.random() * options.length)]
 }
@@ -38,7 +42,11 @@ export function HeroSection() {
   const [showChaos, setShowChaos] = useState(false)
   const chaosTimer = useRef<ReturnType<typeof setTimeout> | null>(null)
 
-  const [currentAvatar, setCurrentAvatar] = useState(ORIGINAL_AVATAR)
+  // The starting portrait depends on the visitor's local date and time, so the
+  // server renders the everyday one and the browser switches after hydration.
+  const startAvatar = useSyncExternalStore(subscribeNever, () => startingAvatar(new Date()), () => EVERYDAY_AVATAR)
+  const [swappedAvatar, setSwappedAvatar] = useState<string | null>(null)
+  const currentAvatar = swappedAvatar ?? startAvatar
   const avatarRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
@@ -57,7 +65,7 @@ export function HeroSection() {
       ([entry]) => {
         if (!entry.isIntersecting && seen) {
           seen = false
-          setCurrentAvatar(pickDifferentAvatar)
+          setSwappedAvatar(pickDifferentAvatar)
         }
       },
       { rootMargin: "120px 0px" },
@@ -235,12 +243,12 @@ export function HeroSection() {
           {/* AVATAR BLOCK */}
           <div className="flex flex-col items-center lg:items-end" ref={avatarRef}>
             <div className="relative">
-              <div className="w-64 h-64 sm:w-80 sm:h-80 rounded-full bg-gradient-to-br from-accent/20 to-primary/20 flex items-center justify-center">
+              <div className="w-64 h-80 sm:w-80 sm:h-100 rounded-[2rem] bg-gradient-to-br from-accent/20 to-primary/20 flex items-center justify-center">
                 <img
                   src={currentAvatar}
                   alt="Portrait of Marco Pantalone"
                   decoding="async"
-                  className="w-56 h-56 sm:w-72 sm:h-72 rounded-full object-cover border-4 border-gray-800 shadow-xl transition-all duration-500 ease-in-out"
+                  className="w-56 h-70 sm:w-72 sm:h-90 rounded-3xl object-cover object-top border-4 border-gray-800 shadow-xl transition-all duration-500 ease-in-out"
                 />
               </div>
             </div>
