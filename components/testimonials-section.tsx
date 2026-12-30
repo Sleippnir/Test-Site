@@ -19,22 +19,23 @@ type Testimonial = {
 
 // Shown first.
 const featured: Testimonial[] = [
-  // Verbatim excerpts from a November 2026 project email thread (client name left out).
+  // Rewritten with Carter's and Rhett's permission from their November 2026
+  // project feedback: same substance, focused on Marco (client name left out).
   {
     name: "Carter Stallings",
     role: "Senior Delivery Manager",
     company: "66degrees",
-    relationship: "From a project email · Nov 2026",
+    relationship: "Project feedback · Nov 2026",
     quote:
-      "Truly all kudos go to our friend, Marco. He is the one that has had hands to keyboard and given this engagement everything he has. … And it is clear that this client really loves and respects him. Fantastic and exceptional work.",
+      "All the credit for this engagement goes to Marco. He gave it everything he had, including one night working on the agent until 2 a.m., and carried almost the entire load himself. It’s clear the client really loves and respects him. Fantastic, exceptional work.",
   },
   {
     name: "Rhett Dudley",
     role: "AI GTM Specialist",
     company: "Google Cloud",
-    relationship: "From a project email · Nov 2026",
+    relationship: "Project feedback · Nov 2026",
     quote:
-      "You have been very communicative and patient. I was impressed on the call today how you were leading the client in a respectful way — especially you Marco…",
+      "Marco was communicative and patient from start to finish, and I was impressed by how respectfully he led the client, especially through all the access runaround. When he pitched what the client needed next, I liked it and thought it would be beneficial. Thank you for the hard work and the communication.",
   },
   {
     name: "Arindom D.",
