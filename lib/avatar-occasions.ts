@@ -27,6 +27,14 @@ const onEaster = (now: Date) => {
   return on(month, day)(now)
 }
 
+// The `n`th `weekday` (0 is Sunday) of `month`, e.g. the 4th Thursday of November.
+const nthWeekday = (month: number, weekday: number, n: number) => (now: Date) =>
+  now.getMonth() + 1 === month && now.getDay() === weekday && Math.ceil(now.getDate() / 7) === n
+
+// Day number in the year, 1 to 366.
+const dayOfYear = (now: Date) =>
+  (Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(now.getFullYear(), 0, 1)) / 86_400_000 + 1
+
 // From `fromHour` up to, but not including, `toHour`; wraps past midnight
 // when `fromHour` is the larger one (20 to 2 means 8 p.m. to 1:59 a.m.).
 const between = (fromHour: number, toHour: number) => (now: Date) => {
@@ -41,7 +49,9 @@ export const OCCASIONS: Occasion[] = [
   { name: "St. Patrick's Day", image: "/avatars/occasions/st-patricks.webp", matches: on(3, 17) },
   { name: "Easter", image: "/avatars/occasions/easter.webp", matches: onEaster },
   { name: "Fourth of July", image: "/avatars/occasions/july-4th.webp", matches: on(7, 4) },
+  { name: "Programmers' Day", image: "/avatars/occasions/programmers-day.webp", matches: (now) => dayOfYear(now) === 256 },
   { name: "Halloween", image: "/avatars/occasions/halloween.webp", matches: on(10, 31) },
+  { name: "Thanksgiving", image: "/avatars/occasions/thanksgiving.webp", matches: nthWeekday(11, 4, 4) },
   { name: "Christmas", image: "/avatars/occasions/christmas.webp", matches: (now) => on(12, 24)(now) || on(12, 25)(now) },
   { name: "New Year's Eve", image: "/avatars/occasions/new-years-eve.webp", matches: on(12, 31) },
 
