@@ -1,5 +1,5 @@
 // Which portrait the hero starts on, by the visitor's own local date and time.
-// The first rule that matches wins, so dates go above times of day.
+// The first rule that matches wins: holidays, then tech days, then times of day.
 // To add one: put a 576×864 WebP in public/avatars/occasions and add a rule.
 
 export const EVERYDAY_AVATAR = "/avatars/marco.webp"
@@ -31,6 +31,12 @@ const onEaster = (now: Date) => {
 const nthWeekday = (month: number, weekday: number, n: number) => (now: Date) =>
   now.getMonth() + 1 === month && now.getDay() === weekday && Math.ceil(now.getDate() / 7) === n
 
+// The last `weekday` (0 is Sunday) of `month`, e.g. the last Friday of July.
+const lastWeekday = (month: number, weekday: number) => (now: Date) =>
+  now.getMonth() + 1 === month &&
+  now.getDay() === weekday &&
+  now.getDate() + 7 > new Date(now.getFullYear(), month, 0).getDate()
+
 // Day number in the year, 1 to 366.
 const dayOfYear = (now: Date) =>
   (Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(now.getFullYear(), 0, 1)) / 86_400_000 + 1
@@ -49,13 +55,22 @@ export const OCCASIONS: Occasion[] = [
   { name: "St. Patrick's Day", image: "/avatars/occasions/st-patricks.webp", matches: on(3, 17) },
   { name: "Easter", image: "/avatars/occasions/easter.webp", matches: onEaster },
   { name: "Fourth of July", image: "/avatars/occasions/july-4th.webp", matches: on(7, 4) },
-  { name: "Programmers' Day", image: "/avatars/occasions/programmers-day.webp", matches: (now) => dayOfYear(now) === 256 },
-  // Reuses the first-coffee portrait until Coffee Day has its own.
-  { name: "International Coffee Day", image: "/avatars/occasions/first-coffee.webp", matches: on(10, 1) },
   { name: "Halloween", image: "/avatars/occasions/halloween.webp", matches: on(10, 31) },
   { name: "Thanksgiving", image: "/avatars/occasions/thanksgiving.webp", matches: nthWeekday(11, 4, 4) },
   { name: "Christmas", image: "/avatars/occasions/christmas.webp", matches: (now) => on(12, 24)(now) || on(12, 25)(now) },
   { name: "New Year's Eve", image: "/avatars/occasions/new-years-eve.webp", matches: on(12, 31) },
+
+  // Tech days, all day. Listed after the holidays so a holiday wins if they
+  // share a date (Easter can land on Mar 31 or Apr 4).
+  { name: "Data Privacy Day", image: "/avatars/occasions/data-privacy.webp", matches: on(1, 28) },
+  { name: "Pi Day", image: "/avatars/occasions/pi-day.webp", matches: on(3, 14) },
+  { name: "World Backup Day", image: "/avatars/occasions/backup-day.webp", matches: on(3, 31) },
+  { name: "404 Day", image: "/avatars/occasions/404-day.webp", matches: on(4, 4) },
+  { name: "World Password Day", image: "/avatars/occasions/world-password.webp", matches: nthWeekday(5, 4, 1) },
+  { name: "SysAdmin Day", image: "/avatars/occasions/sysadmin-day.webp", matches: lastWeekday(7, 5) },
+  { name: "Programmers' Day", image: "/avatars/occasions/programmers-day.webp", matches: (now) => dayOfYear(now) === 256 },
+  { name: "International Coffee Day", image: "/avatars/occasions/coffee-day.webp", matches: on(10, 1) },
+  { name: "Ada Lovelace Day", image: "/avatars/occasions/ada-lovelace-day.webp", matches: nthWeekday(10, 2, 2) },
 
   // Times of day; any hour not listed shows the everyday portrait.
   { name: "Early bird", image: "/avatars/occasions/early-bird.webp", matches: between(5, 7) },
