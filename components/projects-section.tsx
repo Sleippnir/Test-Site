@@ -1,6 +1,10 @@
+"use client"
+
+import { useEffect, useRef, useState } from "react"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { Calendar, Users, DollarSign, MapPin, BrainCircuit, Cloud, type LucideIcon } from "lucide-react"
+import { CaseStudyCard, caseStudiesByCompany } from "@/components/case-studies"
 
 type Project = {
   title: string
@@ -16,8 +20,6 @@ type Project = {
   // Shown on a gradient panel when there is no image.
   icon?: LucideIcon
   link?: string
-  // Shown on the icon panel when there is a link but no image.
-  linkLabel?: string
 }
 
 export function ProjectsSection() {
@@ -36,8 +38,6 @@ export function ProjectsSection() {
       ],
       technologies: ["Gemini Enterprise", "Vertex AI", "Google ADK", "MCP", "Cloud Run", "Model Armor", "Python", "BigQuery"],
       icon: Cloud,
-      link: "https://github.com/Sleippnir/enterprise-ai-case-studies",
-      linkLabel: "Read the case studies",
     },
     {
       title: "Enterprise AI Governance & Agent Delivery",
@@ -147,115 +147,176 @@ export function ProjectsSection() {
 
         <div className="space-y-12">
           {projects.map((project, index) => (
-            <Card
-              key={`project-${index}`}
-              className="overflow-hidden bg-slate-900 border-slate-700 hover:shadow-xl hover:shadow-blue-500/10 transition-all duration-300"
-            >
-              <div className="grid lg:grid-cols-2 gap-0">
-                <div className="relative h-64 lg:h-auto">
-                  {!project.image ? (
-                    (() => {
-                      const panel = (
-                        <div className="w-full h-full min-h-64 flex flex-col items-center justify-center gap-4 bg-gradient-to-br from-blue-500/20 via-slate-900 to-purple-500/20">
-                          {project.icon ? (
-                            <project.icon className="h-16 w-16 text-blue-400" aria-hidden="true" />
-                          ) : (
-                            <BrainCircuit className="h-16 w-16 text-blue-400" aria-hidden="true" />
-                          )}
-                          <span className="font-work-sans text-xl font-semibold text-slate-200">{project.company}</span>
-                          {project.link && project.linkLabel && (
-                            <span className="font-open-sans text-sm text-blue-400 group-hover:underline">
-                              {project.linkLabel} →
-                            </span>
-                          )}
-                        </div>
-                      )
-                      return project.link ? (
-                        <a href={project.link} target="_blank" rel="noopener noreferrer" className="group block w-full h-full">
-                          {panel}
-                        </a>
-                      ) : (
-                        panel
-                      )
-                    })()
-                  ) : project.link ? (
-                    <a href={project.link} target="_blank" rel="noopener noreferrer" className="block w-full h-full">
-                      <img
-                        src={project.image}
-                        alt={project.title}
-                        className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
-                      />
-                    </a>
-                  ) : (
-                    <img src={project.image} alt={project.title} className="w-full h-full object-cover" />
-                  )}
-                </div>
-                <div className="p-8">
-                  <CardHeader className="p-0 mb-6">
-                    <CardTitle className="font-work-sans text-2xl text-slate-100 mb-3">{project.title}</CardTitle>
-                    <p className="font-open-sans text-blue-400 font-medium mb-3">{project.company}</p>
-                    <div className="flex flex-wrap gap-2 mb-4">
-                      <Badge variant="secondary" className="bg-blue-500/10 text-blue-400 border-blue-500/20">
-                        <Calendar className="w-3 h-3 mr-1" />
-                        {project.duration}
-                      </Badge>
-                      <Badge variant="secondary" className="bg-blue-500/10 text-blue-400 border-blue-500/20">
-                        <Users className="w-3 h-3 mr-1" />
-                        {project.teamSize}
-                      </Badge>
-                      {project.budget && (
-                        <Badge variant="secondary" className="bg-blue-500/10 text-blue-400 border-blue-500/20">
-                          <DollarSign className="w-3 h-3 mr-1" />
-                          {project.budget}
-                        </Badge>
-                      )}
-                      {project.location && (
-                        <Badge variant="secondary" className="bg-blue-500/10 text-blue-400 border-blue-500/20">
-                          <MapPin className="w-3 h-3 mr-1" />
-                          {project.location}
-                        </Badge>
-                      )}
-                    </div>
-                    <p className="font-open-sans text-slate-300 leading-relaxed">{project.description}</p>
-                  </CardHeader>
-
-                  <CardContent className="p-0">
-                    <div className="mb-6">
-                      <h4 className="font-work-sans font-semibold text-slate-100 mb-3">Impact</h4>
-                      <ul className="space-y-2">
-                        {project.achievements.map((achievement, idx) => (
-                          <li
-                            key={`achievement-${index}-${idx}`}
-                            className="font-open-sans text-sm text-slate-300 flex items-start"
-                          >
-                            <span className="w-2 h-2 bg-blue-400 rounded-full mt-2 mr-3 flex-shrink-0"></span>
-                            {achievement}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-
-                    <div className="mb-6">
-                      <h4 className="font-work-sans font-semibold text-slate-100 mb-3">Technologies & Skills</h4>
-                      <div className="flex flex-wrap gap-2">
-                        {project.technologies.map((tech, idx) => (
-                          <Badge
-                            key={`tech-${index}-${idx}`}
-                            variant="outline"
-                            className="font-open-sans text-xs text-slate-200 border-slate-600 hover:border-blue-400"
-                          >
-                            {tech}
-                          </Badge>
-                        ))}
-                      </div>
-                    </div>
-                  </CardContent>
-                </div>
-              </div>
-            </Card>
+            <ProjectCard key={`project-${index}`} project={project} index={index} />
           ))}
         </div>
       </div>
     </section>
+  )
+}
+
+// One Experience card. When the company has case studies, its banner opens
+// them under the card instead of linking away, like the other cards' banners.
+function ProjectCard({ project, index }: { project: Project; index: number }) {
+  const studies = caseStudiesByCompany[project.company]
+  const [open, setOpen] = useState(false)
+  const cardRef = useRef<HTMLDivElement>(null)
+  const studiesRef = useRef<HTMLDivElement>(null)
+  const bannerRef = useRef<HTMLButtonElement>(null)
+  const toggled = useRef(false)
+  const studiesId = `case-studies-${index}`
+
+  // After opening, bring the case studies into view; after closing, bring the
+  // card back if it has scrolled above the screen.
+  useEffect(() => {
+    if (!toggled.current) return
+    if (open) studiesRef.current?.scrollIntoView({ behavior: "smooth", block: "start" })
+    else if (cardRef.current && cardRef.current.getBoundingClientRect().top < 0)
+      cardRef.current.scrollIntoView({ behavior: "smooth", block: "start" })
+  }, [open])
+
+  const toggle = () => {
+    toggled.current = true
+    setOpen((value) => !value)
+  }
+
+  const panel = (
+    <div className="w-full h-full min-h-64 flex flex-col items-center justify-center gap-4 bg-gradient-to-br from-blue-500/20 via-slate-900 to-purple-500/20">
+      {project.icon ? (
+        <project.icon className="h-16 w-16 text-blue-400" aria-hidden="true" />
+      ) : (
+        <BrainCircuit className="h-16 w-16 text-blue-400" aria-hidden="true" />
+      )}
+      <span className="font-work-sans text-xl font-semibold text-slate-200">{project.company}</span>
+      {studies && (
+        <span className="font-open-sans text-sm text-blue-400 group-hover:underline">
+          {open ? "Hide the case studies ↑" : "See the case studies ↓"}
+        </span>
+      )}
+    </div>
+  )
+
+  return (
+    <Card
+      ref={cardRef}
+      className="scroll-mt-20 overflow-hidden bg-slate-900 border-slate-700 hover:shadow-xl hover:shadow-blue-500/10 transition-all duration-300"
+    >
+      <div className="grid lg:grid-cols-2 gap-0">
+        <div className="relative h-64 lg:h-auto">
+          {studies ? (
+            <button
+              ref={bannerRef}
+              type="button"
+              onClick={toggle}
+              aria-expanded={open}
+              aria-controls={studiesId}
+              className="group block w-full h-full cursor-pointer"
+            >
+              {panel}
+            </button>
+          ) : !project.image ? (
+            panel
+          ) : project.link ? (
+            <a href={project.link} target="_blank" rel="noopener noreferrer" className="block w-full h-full">
+              <img
+                src={project.image}
+                alt={project.title}
+                className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
+              />
+            </a>
+          ) : (
+            <img src={project.image} alt={project.title} className="w-full h-full object-cover" />
+          )}
+        </div>
+        <div className="p-8">
+          <CardHeader className="p-0 mb-6">
+            <CardTitle className="font-work-sans text-2xl text-slate-100 mb-3">{project.title}</CardTitle>
+            <p className="font-open-sans text-blue-400 font-medium mb-3">{project.company}</p>
+            <div className="flex flex-wrap gap-2 mb-4">
+              <Badge variant="secondary" className="bg-blue-500/10 text-blue-400 border-blue-500/20">
+                <Calendar className="w-3 h-3 mr-1" />
+                {project.duration}
+              </Badge>
+              <Badge variant="secondary" className="bg-blue-500/10 text-blue-400 border-blue-500/20">
+                <Users className="w-3 h-3 mr-1" />
+                {project.teamSize}
+              </Badge>
+              {project.budget && (
+                <Badge variant="secondary" className="bg-blue-500/10 text-blue-400 border-blue-500/20">
+                  <DollarSign className="w-3 h-3 mr-1" />
+                  {project.budget}
+                </Badge>
+              )}
+              {project.location && (
+                <Badge variant="secondary" className="bg-blue-500/10 text-blue-400 border-blue-500/20">
+                  <MapPin className="w-3 h-3 mr-1" />
+                  {project.location}
+                </Badge>
+              )}
+            </div>
+            <p className="font-open-sans text-slate-300 leading-relaxed">{project.description}</p>
+          </CardHeader>
+
+          <CardContent className="p-0">
+            <div className="mb-6">
+              <h4 className="font-work-sans font-semibold text-slate-100 mb-3">Impact</h4>
+              <ul className="space-y-2">
+                {project.achievements.map((achievement, idx) => (
+                  <li
+                    key={`achievement-${index}-${idx}`}
+                    className="font-open-sans text-sm text-slate-300 flex items-start"
+                  >
+                    <span className="w-2 h-2 bg-blue-400 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                    {achievement}
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="mb-6">
+              <h4 className="font-work-sans font-semibold text-slate-100 mb-3">Technologies & Skills</h4>
+              <div className="flex flex-wrap gap-2">
+                {project.technologies.map((tech, idx) => (
+                  <Badge
+                    key={`tech-${index}-${idx}`}
+                    variant="outline"
+                    className="font-open-sans text-xs text-slate-200 border-slate-600 hover:border-blue-400"
+                  >
+                    {tech}
+                  </Badge>
+                ))}
+              </div>
+            </div>
+          </CardContent>
+        </div>
+      </div>
+
+      {studies && (
+        <div
+          id={studiesId}
+          ref={studiesRef}
+          hidden={!open}
+          className="scroll-mt-20 border-t border-slate-700 bg-slate-950/40 p-3 sm:p-8 space-y-8"
+        >
+          {studies.map((study) => (
+            <CaseStudyCard key={study.title} study={study} />
+          ))}
+          <div className="text-center">
+            <button
+              type="button"
+              onClick={() => {
+                toggle()
+                // This button is about to be hidden; keep keyboard focus on the banner.
+                bannerRef.current?.focus({ preventScroll: true })
+              }}
+              aria-controls={studiesId}
+              className="font-open-sans text-sm text-blue-400 hover:text-blue-300 underline transition-colors duration-200 cursor-pointer"
+            >
+              Hide the case studies ↑
+            </button>
+          </div>
+        </div>
+      )}
+    </Card>
   )
 }

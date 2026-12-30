@@ -9,7 +9,7 @@ type Flow = {
   highlight?: number
 }
 
-type CaseStudy = {
+export type CaseStudy = {
   eyebrow: string
   title: string
   context: string
@@ -22,11 +22,12 @@ type CaseStudy = {
   writeUp?: string
 }
 
+// Case studies shown inside an Experience card, keyed by company.
 // Client names, people, fees and internal system names are left out on purpose.
 // Figures come from the engagements' own benchmarks and delivery records.
-const caseStudies: CaseStudy[] = [
+const sixtySixDegrees: CaseStudy[] = [
   {
-    eyebrow: "66degrees · Gemini Enterprise · 2026",
+    eyebrow: "Gemini Enterprise · September to November 2026",
     title: "An operations agent that keeps the rules in code",
     context: "Retail-technology SaaS company · campaign operations team",
     metrics: [
@@ -71,7 +72,7 @@ const caseStudies: CaseStudy[] = [
     writeUp: "https://github.com/Sleippnir/enterprise-ai-case-studies/tree/main/milestone-review-agent",
   },
   {
-    eyebrow: "66degrees · Gemini Enterprise · 2026",
+    eyebrow: "Gemini Enterprise · September to December 2026",
     title: "Meeting summaries without keeping a single transcript",
     context: "Large U.S. distribution company · enterprise IT and security",
     metrics: [
@@ -138,17 +139,17 @@ function FlowDiagram({ flow }: { flow: Flow }) {
   )
 }
 
-function CaseStudyCard({ study }: { study: CaseStudy }) {
+export function CaseStudyCard({ study }: { study: CaseStudy }) {
   return (
-    <Card className="bg-slate-900 border-slate-700 hover:shadow-xl hover:shadow-blue-500/10 transition-all duration-300">
-      <CardContent className="p-6 sm:p-8 space-y-8">
+    <Card className="bg-slate-950/60 border-slate-800">
+      <CardContent className="p-4 sm:p-8 space-y-8">
         <div>
           <p className="font-open-sans text-sm font-medium uppercase tracking-wide text-blue-400 mb-2">{study.eyebrow}</p>
           <h3 className="font-work-sans text-2xl font-semibold text-slate-100 mb-2">{study.title}</h3>
           <p className="font-open-sans text-slate-400">{study.context}</p>
         </div>
 
-        <dl className="grid grid-cols-2 lg:grid-cols-4 gap-4">
+        <dl className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           {study.metrics.map((metric) => (
             <div key={metric.label} className="flex flex-col rounded-lg border border-slate-700 bg-slate-800/60 p-4">
               {/* The label is the term and the value its definition; CSS order keeps the value on top. */}
@@ -215,24 +216,6 @@ function CaseStudyCard({ study }: { study: CaseStudy }) {
   )
 }
 
-export function FeaturedWorkSection() {
-  return (
-    <section id="work" className="py-20 bg-slate-950 border-b border-slate-800">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
-          <h2 className="font-work-sans text-3xl sm:text-4xl font-bold text-slate-100 mb-4">Featured Work</h2>
-          <p className="font-open-sans text-lg text-slate-300 max-w-3xl mx-auto leading-relaxed">
-            A closer look at recent production AI work: the problem, the design decisions, and what was measured.
-            Client names are left out.
-          </p>
-        </div>
-
-        <div className="space-y-12">
-          {caseStudies.map((study) => (
-            <CaseStudyCard key={study.title} study={study} />
-          ))}
-        </div>
-      </div>
-    </section>
-  )
+export const caseStudiesByCompany: Record<string, CaseStudy[]> = {
+  "66degrees": sixtySixDegrees,
 }
