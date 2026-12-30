@@ -20,7 +20,7 @@ Update the status as things move; add new items at the end of their section.
 | Bridge Partners case studies | Waiting | Materials are on another PC. They would open from the Bridge Partners banner, like the 66degrees ones. |
 | Testimonial photos | Waiting | Marco to provide. |
 | Credly links | Waiting | Three links (hero icon, bio line, About). Marco to review before calling the site final. |
-| IBM banner images | Waiting | Every other Experience card has a desktop and a mobile image; IBM still uses its old 644 × 360 photo, which crops to the middle robot on desktop. Needed: `ibm-desktop` (2:3) and `ibm-mobile` (4:3), important content centred and away from the side edges. Files go in `public/experience` as `<company>-desktop.webp` and `<company>-mobile.webp`. Images with plain, flat-coloured edges can be shown whole everywhere on that colour (`fill`, as 66degrees); others fill the banner, and on tablets show whole with their sides fading into a blurred copy. |
+| IBM banner images | Waiting | Every other Experience card has a desktop and a mobile image; IBM still uses its old 644 × 360 photo, which crops to the middle robot on desktop. Needed: `ibm-desktop` (2:3) and `ibm-mobile` (4:3), important content centered and away from the side edges. Files go in `public/experience` as `<company>-desktop.webp` and `<company>-mobile.webp`. Images with plain, flat-colored edges can be shown whole everywhere on that color (`fill`, as 66degrees); others fill the banner, and on tablets show whole with their sides fading into a blurred copy. |
 
 ## Easter eggs
 
@@ -32,7 +32,7 @@ Update the status as things move; add new items at the end of their section.
 | Custom 404 page | Idea | The 404 Day portrait with a way back home. |
 | Tab title when away | Idea | "The cats miss you 🐱" while the tab is in the background. |
 | Portrait reactions | Idea | Blinking (needs a closed-eyes layer), a worried glance when the mouse is over "FUBAR", an annoyed look after five quick clicks on the portrait. |
-| More gallery styles | Idea | The scroll-away gallery has 11 styles (the two Ghibli ones were dropped as repeats of the everyday look). Candidates that add variety: a 3D animated-feature look, a LEGO minifigure, Spider-Verse comic halftone, Mafalda-style newspaper strip and fileteado porteño (both Argentine), an architect's blueprint, 16-bit JRPG dialogue portrait, Dragon Ball, ukiyo-e woodblock, Van Gogh brushwork. Make new ones 2:3 like the occasion portraits so they show whole in the card. |
+| More gallery styles | Planned | Aim: 50 portraits, ideally 100, so repeats are rare. About 150 candidate styles, with suggested props, are in `docs/gallery-styles.md` as a checklist; the gallery already shows each visitor every portrait once before any repeats. Make new ones 2:3 like the occasion portraits. |
 
 ## Housekeeping
 

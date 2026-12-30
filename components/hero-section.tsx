@@ -9,28 +9,11 @@ import { playRobotMeow, unlockAudio } from "@/lib/robot-meow"
 import { CREDLY_PROFILE_URL } from "@/lib/links"
 import { EVERYDAY_AVATAR, startingAvatar, subscribeToHourChanges } from "@/lib/avatar-occasions"
 import { LivePortrait } from "@/components/live-portrait"
+import { nextGalleryPortrait } from "@/lib/portrait-gallery"
 
 // Easter egg: the hero starts on the everyday portrait, or an occasion's
 // (see lib/avatar-occasions.ts), and every time it is scrolled fully out of
-// view it comes back as a different art-style portrait.
-const AVATARS = [
-  "/avatars/adventure-time.webp",
-  "/avatars/berserk.webp",
-  "/avatars/clamp.webp",
-  "/avatars/fist-of-the-north-star.webp",
-  "/avatars/gravity-falls.webp",
-  "/avatars/jojo.webp",
-  "/avatars/kaiji.webp",
-  "/avatars/minecraft.webp",
-  "/avatars/osamu-tezuka.webp",
-  "/avatars/simpsons.webp",
-  "/avatars/steven-universe.webp",
-]
-
-function pickDifferentAvatar(current: string | null) {
-  const options = AVATARS.filter((avatar) => avatar !== current)
-  return options[Math.floor(Math.random() * options.length)]
-}
+// view it comes back as a different art-style portrait (lib/portrait-gallery.ts).
 
 const iconLinkClass =
   "text-slate-300 hover:text-accent border border-slate-600 hover:border-accent bg-slate-800/50 hover:bg-slate-700/50 rounded-full"
@@ -55,6 +38,7 @@ export function HeroSection() {
     // fold, and the browser bar resizing the viewport must not count as a
     // scroll-away, so "seen" uses the real viewport and "gone" a wider one.
     let seen = false
+    let shown: string | null = null
     const visibility = new IntersectionObserver(([entry]) => {
       if (entry.isIntersecting) seen = true
     })
@@ -62,7 +46,8 @@ export function HeroSection() {
       ([entry]) => {
         if (!entry.isIntersecting && seen) {
           seen = false
-          setSwappedAvatar(pickDifferentAvatar)
+          shown = nextGalleryPortrait(shown, undefined, window.localStorage)
+          setSwappedAvatar(shown)
         }
       },
       { rootMargin: "120px 0px" },
