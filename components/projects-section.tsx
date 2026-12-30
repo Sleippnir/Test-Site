@@ -17,6 +17,11 @@ type Project = {
   achievements: string[]
   technologies: string[]
   image?: string
+  // A wider version for the full-width banner on phones and tablets.
+  imageWide?: string
+  // "contain" shows the whole image, on `fill` around it; "cover" (the default) fills the banner and crops.
+  fit?: "cover" | "contain"
+  fill?: string
   // Shown on a gradient panel when there is no image.
   icon?: LucideIcon
   link?: string
@@ -38,6 +43,10 @@ export function ProjectsSection() {
       ],
       technologies: ["Gemini Enterprise", "Vertex AI", "Google ADK", "MCP", "Cloud Run", "Model Armor", "Python", "BigQuery"],
       icon: Cloud,
+      image: "/experience/66degrees.webp",
+      imageWide: "/experience/66degrees-wide.webp",
+      fit: "contain",
+      fill: "#00061b",
     },
     {
       title: "Enterprise AI Governance & Agent Delivery",
@@ -196,13 +205,27 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
     </div>
   )
 
+  // The banner image: the wide version below the two-column layout (lg), the
+  // regular one beside the text above it.
+  const contain = project.fit === "contain"
+  const picture = project.image && (
+    <picture>
+      {project.imageWide && <source media="(max-width: 1023px)" srcSet={project.imageWide} />}
+      <img
+        src={project.image}
+        alt={studies ? project.company : project.title}
+        className={`w-full h-full ${contain ? "object-contain" : "object-cover"} ${project.link ? "hover:scale-105 transition-transform duration-300" : ""}`}
+      />
+    </picture>
+  )
+
   return (
     <Card
       ref={cardRef}
       className="scroll-mt-20 overflow-hidden bg-slate-900 border-slate-700 hover:shadow-xl hover:shadow-blue-500/10 transition-all duration-300"
     >
       <div className="grid lg:grid-cols-2 gap-0">
-        <div className="relative h-64 lg:h-auto">
+        <div className="relative h-64 lg:h-auto" style={contain ? { backgroundColor: project.fill } : undefined}>
           {studies ? (
             <button
               ref={bannerRef}
@@ -210,22 +233,27 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
               onClick={toggle}
               aria-expanded={open}
               aria-controls={studiesId}
-              className="group block w-full h-full cursor-pointer"
+              className="group relative block w-full h-full cursor-pointer"
             >
-              {panel}
+              {picture ? (
+                <>
+                  {picture}
+                  <span className="absolute bottom-4 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full border border-blue-500/40 bg-slate-950/80 px-4 py-1.5 font-open-sans text-sm text-blue-300 group-hover:underline">
+                    {open ? "Hide the case studies ↑" : "See the case studies ↓"}
+                  </span>
+                </>
+              ) : (
+                panel
+              )}
             </button>
-          ) : !project.image ? (
+          ) : !picture ? (
             panel
           ) : project.link ? (
             <a href={project.link} target="_blank" rel="noopener noreferrer" className="block w-full h-full">
-              <img
-                src={project.image}
-                alt={project.title}
-                className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
-              />
+              {picture}
             </a>
           ) : (
-            <img src={project.image} alt={project.title} className="w-full h-full object-cover" />
+            picture
           )}
         </div>
         <div className="p-8">
