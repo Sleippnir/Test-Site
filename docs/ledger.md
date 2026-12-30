@@ -32,6 +32,7 @@ Update the status as things move; add new items at the end of their section.
 | Custom 404 page | Idea | The 404 Day portrait with a way back home. |
 | Tab title when away | Idea | "The cats miss you 🐱" while the tab is in the background. |
 | Portrait reactions | Idea | Blinking (needs a closed-eyes layer), a worried glance when the mouse is over "FUBAR", an annoyed look after five quick clicks on the portrait. |
+| More gallery styles | Idea | The scroll-away gallery has 11 styles (the two Ghibli ones were dropped as repeats of the everyday look). Candidates that add variety: a 3D animated-feature look, a LEGO minifigure, Spider-Verse comic halftone, Mafalda-style newspaper strip and fileteado porteño (both Argentine), an architect's blueprint, 16-bit JRPG dialogue portrait, Dragon Ball, ukiyo-e woodblock, Van Gogh brushwork. Make new ones 2:3 like the occasion portraits so they show whole in the card. |
 
 ## Housekeeping
 

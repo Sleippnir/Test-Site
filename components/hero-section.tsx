@@ -18,7 +18,6 @@ const AVATARS = [
   "/avatars/berserk.webp",
   "/avatars/clamp.webp",
   "/avatars/fist-of-the-north-star.webp",
-  "/avatars/ghibli.webp",
   "/avatars/gravity-falls.webp",
   "/avatars/jojo.webp",
   "/avatars/kaiji.webp",
@@ -26,7 +25,6 @@ const AVATARS = [
   "/avatars/osamu-tezuka.webp",
   "/avatars/simpsons.webp",
   "/avatars/steven-universe.webp",
-  "/avatars/ghibli-198.webp",
 ]
 
 function pickDifferentAvatar(current: string | null) {
