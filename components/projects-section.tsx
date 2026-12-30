@@ -16,9 +16,11 @@ type Project = {
   description: string
   achievements: string[]
   technologies: string[]
+  // Banner images, in public/experience as <company>-desktop.webp (2:3, beside
+  // the text) and <company>-mobile.webp (4:3, the full-width banner on phones
+  // and tablets).
   image?: string
-  // A wider version for the full-width banner on phones and tablets.
-  imageWide?: string
+  imageMobile?: string
   // For images whose edges are one flat colour: shows the whole image on that colour at every size.
   fill?: string
   // Shown on a gradient panel when there is no image.
@@ -42,8 +44,8 @@ export function ProjectsSection() {
       ],
       technologies: ["Gemini Enterprise", "Vertex AI", "Google ADK", "MCP", "Cloud Run", "Model Armor", "Python", "BigQuery"],
       icon: Cloud,
-      image: "/experience/66degrees.webp",
-      imageWide: "/experience/66degrees-wide.webp",
+      image: "/experience/66degrees-desktop.webp",
+      imageMobile: "/experience/66degrees-mobile.webp",
       fill: "#00061b",
     },
     {
@@ -69,8 +71,8 @@ export function ProjectsSection() {
         "AI Governance",
       ],
       icon: BrainCircuit,
-      image: "/experience/bridge-partners.webp",
-      imageWide: "/experience/bridge-partners-wide.webp",
+      image: "/experience/bridge-partners-desktop.webp",
+      imageMobile: "/experience/bridge-partners-mobile.webp",
     },
     {
       title: "AI & Data Science Program Leadership",
@@ -86,8 +88,8 @@ export function ProjectsSection() {
         "Increased engineer retention and cut onboarding time by 50% through direct mentorship.",
       ],
       technologies: ["Python", "AWS", "Docker", "Data Science", "XGBoost", "LightGBM", "SQL", "SQLite"],
-      image:
-        "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/anyone%20ai.jpg-DS1cPfe4BD5Imqw3W2BEHPAzxYx5sn.jpeg",
+      image: "/experience/anyone-ai-desktop.webp",
+      imageMobile: "/experience/anyone-ai-mobile.webp",
       link: "https://chatgpt.com/g/g-6866ea704d3c81918bdc1a87274fab00-anyone-ai-sprint-02-tutor-cyber-joao",
     },
     {
@@ -104,7 +106,8 @@ export function ProjectsSection() {
         "Aligned cross-team dependencies for 15+ concurrent projects through quarterly planning.",
       ],
       technologies: ["Data Analysis", "KPI Tracking", "Stakeholder Management", "Workshop Facilitation"],
-      image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/education-oLAmE6WhmSfBL7aGKnfZn5UQARpAwA.png",
+      image: "/experience/ministry-human-capital-desktop.webp",
+      imageMobile: "/experience/ministry-human-capital-mobile.webp",
       link: "https://nexos.unc.edu.ar/",
     },
     {
@@ -121,7 +124,8 @@ export function ProjectsSection() {
         "Delivered all project milestones on time and 5% under budget.",
       ],
       technologies: ["Satellite Simulation", "Data Processing", "Infrastructure", "Project Management"],
-      image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/hirad-ANjXTpPOWvxHfElsBb7D1FVGls1m4V.avif",
+      image: "/experience/cfrsl-desktop.webp",
+      imageMobile: "/experience/cfrsl-mobile.webp",
       link: "https://airbornescience.nasa.gov/instrument/Hurricane_Imaging_Radiometer",
     },
     {
@@ -205,30 +209,30 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
     </div>
   )
 
-  // The banner image. The wide version is used below the two-column layout
+  // The banner image. The mobile version is used below the two-column layout
   // (lg), where the banner is a full-width strip. With `fill`, the whole image
   // shows on that colour at every size. Otherwise it fills the banner, except
   // on tablets, where the strip is too wide and short to crop well: there the
-  // wide image shows whole, its sides fading into a blurred copy of itself.
+  // mobile image shows whole, its sides fading into a blurred copy of itself.
   const alt = studies ? project.company : project.title
   const hover = project.link ? "hover:scale-105 transition-transform duration-300" : ""
-  const wideSource = project.imageWide && <source media="(max-width: 1023px)" srcSet={project.imageWide} />
+  const mobileSource = project.imageMobile && <source media="(max-width: 1023px)" srcSet={project.imageMobile} />
   const picture = !project.image ? null : project.fill ? (
     <picture>
-      {wideSource}
+      {mobileSource}
       <img src={project.image} alt={alt} className={`h-full w-full object-contain ${hover}`} />
     </picture>
-  ) : project.imageWide ? (
+  ) : project.imageMobile ? (
     <>
       <img
-        src={project.imageWide}
+        src={project.imageMobile}
         alt=""
         aria-hidden="true"
-        className="absolute inset-0 hidden h-full w-full scale-110 object-cover blur-2xl brightness-75 md:block lg:hidden"
+        className="absolute inset-0 hidden h-full w-full scale-110 object-cover blur-2xl md:block lg:hidden"
       />
-      <div className="relative mx-auto h-full w-full md:aspect-[4/3] md:w-auto md:[mask-image:linear-gradient(to_right,transparent,black_8%,black_82%,transparent)] lg:aspect-auto lg:w-full lg:[mask-image:none]">
+      <div className="relative mx-auto h-full w-full md:aspect-[4/3] md:w-auto md:[mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)] lg:aspect-auto lg:w-full lg:[mask-image:none]">
         <picture>
-          {wideSource}
+          {mobileSource}
           <img src={project.image} alt={alt} className={`h-full w-full object-cover ${hover}`} />
         </picture>
       </div>

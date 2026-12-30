@@ -20,7 +20,7 @@ Update the status as things move; add new items at the end of their section.
 | Bridge Partners case studies | Waiting | Materials are on another PC. They would open from the Bridge Partners banner, like the 66degrees ones. |
 | Testimonial photos | Waiting | Marco to provide. |
 | Credly links | Waiting | Three links (hero icon, bio line, About). Marco to review before calling the site final. |
-| Experience banners for the other cards | Waiting | 66degrees and Bridge Partners have a portrait image for desktop and a wide one for phones and tablets. Anyone AI, Ministry, NASA and IBM still crop badly on tablets (a 718 × 256 strip) and IBM on desktop. Needed per card: a portrait image (2:3 works) and a wide one (4:3 or wider), with important content centred and away from the left and right edges. Images with plain, flat-coloured edges can be shown whole everywhere on that colour (`fill`, as 66degrees); others fill the banner, and on tablets show whole with their sides fading into a blurred copy (as Bridge Partners). |
+| IBM banner images | Waiting | Every other Experience card has a desktop and a mobile image; IBM still uses its old 644 × 360 photo, which crops to the middle robot on desktop. Needed: `ibm-desktop` (2:3) and `ibm-mobile` (4:3), important content centred and away from the side edges. Files go in `public/experience` as `<company>-desktop.webp` and `<company>-mobile.webp`. Images with plain, flat-coloured edges can be shown whole everywhere on that colour (`fill`, as 66degrees); others fill the banner, and on tablets show whole with their sides fading into a blurred copy. |
 
 ## Easter eggs
 
@@ -54,4 +54,4 @@ Update the status as things move; add new items at the end of their section.
 | Moving eyes on the everyday portrait, new Coffee Day image | #10 |
 | Click on the title brings the robot cats with a meow | #11 |
 | Builds fail on type errors; date-rule tests | #12 |
-| 66degrees and Bridge Partners banners: desktop and wide images | this ledger's PR |
+| Desktop and mobile banner images for 66degrees, Bridge Partners, Anyone AI, Ministry and CFRSL; one naming scheme | this ledger's PR |
