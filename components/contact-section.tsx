@@ -57,7 +57,7 @@ export function ContactSection() {
 
         <div className="grid lg:grid-cols-2 gap-12">
           {/* Contact Information */}
-          <div className="space-y-8">
+          <div className="space-y-8 min-w-0">
             <div>
               <h3 className="font-work-sans text-xl font-semibold text-white mb-6">Get in Touch</h3>
               <div className="space-y-4">
@@ -83,7 +83,7 @@ export function ContactSection() {
 
             <div>
               <h3 className="font-work-sans text-xl font-semibold text-white mb-6">Connect Online</h3>
-              <div className="flex space-x-4">
+              <div className="flex flex-wrap gap-4">
                 {socialLinks.map((link, index) => (
                   <Button
                     key={index}
