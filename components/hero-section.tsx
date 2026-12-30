@@ -5,7 +5,7 @@ import { useEffect, useRef, useState, useSyncExternalStore } from "react"
 import { ArrowDown, BadgeCheck, Github, Linkedin, Mail } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { RobotCats } from "@/components/robot-cats"
-import { unlockAudio } from "@/lib/robot-meow"
+import { playRobotMeow, unlockAudio } from "@/lib/robot-meow"
 import { CREDLY_PROFILE_URL } from "@/lib/links"
 import { EVERYDAY_AVATAR, startingAvatar, subscribeToHourChanges } from "@/lib/avatar-occasions"
 import { LivePortrait } from "@/components/live-portrait"
@@ -95,9 +95,11 @@ export function HeroSection() {
     setShowChaos(false)
   }
 
-  // Mouse: hover for two seconds. Touch screens send "enter" and "leave"
-  // together on a tap, so there a tap starts the same wait and another tap
-  // ends it. The tap also counts as the gesture browsers need before sound.
+  // Mouse: hover for two seconds. Browsers allow no sound until the visitor
+  // clicks, taps or types, so a hover alone brings silent cats; a click on the
+  // title brings them at once with a meow, or makes the running cats meow.
+  // Touch screens send "enter" and "leave" together on a tap, so there a tap
+  // starts the same wait and another tap ends it.
   const handlePointerEnter = (event: React.PointerEvent) => {
     if (event.pointerType === "mouse") startChaos()
   }
@@ -107,8 +109,15 @@ export function HeroSection() {
   }
 
   const handlePointerUp = (event: React.PointerEvent) => {
-    if (event.pointerType === "mouse") return
     unlockAudio()
+    if (event.pointerType === "mouse") {
+      if (showChaos) void playRobotMeow()
+      else {
+        clearChaosTimer()
+        setShowChaos(true)
+      }
+      return
+    }
     if (showChaos || chaosTimer.current) stopChaos()
     else startChaos()
   }
