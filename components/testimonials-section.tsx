@@ -27,7 +27,7 @@ const featured: Testimonial[] = [
     company: "66degrees",
     relationship: "Project feedback · Nov 2026",
     quote:
-      "All the credit for this engagement goes to Marco. He gave it everything he had, including one night working on the agent until 2 a.m., and carried almost the entire load himself. It’s clear the client really loves and respects him. Fantastic, exceptional work.",
+      "All kudos to our friend, Marco. He has given this engagement everything he has. I personally know he was up until 2am one night, working on this agent for them. So he bore the burden almost entirely. And it is clear that this client really loves and respects him. Fantastic and exceptional work.",
   },
   {
     name: "Rhett Dudley",
