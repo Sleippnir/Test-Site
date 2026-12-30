@@ -50,6 +50,7 @@ const between = (fromHour: number, toHour: number) => (now: Date) => {
 
 export const OCCASIONS: Occasion[] = [
   // Holidays, all day.
+  { name: "Birthday", image: "/avatars/occasions/birthday.webp", matches: on(11, 3) },
   { name: "New Year's Day", image: "/avatars/occasions/new-years-day.webp", matches: on(1, 1) },
   { name: "Valentine's Day", image: "/avatars/occasions/valentines.webp", matches: on(2, 14) },
   { name: "St. Patrick's Day", image: "/avatars/occasions/st-patricks.webp", matches: on(3, 17) },
