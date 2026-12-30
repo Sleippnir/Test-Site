@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button"
 import { RobotCats } from "@/components/robot-cats"
 import { unlockAudio } from "@/lib/robot-meow"
 import { CREDLY_PROFILE_URL } from "@/lib/links"
-import { EVERYDAY_AVATAR, startingAvatar } from "@/lib/avatar-occasions"
+import { EVERYDAY_AVATAR, startingAvatar, subscribeToHourChanges } from "@/lib/avatar-occasions"
 
 // Easter egg: the hero starts on the everyday portrait, or an occasion's
 // (see lib/avatar-occasions.ts), and every time it is scrolled fully out of
@@ -28,8 +28,6 @@ const AVATARS = [
   "/avatars/ghibli-198.webp",
 ]
 
-const subscribeNever = () => () => {}
-
 function pickDifferentAvatar(current: string | null) {
   const options = AVATARS.filter((avatar) => avatar !== current)
   return options[Math.floor(Math.random() * options.length)]
@@ -44,7 +42,7 @@ export function HeroSection() {
 
   // The starting portrait depends on the visitor's local date and time, so the
   // server renders the everyday one and the browser switches after hydration.
-  const startAvatar = useSyncExternalStore(subscribeNever, () => startingAvatar(new Date()), () => EVERYDAY_AVATAR)
+  const startAvatar = useSyncExternalStore(subscribeToHourChanges, () => startingAvatar(new Date()), () => EVERYDAY_AVATAR)
   const [swappedAvatar, setSwappedAvatar] = useState<string | null>(null)
   const currentAvatar = swappedAvatar ?? startAvatar
   const avatarRef = useRef<HTMLDivElement>(null)
