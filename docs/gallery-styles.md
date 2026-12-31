@@ -1,12 +1,12 @@
 # Gallery styles
 
-Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
+Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 68 portraits across 66 styles in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
 
 **Making one:** 1024 × 1536 (2:3), same head-and-shoulders framing as the everyday portrait (glasses, beard braid), important details away from the edges. Props are welcome. Send the PNG and it gets converted to `public/avatars/<style>.webp` (576 × 864) and added to the gallery list.
 
 Tick a box when the image is in. ⭐ marks the suggested first picks.
 
-## In the gallery (11)
+## The original 11 (remade at 2:3 with style props)
 
 - [x] Adventure Time
 - [x] Berserk
@@ -24,59 +24,59 @@ Tick a box when the image is in. ⭐ marks the suggested first picks.
 
 Props are suggestions.
 
-- [ ] ⭐ 8-bit NES sprite — prop: NES controller, 1-up mushroom
-- [ ] Game Boy, four shades of green — prop: Game Boy, link cable
-- [ ] ⭐ 16-bit JRPG dialogue portrait (SNES era) — prop: sword, potion
-- [ ] Street Fighter II character select — prop: fireball between the hands
-- [ ] Mortal Kombat digitized fighter — prop: "FINISH HIM" text, dragon logo pin
-- [ ] Doom status-bar face — prop: keycard, the health percentage
-- [ ] PS1 low-poly — prop: memory card, a slightly wobbly texture
-- [ ] ⭐ Zelda: Wind Waker cel shading — prop: sail, wind baton
-- [ ] Cuphead 1930s cartoon — prop: steaming mug (coffee, of course)
-- [ ] Metal Slug sprite — prop: heavy-machine-gun crate
-- [ ] Monkey Island point-and-click — prop: rubber chicken with a pulley
-- [ ] Super Mario (Nintendo 3D) — prop: question block, star
-- [ ] Animal Crossing villager — prop: bells bag, fishing rod
-- [ ] Pokémon trainer card — prop: Poké Ball, badge case
-- [ ] Undertale / EarthBound pixel — prop: dialogue box
-- [ ] Stardew Valley farmer — prop: watering can, coffee
-- [ ] Hades painterly — prop: glowing boon
-- [ ] Disco Elysium oil-paint portrait — prop: tie on the head
-- [ ] Borderlands cel-shaded — prop: loot chest
-- [ ] Team Fortress 2 painterly — prop: wrench, sandvich
-- [ ] Persona 5 menu art — prop: red-and-black calling card
-- [ ] The Sims — prop: green plumbob overhead
-- [ ] GTA loading-screen illustration — prop: sunglasses, palm trees
-- [ ] Hearthstone card — prop: mana gem, card frame
-- [ ] Tetris / arcade cabinet bezel — prop: falling blocks
-- [ ] Portal — prop: portal gun, companion cube
-- [ ] Space Invaders / Pac-Man arcade — prop: power pellet
+- [x] ⭐ 8-bit NES sprite — prop: NES controller, 1-up mushroom — `8-bit-nes`
+- [x] Game Boy, four shades of green — prop: Game Boy, link cable — `game-boy`
+- [x] ⭐ 16-bit JRPG dialogue portrait (SNES era) — prop: sword, potion — `16-bit-jrpg`
+- [x] Street Fighter II character select — prop: fireball between the hands — `street-fighter-ii`
+- [x] Mortal Kombat digitized fighter — prop: "FINISH HIM" text, dragon logo pin — `mortal-kombat`
+- [x] Doom status-bar face — prop: keycard, the health percentage — `doom`
+- [x] PS1 low-poly — prop: memory card, a slightly wobbly texture — `ps1-low-poly`
+- [x] ⭐ Zelda: Wind Waker cel shading — prop: sail, wind baton — `zelda-wind-waker`
+- [x] Cuphead 1930s cartoon — prop: steaming mug (coffee, of course) — `cuphead`
+- [x] Metal Slug sprite — prop: heavy-machine-gun crate — `metal-slug`
+- [x] Monkey Island point-and-click — prop: rubber chicken with a pulley — `monkey-island`
+- [x] Super Mario (Nintendo 3D) — prop: question block, star — `super-mario-3d`
+- [x] Animal Crossing villager — prop: bells bag, fishing rod — `animal-crossing`
+- [x] Pokémon trainer card — prop: Poké Ball, badge case — `pokemon-trainer-card`
+- [x] Undertale / EarthBound pixel — prop: dialogue box — `undertale-earthbound`
+- [x] Stardew Valley farmer — prop: watering can, coffee — `stardew-valley`
+- [x] Hades painterly — prop: glowing boon — `hades`
+- [x] Disco Elysium oil-paint portrait — prop: tie on the head — `disco-elysium`
+- [x] Borderlands cel-shaded — prop: loot chest — `borderlands`
+- [x] Team Fortress 2 painterly — prop: wrench, sandvich — `team-fortress-2`
+- [x] Persona 5 menu art — prop: red-and-black calling card — `persona-5`
+- [x] The Sims — prop: green plumbob overhead — `the-sims`
+- [x] GTA loading-screen illustration — prop: sunglasses, palm trees — `gta-loading-screen`
+- [x] Hearthstone card — prop: mana gem, card frame — `hearthstone`
+- [x] Tetris / arcade cabinet bezel — prop: falling blocks — `tetris`
+- [x] Portal — prop: portal gun, companion cube — `portal`
+- [x] Space Invaders / Pac-Man arcade — prop: power pellet — `space-invaders-pac-man`
 
 ## Anime and manga
 
-- [ ] ⭐ Dragon Ball (Akira Toriyama) — prop: dragon ball
-- [ ] Saint Seiya (Caballeros del Zodiaco) — prop: bronze cloth
-- [ ] Captain Tsubasa (Supercampeones) — prop: football
-- [ ] Mazinger Z — prop: Pilder cockpit
-- [ ] One Piece — prop: straw hat
-- [ ] Naruto — prop: headband
-- [ ] Sailor Moon 90s shōjo — prop: transformation brooch
-- [ ] Neon Genesis Evangelion / 90s cel — prop: plugsuit collar
-- [ ] Akira 80s cyberpunk — prop: red bike
-- [ ] Cowboy Bebop — prop: jazz record, bonsai
-- [ ] Ghost in the Shell — prop: neck ports
-- [ ] Lupin III — prop: green jacket
-- [ ] Golgo 13 gekiga — prop: none needed, just the stare
-- [ ] Doraemon — prop: gadget pocket
-- [ ] Chainsaw Man — prop: chainsaw pull cord
-- [ ] Junji Ito horror — prop: spirals
-- [ ] Detective Conan — prop: bow-tie voice changer
-- [ ] Chibi / super-deformed
-- [ ] Studio Trigger (Kill la Kill) — prop: oversized scissor blade
+- [x] ⭐ Dragon Ball (Akira Toriyama) — prop: dragon ball — `dragon-ball`
+- [x] Saint Seiya (Caballeros del Zodiaco) — prop: bronze cloth — `saint-seiya`
+- [x] Captain Tsubasa (Supercampeones) — prop: football — `captain-tsubasa`
+- [x] Mazinger Z — prop: Pilder cockpit — `mazinger-z`
+- [x] One Piece — prop: straw hat — `one-piece`
+- [x] Naruto — prop: headband — `naruto`
+- [x] Sailor Moon 90s shōjo — prop: transformation brooch — `sailor-moon`
+- [x] Neon Genesis Evangelion / 90s cel — prop: plugsuit collar — `neon-genesis-evangelion`
+- [x] Akira 80s cyberpunk — prop: red bike — `akira`
+- [x] Cowboy Bebop — prop: jazz record, bonsai — `cowboy-bebop`
+- [x] Ghost in the Shell — prop: neck ports — `ghost-in-the-shell`
+- [x] Lupin III — prop: green jacket — `lupin-iii`
+- [x] Golgo 13 gekiga — prop: none needed, just the stare — `golgo-13`
+- [x] Doraemon — prop: gadget pocket — `doraemon`
+- [ ] Chainsaw Man — prop: chainsaw pull cord (deferred: the image tool refused the request)
+- [x] Junji Ito horror — prop: spirals — `junji-ito`
+- [x] Detective Conan — prop: bow-tie voice changer — `detective-conan`
+- [x] Chibi / super-deformed — `chibi-super-deformed`
+- [x] Studio Trigger (Kill la Kill) — prop: oversized scissor blade — `studio-trigger-kill-la-kill`
 
 ## Western animation
 
-- [ ] ⭐ 3D animated feature (Pixar-like) — prop: desk lamp
+- [x] ⭐ 3D animated feature (Pixar-like) — prop: desk lamp — `pixar-like`
 - [ ] 1990s Disney 2D
 - [ ] Looney Tunes — prop: "That's all folks!" rings
 - [ ] Hanna-Barbera (Flintstones, Scooby-Doo) — prop: Scooby Snacks
@@ -91,15 +91,15 @@ Props are suggestions.
 - [ ] Samurai Jack — prop: katana
 - [ ] The Powerpuff Girls / Dexter's Lab — prop: lab goggles
 - [ ] Arcane painterly 3D — prop: hextech glow
-- [ ] ⭐ Spider-Verse comic halftone — prop: glitch frames
+- [x] ⭐ Spider-Verse comic halftone — prop: glitch frames — `spider-verse`
 - [ ] Wallace & Gromit claymation — prop: cheese, tea
 - [ ] Tim Burton stop-motion — prop: stripes
 - [ ] The Muppets felt puppet
 
 ## Comics and strips
 
-- [ ] ⭐ Mafalda (Quino) — prop: soup, a globe
-- [ ] ⭐ El Eternauta — prop: diving suit, snowfall
+- [x] ⭐ Mafalda (Quino) — prop: soup, a globe — `mafalda`
+- [x] ⭐ El Eternauta — prop: diving suit, snowfall — `el-eternauta`
 - [ ] Patoruzú
 - [ ] Condorito — prop: "¡Exijo una explicación!"
 - [ ] Nippur de Lagash
@@ -117,7 +117,7 @@ Props are suggestions.
 
 ## Fine art
 
-- [ ] ⭐ Van Gogh brushwork — prop: sunflowers
+- [x] ⭐ Van Gogh brushwork — prop: sunflowers — `van-gogh`
 - [ ] Picasso cubism
 - [ ] Warhol pop silkscreen, four colorways
 - [ ] Lichtenstein Ben-Day dots — prop: speech bubble
@@ -127,7 +127,7 @@ Props are suggestions.
 - [ ] Vermeer (Girl with a Pearl Earring pose) — prop: pearl earring
 - [ ] Klimt gold leaf
 - [ ] Mucha Art Nouveau
-- [ ] ⭐ Ukiyo-e woodblock (Hokusai) — prop: the great wave
+- [x] ⭐ Ukiyo-e woodblock (Hokusai) — prop: the great wave — `ukiyo-e-hokusai`
 - [ ] Munch's The Scream — prop: a failing deploy
 - [ ] Frida Kahlo
 - [ ] Botero volume
@@ -149,7 +149,7 @@ Props are suggestions.
 
 ## Crafts and media
 
-- [ ] ⭐ LEGO minifigure — prop: coffee cup piece
+- [x] ⭐ LEGO minifigure — prop: coffee cup piece — `lego`
 - [ ] Funko Pop — prop: the box
 - [ ] Stained glass
 - [ ] Mosaic
@@ -171,7 +171,7 @@ Props are suggestions.
 
 ## Tech and nerd
 
-- [ ] ⭐ Architect's blueprint — prop: dimension lines, a title block reading "Solutions Architecture"
+- [x] ⭐ Architect's blueprint — prop: dimension lines, a title block reading "Solutions Architecture" — `architect-blueprint`
 - [ ] ASCII art — prop: blinking cursor
 - [ ] Green-on-black terminal
 - [ ] Circuit board traces
@@ -188,7 +188,7 @@ Props are suggestions.
 
 ## Formats
 
-- [ ] ⭐ Fileteado porteño — prop: ornate lettering
+- [x] ⭐ Fileteado porteño — prop: ornate lettering — `fileteado-porteno`
 - [ ] Lotería card
 - [ ] Tarot card — prop: "The Architect"
 - [ ] Wild West wanted poster — prop: "for herding cats"
@@ -199,3 +199,11 @@ Props are suggestions.
 - [ ] Trading card — prop: stats panel
 - [ ] Vintage travel poster
 - [ ] Polaroid
+
+## Extras
+
+Images in the gallery beyond the checklist.
+
+- [x] Terminator-inspired cinematic portrait — `terminator`
+- [x] Street Fighter II costume variants, alongside the Ryu-inspired one — `street-fighter-ii-dhalsim`, `street-fighter-ii-zangief`
+- [x] The Sims: candidate B chosen over A for its closer match to the game's 3D render look (in the gallery as `the-sims`, trimmed from 3:4 to 2:3)
