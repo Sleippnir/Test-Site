@@ -32,7 +32,7 @@ Update the status as things move; add new items at the end of their section.
 | Custom 404 page | Idea | The 404 Day portrait with a way back home. |
 | Tab title when away | Idea | "The cats miss you 🐱" while the tab is in the background. |
 | Portrait reactions | Idea | Blinking (needs a closed-eyes layer), a worried glance when the mouse is over "FUBAR", an annoyed look after five quick clicks on the portrait. |
-| More gallery styles | Planned | 68 portraits across 66 styles are in the gallery (the 11 originals remade at 2:3, 54 new styles, a Terminator-inspired extra, and two extra Street Fighter II costumes). About 100 checklist styles remain, in `docs/gallery-styles.md`. A final review of flagged portraits is pending; a replaced image keeps its file name, so swaps need no code change. |
+| More gallery styles | Planned | 166 portraits across 164 styles are in the gallery. Still to make: the Polaroid redo (2:3 with the whole instant-film frame, new shirt), Banksy stencil and Chainsaw Man (both refused by the image tool), and the 52 Movies and TV ideas in `docs/gallery-styles.md` (costume-and-set tributes in his own likeness, never an actor's face). Cyborg was dropped as too close to Terminator. Final review of flagged portraits is pending, including the Funko Pop box's real POP! VINYL logo. A replaced image keeps its file name, so swaps need no code change. Keep the site versions of Mazinger Z, The Sims (candidate B) and the Naruto crop over the older package copies. |
 
 ## Housekeeping
 

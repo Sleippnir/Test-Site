@@ -1,6 +1,6 @@
 # Gallery styles
 
-Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 68 portraits across 66 styles in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
+Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 166 portraits across 164 styles in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
 
 **Making one:** 1024 × 1536 (2:3), same head-and-shoulders framing as the everyday portrait (glasses, beard braid), important details away from the edges. Props are welcome. Send the PNG and it gets converted to `public/avatars/<style>.webp` (576 × 864) and added to the gallery list.
 
@@ -60,7 +60,7 @@ Props are suggestions.
 - [x] Mazinger Z — prop: Pilder cockpit — `mazinger-z`
 - [x] One Piece — prop: straw hat — `one-piece`
 - [x] Naruto — prop: headband — `naruto`
-- [x] Sailor Moon 90s shōjo — prop: transformation brooch — `sailor-moon`
+- [x] Sailor Moon 90s shōjo — prop: transformation brooch — `sailor-moon` (replaced by the Tuxedo Mask remake with a fitted top hat)
 - [x] Neon Genesis Evangelion / 90s cel — prop: plugsuit collar — `neon-genesis-evangelion`
 - [x] Akira 80s cyberpunk — prop: red bike — `akira`
 - [x] Cowboy Bebop — prop: jazz record, bonsai — `cowboy-bebop`
@@ -77,133 +77,196 @@ Props are suggestions.
 ## Western animation
 
 - [x] ⭐ 3D animated feature (Pixar-like) — prop: desk lamp — `pixar-like`
-- [ ] 1990s Disney 2D
-- [ ] Looney Tunes — prop: "That's all folks!" rings
-- [ ] Hanna-Barbera (Flintstones, Scooby-Doo) — prop: Scooby Snacks
-- [ ] 1930s rubber hose — prop: white gloves
-- [ ] Futurama — prop: delivery ship
-- [ ] South Park cut-paper
-- [ ] Rick and Morty — prop: portal gun
-- [ ] Archer — prop: turtleneck
-- [ ] Bob's Burgers — prop: burger of the day board
-- [ ] King of the Hill — prop: propane tank
-- [ ] Avatar: The Last Airbender — prop: element swirl
-- [ ] Samurai Jack — prop: katana
-- [ ] The Powerpuff Girls / Dexter's Lab — prop: lab goggles
-- [ ] Arcane painterly 3D — prop: hextech glow
+- [x] 1990s Disney 2D — `disney-1990s-2d`
+- [x] Looney Tunes — prop: "That's all folks!" rings — `looney-tunes`
+- [x] Hanna-Barbera (Flintstones, Scooby-Doo) — prop: Scooby Snacks — `hanna-barbera`
+- [x] 1930s rubber hose — prop: white gloves — `rubber-hose-1930s`
+- [x] Futurama — prop: delivery ship — `futurama`
+- [x] South Park cut-paper — `south-park`
+- [x] Rick and Morty — prop: portal gun — `rick-and-morty`
+- [x] Archer — prop: turtleneck — `archer`
+- [x] Bob's Burgers — prop: burger of the day board — `bobs-burgers`
+- [x] King of the Hill — prop: propane tank — `king-of-the-hill`
+- [x] Avatar: The Last Airbender — prop: element swirl — `avatar-the-last-airbender`
+- [x] Samurai Jack — prop: katana — `samurai-jack`
+- [x] The Powerpuff Girls / Dexter's Lab — prop: lab goggles — `dexters-lab`
+- [x] Arcane painterly 3D — prop: hextech glow — `arcane`
 - [x] ⭐ Spider-Verse comic halftone — prop: glitch frames — `spider-verse`
-- [ ] Wallace & Gromit claymation — prop: cheese, tea
-- [ ] Tim Burton stop-motion — prop: stripes
-- [ ] The Muppets felt puppet
+- [x] Wallace & Gromit claymation — prop: cheese, tea — `wallace-and-gromit`
+- [x] Tim Burton stop-motion — prop: stripes — `tim-burton-stop-motion`
+- [x] The Muppets felt puppet — `muppets`
 
 ## Comics and strips
 
 - [x] ⭐ Mafalda (Quino) — prop: soup, a globe — `mafalda`
 - [x] ⭐ El Eternauta — prop: diving suit, snowfall — `el-eternauta`
-- [ ] Patoruzú
-- [ ] Condorito — prop: "¡Exijo una explicación!"
-- [ ] Nippur de Lagash
-- [ ] Tintin / ligne claire — prop: quiff, trench coat
-- [ ] Asterix — prop: magic potion gourd
-- [ ] Peanuts — prop: doghouse
-- [ ] Calvin and Hobbes-style watercolor strip — prop: cardboard box
-- [ ] The Far Side single panel
-- [ ] Silver Age Marvel (Kirby crackle)
-- [ ] 1990s Image Comics — prop: pouches, so many pouches
-- [ ] Sin City stark black and white, one spot color
-- [ ] Hellboy / Mignola heavy shadows
-- [ ] Moebius
-- [ ] Sunday newspaper strip, four panels
+- [x] Patoruzú — `patoruzu`
+- [x] Condorito — prop: "¡Exijo una explicación!" — `condorito`
+- [x] Nippur de Lagash — `nippur-de-lagash`
+- [x] Tintin / ligne claire — prop: quiff, trench coat — `tintin-ligne-claire`
+- [x] Asterix — prop: magic potion gourd — `asterix`
+- [x] Peanuts — prop: doghouse — `peanuts`
+- [x] Calvin and Hobbes-style watercolor strip — prop: cardboard box — `calvin-and-hobbes`
+- [x] The Far Side single panel — `the-far-side`
+- [x] Silver Age Marvel (Kirby crackle) — `silver-age-marvel`
+- [x] 1990s Image Comics — prop: pouches, so many pouches — `image-comics-1990s`
+- [x] Sin City stark black and white, one spot color — `sin-city`
+- [x] Hellboy / Mignola heavy shadows — `hellboy`
+- [x] Moebius — `moebius`
+- [x] Sunday newspaper strip, four panels — `sunday-newspaper-strip`
 
 ## Fine art
 
 - [x] ⭐ Van Gogh brushwork — prop: sunflowers — `van-gogh`
-- [ ] Picasso cubism
-- [ ] Warhol pop silkscreen, four colorways
-- [ ] Lichtenstein Ben-Day dots — prop: speech bubble
-- [ ] Dalí surrealism — prop: melting clock
-- [ ] Magritte — prop: apple, bowler hat
-- [ ] Rembrandt chiaroscuro
-- [ ] Vermeer (Girl with a Pearl Earring pose) — prop: pearl earring
-- [ ] Klimt gold leaf
-- [ ] Mucha Art Nouveau
+- [x] Picasso cubism — `picasso-cubism`
+- [x] Warhol pop silkscreen, four colorways — `warhol-pop`
+- [x] Lichtenstein Ben-Day dots — prop: speech bubble — `lichtenstein`
+- [x] Dalí surrealism — prop: melting clock — `dali-surrealism`
+- [x] Magritte — prop: apple, bowler hat — `magritte`
+- [x] Rembrandt chiaroscuro — `rembrandt`
+- [x] Vermeer (Girl with a Pearl Earring pose) — prop: pearl earring — `vermeer`
+- [x] Klimt gold leaf — `klimt`
+- [x] Mucha Art Nouveau — `mucha`
 - [x] ⭐ Ukiyo-e woodblock (Hokusai) — prop: the great wave — `ukiyo-e-hokusai`
-- [ ] Munch's The Scream — prop: a failing deploy
-- [ ] Frida Kahlo
-- [ ] Botero volume
-- [ ] Quinquela Martín (La Boca) — prop: harbour boats
-- [ ] Xul Solar
-- [ ] Molina Campos gaucho — prop: mate, horse
-- [ ] Seurat pointillism
-- [ ] Mondrian
-- [ ] Keith Haring
-- [ ] Banksy stencil
-- [ ] Byzantine icon — prop: gold halo
-- [ ] Egyptian profile — prop: hieroglyphs
-- [ ] Greek black-figure amphora
-- [ ] Medieval illuminated manuscript
-- [ ] Soviet constructivist poster
-- [ ] Art Deco travel poster
-- [ ] Norman Rockwell
-- [ ] Bob Ross — prop: happy little tree
+- [x] Munch's The Scream — prop: a failing deploy — `munch-the-scream`
+- [x] Frida Kahlo — `frida-kahlo`
+- [x] Botero volume — `botero`
+- [x] Quinquela Martín (La Boca) — prop: harbour boats — `quinquela-martin`
+- [x] Xul Solar — `xul-solar`
+- [x] Molina Campos gaucho — prop: mate, horse — `molina-campos`
+- [x] Seurat pointillism — `seurat-pointillism`
+- [x] Mondrian — `mondrian`
+- [x] Keith Haring — `keith-haring`
+- [ ] Banksy stencil (deferred: the image tool refused both attempts)
+- [x] Byzantine icon — prop: gold halo — `byzantine-icon`
+- [x] Egyptian profile — prop: hieroglyphs — `egyptian-profile`
+- [x] Greek black-figure amphora — `greek-black-figure`
+- [x] Medieval illuminated manuscript — `medieval-illuminated-manuscript`
+- [x] Soviet constructivist poster — `soviet-constructivist`
+- [x] Art Deco travel poster — `art-deco-travel-poster`
+- [x] Norman Rockwell — `norman-rockwell`
+- [x] Bob Ross — prop: happy little tree — `bob-ross`
 
 ## Crafts and media
 
 - [x] ⭐ LEGO minifigure — prop: coffee cup piece — `lego`
-- [ ] Funko Pop — prop: the box
-- [ ] Stained glass
-- [ ] Mosaic
-- [ ] Origami / papercraft
-- [ ] Cross-stitch
-- [ ] Amigurumi (crochet)
-- [ ] Marble bust
-- [ ] Bronze statue
-- [ ] Chalkboard drawing
-- [ ] Latte art — prop: the cup
-- [ ] Neon sign
-- [ ] Embroidered patch
-- [ ] Traditional tattoo flash
-- [ ] Pencil sketch
-- [ ] Charcoal
-- [ ] Sumi-e ink wash
-- [ ] Linocut
-- [ ] Risograph print
+- [x] Funko Pop — prop: the box — `funko-pop`
+- [x] Stained glass — `stained-glass`
+- [x] Mosaic — `mosaic`
+- [x] Origami / papercraft — `origami-papercraft`
+- [x] Cross-stitch — `cross-stitch`
+- [x] Amigurumi (crochet) — `amigurumi-crochet`
+- [x] Marble bust — `marble-bust`
+- [x] Bronze statue — `bronze-statue`
+- [x] Chalkboard drawing — `chalkboard-drawing`
+- [x] Latte art — prop: the cup — `latte-art`
+- [x] Neon sign — `neon-sign`
+- [x] Embroidered patch — `embroidered-patch`
+- [x] Traditional tattoo flash — `traditional-tattoo-flash`
+- [x] Pencil sketch — `pencil-sketch`
+- [x] Charcoal — `charcoal`
+- [x] Sumi-e ink wash — `sumi-e-ink-wash`
+- [x] Linocut — `linocut`
+- [x] Risograph print — `risograph-print`
 
 ## Tech and nerd
 
 - [x] ⭐ Architect's blueprint — prop: dimension lines, a title block reading "Solutions Architecture" — `architect-blueprint`
-- [ ] ASCII art — prop: blinking cursor
-- [ ] Green-on-black terminal
-- [ ] Circuit board traces
-- [ ] CAD wireframe
-- [ ] Spreadsheet-cell pixel art — prop: a cell reference
-- [ ] 1990s office clip art — prop: handshake, "synergy"
-- [ ] Windows 95 icon — prop: "Marco.exe has stopped responding"
-- [ ] Matrix code rain
-- [ ] Tron neon
-- [ ] Vaporwave / synthwave
-- [ ] Glitch art
-- [ ] Hologram
-- [ ] Cyborg — prop: robot cat on the shoulder
+- [x] ASCII art — prop: blinking cursor — `ascii-art`
+- [x] Green-on-black terminal — `green-on-black-terminal`
+- [x] Circuit board traces — `circuit-board-traces`
+- [x] CAD wireframe — `cad-wireframe`
+- [x] Spreadsheet-cell pixel art — prop: a cell reference — `spreadsheet-cell-pixel-art`
+- [x] 1990s office clip art — prop: handshake, "synergy" — `1990s-office-clip-art`
+- [x] Windows 95 icon — prop: "Marco.exe has stopped responding" — `windows-95-icon`
+- [x] Matrix code rain — `matrix-code-rain`
+- [x] Tron neon — `tron-neon`
+- [x] Vaporwave / synthwave — `vaporwave-synthwave`
+- [x] Glitch art — `glitch-art`
+- [x] Hologram — `hologram`
+- [ ] ~~Cyborg~~ (generated, then dropped: too close to the Terminator portrait)
 
 ## Formats
 
 - [x] ⭐ Fileteado porteño — prop: ornate lettering — `fileteado-porteno`
-- [ ] Lotería card
-- [ ] Tarot card — prop: "The Architect"
-- [ ] Wild West wanted poster — prop: "for herding cats"
-- [ ] Postage stamp
-- [ ] Banknote engraving — prop: peso-style guilloché
-- [ ] 1980s action movie poster
-- [ ] Comic book cover — prop: "Chaos Coordinator #1"
-- [ ] Trading card — prop: stats panel
-- [ ] Vintage travel poster
-- [ ] Polaroid
+- [x] Lotería card — `loteria-card`
+- [x] Tarot card — prop: "The Architect" — `tarot-card`
+- [x] Wild West wanted poster — prop: "for herding cats" — `wild-west-wanted-poster`
+- [x] Postage stamp — `postage-stamp`
+- [x] Banknote engraving — prop: peso-style guilloché — `banknote-engraving`
+- [x] 1980s action movie poster — `1980s-action-movie-poster`
+- [x] Comic book cover — prop: "Chaos Coordinator #1" — `comic-book-cover`
+- [x] Trading card — prop: stats panel — `trading-card`
+- [x] Vintage travel poster — `vintage-travel-poster`
+- [ ] Polaroid (generated at the instant-film shape; held off the site until there's a 2:3 version that keeps the frame)
+
+## Movies
+
+Costume-and-set tributes: him in the role's outfit, props and setting, shot with the film's cinematography (lighting, color grade, lens, film grain). Always his own face, never the actor's.
+
+- [x] The Terminator — `terminator`
+- [ ] ⭐ Back to the Future — prop: lab coat, goggles, glowing flux capacitor
+- [ ] ⭐ The Lord of the Rings — prop: grey wizard hat and staff, braid tucked into the beard
+- [ ] ⭐ The Godfather — prop: tuxedo, rose boutonniere, a cat in his lap (the film's own iconic image)
+- [ ] ⭐ Office Space — prop: red stapler, TPS report cover sheet
+- [ ] ⭐ 2001: A Space Odyssey — prop: HAL's red eye glowing behind him
+- [ ] ⭐ Scarface — prop: white suit, "The World Is Yours" globe
+- [ ] ⭐ RoboCop — prop: chrome helmet with the visor up
+- [ ] ⭐ Blade Runner — prop: neon rain, long coat, origami unicorn
+- [ ] The Matrix — prop: black trench coat, tiny sunglasses, red and blue pills
+- [ ] Indiana Jones — prop: fedora, whip, golden idol
+- [ ] Ghostbusters — prop: proton pack, beige jumpsuit
+- [ ] Pulp Fiction — prop: black suit, glowing briefcase
+- [ ] The Big Lebowski — prop: bathrobe, a White Russian (or coffee), bowling ball
+- [ ] Goodfellas — prop: 1970s suit, nightclub kitchen corridor
+- [ ] Taxi Driver — prop: army jacket, a mirror
+- [ ] Casablanca — prop: trench coat and fedora, black and white
+- [ ] Charlie Chaplin silent film — prop: bowler hat, cane, giant factory gears
+- [ ] Metropolis (1927) — prop: Art Deco machine city
+- [ ] Sergio Leone western — prop: poncho, cigarillo, extreme close-up on the eyes
+- [ ] Mad Max: Fury Road — prop: chrome-sprayed grin, war-rig steering wheel
+- [ ] Alien / Aliens — prop: Colonial Marine armor, motion tracker
+- [ ] Jurassic Park — prop: khaki shirt, amber-topped cane
+- [ ] Jaws — prop: fishing boat, a much bigger boat needed
+- [ ] Top Gun — prop: aviators, flight jacket with patches
+- [ ] Die Hard — prop: tank top, skyscraper air duct
+- [ ] Rocky — prop: grey sweatsuit, museum steps at dawn
+- [ ] Kill Bill — prop: yellow tracksuit, katana
+- [ ] John Wick — prop: black suit, a loyal dog
+- [ ] James Bond — prop: tuxedo, martini, gun-barrel framing
+- [ ] Gladiator — prop: armor, arena sand
+- [ ] Braveheart — prop: blue face paint, kilt
+- [ ] The Shining — prop: axe through a door
+- [ ] Willy Wonka (1971) — prop: purple coat, top hat, golden ticket
+- [ ] Up — prop: house lifted by balloons
+- [ ] Wes Anderson (The Grand Budapest Hotel) — prop: pastel symmetry, bellhop uniform
+- [ ] Monty Python and the Holy Grail — prop: coconut halves
+- [ ] E.T. — prop: bicycle flying across the moon
+- [ ] Interstellar — prop: spacesuit, bookshelf tesseract
+- [ ] Dune — prop: stillsuit, desert dunes
+- [ ] Forrest Gump — prop: bench, box of chocolates
+
+## TV
+
+Same rule: his face, the show's costume, set and look.
+
+- [ ] ⭐ Breaking Bad — prop: pork-pie hat, desert RV
+- [ ] ⭐ Star Trek: The Next Generation — prop: red command uniform, combadge
+- [ ] ⭐ Columbo — prop: rumpled raincoat, cigar, "just one more thing"
+- [ ] Mr. Robot — prop: black hoodie, fsociety mask
+- [ ] The Sopranos — prop: bathrobe, morning newspaper
+- [ ] Doctor Who — prop: sonic screwdriver, blue police box
+- [ ] Stranger Things — prop: Christmas lights, 1980s bedroom
+- [ ] Game of Thrones — prop: fur cloak, a throne of swords
+- [ ] The Office — prop: "World's Best Boss" mug
+- [ ] MacGyver — prop: paper clip and duct tape
+- [ ] The X-Files — prop: "I want to believe" poster, flashlight
+- [ ] Twin Peaks — prop: cherry pie, damn fine coffee
 
 ## Extras
 
-Images in the gallery beyond the checklist.
+Images in the gallery beyond the checklist styles.
 
-- [x] Terminator-inspired cinematic portrait — `terminator`
 - [x] Street Fighter II costume variants, alongside the Ryu-inspired one — `street-fighter-ii-dhalsim`, `street-fighter-ii-zangief`
+- [x] Argentine historieta stretch goals: Enrique Breccia's Álvar Mayor and Jorge Lucas's Cazador — `alvar-mayor-enrique-breccia`, `cazador-jorge-lucas`
 - [x] The Sims: candidate B chosen over A for its closer match to the game's 3D render look (in the gallery as `the-sims`, trimmed from 3:4 to 2:3)
