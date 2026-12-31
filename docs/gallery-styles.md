@@ -200,10 +200,72 @@ Props are suggestions.
 - [ ] Vintage travel poster
 - [ ] Polaroid
 
+## Movies
+
+Costume-and-set tributes: him in the role's outfit, props and setting, shot with the film's cinematography (lighting, color grade, lens, film grain). Always his own face, never the actor's.
+
+- [x] The Terminator — `terminator`
+- [ ] ⭐ Back to the Future — prop: lab coat, goggles, glowing flux capacitor
+- [ ] ⭐ The Lord of the Rings — prop: grey wizard hat and staff, braid tucked into the beard
+- [ ] ⭐ The Godfather — prop: tuxedo, rose boutonniere, a cat in his lap (cat herding, mob-boss edition)
+- [ ] ⭐ Office Space — prop: red stapler, TPS report cover sheet
+- [ ] ⭐ 2001: A Space Odyssey — prop: HAL's red eye glowing behind him
+- [ ] ⭐ Scarface — prop: white suit, "The World Is Yours" globe
+- [ ] ⭐ RoboCop — prop: chrome helmet with the visor up
+- [ ] ⭐ Blade Runner — prop: neon rain, long coat, origami unicorn
+- [ ] The Matrix — prop: black trench coat, tiny sunglasses, red and blue pills
+- [ ] Indiana Jones — prop: fedora, whip, golden idol
+- [ ] Ghostbusters — prop: proton pack, beige jumpsuit
+- [ ] Pulp Fiction — prop: black suit, glowing briefcase
+- [ ] The Big Lebowski — prop: bathrobe, a White Russian (or coffee), bowling ball
+- [ ] Goodfellas — prop: 1970s suit, nightclub kitchen corridor
+- [ ] Taxi Driver — prop: army jacket, a mirror
+- [ ] Casablanca — prop: trench coat and fedora, black and white
+- [ ] Charlie Chaplin silent film — prop: bowler hat, cane, giant factory gears
+- [ ] Metropolis (1927) — prop: Art Deco machine city
+- [ ] Sergio Leone western — prop: poncho, cigarillo, extreme close-up on the eyes
+- [ ] Mad Max: Fury Road — prop: chrome-sprayed grin, war-rig steering wheel
+- [ ] Alien / Aliens — prop: Colonial Marine armor, motion tracker
+- [ ] Jurassic Park — prop: khaki shirt, amber-topped cane
+- [ ] Jaws — prop: fishing boat, a much bigger boat needed
+- [ ] Top Gun — prop: aviators, flight jacket with patches
+- [ ] Die Hard — prop: tank top, skyscraper air duct
+- [ ] Rocky — prop: grey sweatsuit, museum steps at dawn
+- [ ] Kill Bill — prop: yellow tracksuit, katana
+- [ ] John Wick — prop: black suit, a loyal dog
+- [ ] James Bond — prop: tuxedo, martini, gun-barrel framing
+- [ ] Gladiator — prop: armor, arena sand
+- [ ] Braveheart — prop: blue face paint, kilt
+- [ ] The Shining — prop: axe through a door
+- [ ] Willy Wonka (1971) — prop: purple coat, top hat, golden ticket
+- [ ] Up — prop: house lifted by balloons
+- [ ] Wes Anderson (The Grand Budapest Hotel) — prop: pastel symmetry, bellhop uniform
+- [ ] Monty Python and the Holy Grail — prop: coconut halves
+- [ ] E.T. — prop: bicycle flying across the moon
+- [ ] Interstellar — prop: spacesuit, bookshelf tesseract
+- [ ] Dune — prop: stillsuit, desert dunes
+- [ ] Forrest Gump — prop: bench, box of chocolates
+
+## TV
+
+Same rule: his face, the show's costume, set and look.
+
+- [ ] ⭐ Breaking Bad — prop: pork-pie hat, desert RV
+- [ ] ⭐ Star Trek: The Next Generation — prop: red command uniform, combadge
+- [ ] ⭐ Columbo — prop: rumpled raincoat, cigar, "just one more thing"
+- [ ] Mr. Robot — prop: black hoodie, fsociety mask
+- [ ] The Sopranos — prop: bathrobe, morning newspaper
+- [ ] Doctor Who — prop: sonic screwdriver, blue police box
+- [ ] Stranger Things — prop: Christmas lights, 1980s bedroom
+- [ ] Game of Thrones — prop: fur cloak, a throne of swords
+- [ ] The Office — prop: "World's Best Boss" mug
+- [ ] MacGyver — prop: paper clip and duct tape
+- [ ] The X-Files — prop: "I want to believe" poster, flashlight
+- [ ] Twin Peaks — prop: cherry pie, damn fine coffee
+
 ## Extras
 
-Images in the gallery beyond the checklist.
+Images in the gallery beyond the checklist styles.
 
-- [x] Terminator-inspired cinematic portrait — `terminator`
 - [x] Street Fighter II costume variants, alongside the Ryu-inspired one — `street-fighter-ii-dhalsim`, `street-fighter-ii-zangief`
 - [x] The Sims: candidate B chosen over A for its closer match to the game's 3D render look (in the gallery as `the-sims`, trimmed from 3:4 to 2:3)
