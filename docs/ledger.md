@@ -32,7 +32,7 @@ Update the status as things move; add new items at the end of their section.
 | Custom 404 page | Idea | The 404 Day portrait with a way back home. |
 | Tab title when away | Idea | "The cats miss you 🐱" while the tab is in the background. |
 | Portrait reactions | Idea | Blinking (needs a closed-eyes layer), a worried glance when the mouse is over "FUBAR", an annoyed look after five quick clicks on the portrait. |
-| More gallery styles | Planned | Aim: 50 portraits, ideally 100, so repeats are rare. About 150 candidate styles, with suggested props, are in `docs/gallery-styles.md` as a checklist; the gallery already shows each visitor every portrait once before any repeats. Make new ones 2:3 like the occasion portraits. |
+| More gallery styles | Planned | 68 portraits across 66 styles are in the gallery (the 11 originals remade at 2:3, 54 new styles, a Terminator-inspired extra, and two extra Street Fighter II costumes). About 100 checklist styles remain, in `docs/gallery-styles.md`. A final review of flagged portraits is pending; a replaced image keeps its file name, so swaps need no code change. |
 
 ## Housekeeping
 
