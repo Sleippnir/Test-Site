@@ -33,7 +33,7 @@ Props are suggestions.
 - [x] PS1 low-poly — prop: memory card, a slightly wobbly texture — `ps1-low-poly`
 - [x] ⭐ Zelda: Wind Waker cel shading — prop: sail, wind baton — `zelda-wind-waker`
 - [x] Cuphead 1930s cartoon — prop: steaming mug (coffee, of course) — `cuphead`
-- [x] Metal Slug sprite — prop: heavy-machine-gun crate — `metal-slug`
+- [x] Metal Slug sprite — prop: heavy-machine-gun crate — `metal-slug` (replaced by the game-sprite redraw with the bigger weapon)
 - [x] Monkey Island point-and-click — prop: rubber chicken with a pulley — `monkey-island`
 - [x] Super Mario (Nintendo 3D) — prop: question block, star — `super-mario-3d`
 - [x] Animal Crossing villager — prop: bells bag, fishing rod — `animal-crossing`
@@ -198,7 +198,7 @@ Props are suggestions.
 - [x] 1980s action movie poster — `1980s-action-movie-poster`
 - [x] Comic book cover — prop: "Chaos Coordinator #1" — `comic-book-cover`
 - [x] Trading card — prop: stats panel — `trading-card`
-- [x] Vintage travel poster — `vintage-travel-poster`
+- [x] Vintage travel poster — `vintage-travel-poster` (replaced by the bolder redraw with the faithful beard)
 - [ ] Polaroid (generated at the instant-film shape; held off the site until there's a 2:3 version that keeps the frame)
 
 ## Movies
