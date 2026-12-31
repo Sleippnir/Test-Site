@@ -1,6 +1,6 @@
 # Gallery styles
 
-Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 166 portraits across 164 styles in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
+Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 166 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
 
 **Making one:** 1024 × 1536 (2:3), same head-and-shoulders framing as the everyday portrait (glasses, beard braid), important details away from the edges. Props are welcome. Send the PNG and it gets converted to `public/avatars/<style>.webp` (576 × 864) and added to the gallery list.
 
@@ -55,6 +55,7 @@ Props are suggestions.
 ## Anime and manga
 
 - [x] ⭐ Dragon Ball (Akira Toriyama) — prop: dragon ball — `dragon-ball`
+- [x] Dr. Slump (early Toriyama) — prop: Arale's winged cap — `dr-slump`
 - [x] Saint Seiya (Caballeros del Zodiaco) — prop: bronze cloth — `saint-seiya`
 - [x] Captain Tsubasa (Supercampeones) — prop: football — `captain-tsubasa`
 - [x] Mazinger Z — prop: Pilder cockpit — `mazinger-z`
@@ -80,7 +81,7 @@ Props are suggestions.
 - [x] 1990s Disney 2D — `disney-1990s-2d`
 - [x] Looney Tunes — prop: "That's all folks!" rings — `looney-tunes`
 - [x] Hanna-Barbera (Flintstones, Scooby-Doo) — prop: Scooby Snacks — `hanna-barbera`
-- [x] 1930s rubber hose — prop: white gloves — `rubber-hose-1930s`
+- [x] ~~1930s rubber hose~~ (merged into Cuphead, which now covers the rubber-hose style)
 - [x] Futurama — prop: delivery ship — `futurama`
 - [x] South Park cut-paper — `south-park`
 - [x] Rick and Morty — prop: portal gun — `rick-and-morty`
