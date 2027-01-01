@@ -121,6 +121,7 @@ export const GALLERY = [
   "/avatars/latte-art.webp",
   "/avatars/lego.webp",
   "/avatars/lichtenstein.webp",
+  "/avatars/like-a-dragon.webp",
   "/avatars/linocut.webp",
   "/avatars/looney-tunes.webp",
   "/avatars/lord-of-the-rings.webp",
