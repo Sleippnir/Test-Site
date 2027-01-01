@@ -1,6 +1,6 @@
 # Gallery styles
 
-Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 242 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
+Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 251 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
 
 **Making one:** 1024 × 1536 (2:3), same head-and-shoulders framing as the everyday portrait (glasses, beard braid), important details away from the edges. Props are welcome. Send the PNG and it gets converted to `public/avatars/<style>.webp` (576 × 864) and added to the gallery list.
 
@@ -168,6 +168,7 @@ Props are suggestions.
 - [x] Stained glass — `stained-glass`
 - [x] Mosaic — `mosaic`
 - [x] Origami / papercraft — `origami-papercraft`
+- [x] Papercraft: cut, torn and layered paper, a whole paper scene — `papercraft`
 - [x] Cross-stitch — `cross-stitch`
 - [x] Amigurumi (crochet) — `amigurumi-crochet`
 - [x] Marble bust — `marble-bust`
@@ -300,12 +301,12 @@ Same rule: his face, the show's costume, set and look.
 
 Added 2027-01-01, not made yet. His face and build in each game's look. An entry marked (franchise) names a series: the best candidate from it gets picked.
 
-- [ ] Deep Rock Galactic
+- [x] Deep Rock Galactic — `deep-rock-galactic`
 - [x] Bloodborne — `bloodborne`, plus an Astral Clocktower version — `bloodborne-astral-clocktower`
 - [x] Like a Dragon (franchise) — `like-a-dragon`
 - [ ] Elden Ring / Dark Souls (franchise)
 - [x] Baldur's Gate 3 — `baldurs-gate-3`
-- [ ] Cult of the Lamb
+- [x] Cult of the Lamb — `cult-of-the-lamb`
 - [ ] Hitman (franchise)
 - [ ] Psychonauts (franchise)
 - [ ] Resident Evil 4
@@ -323,22 +324,22 @@ Added 2027-01-01, not made yet. His face and build in each game's look. An entry
 - [ ] Dead Space (franchise)
 - [ ] Devil May Cry (franchise)
 - [ ] God of War (franchise)
-- [ ] Don't Starve (franchise)
+- [x] Don't Starve (franchise) — `dont-starve`
 - [ ] Deus Ex (franchise)
-- [ ] Ace Attorney (franchise)
+- [x] Ace Attorney (franchise) — `ace-attorney`
 - [ ] Half-Life (franchise)
-- [ ] It Takes Two
+- [x] It Takes Two — `it-takes-two`
 - [ ] Viewtiful Joe (franchise)
 - [ ] Mass Effect (franchise)
 - [ ] Monster Hunter (franchise)
 - [ ] Ōkami
 - [ ] PowerWash Simulator
-- [ ] Katamari (franchise)
+- [x] Katamari (franchise) — `katamari`
 - [ ] Warhammer 40,000 (franchise)
 - [x] inFAMOUS (franchise) — `infamous`
 - [ ] Xenogears
-- [ ] LittleBigPlanet (franchise)
-- [ ] Tearaway
+- [x] LittleBigPlanet (franchise) — `littlebigplanet`
+- [x] Tearaway — `tearaway`
 
 ## Manhwa
 
