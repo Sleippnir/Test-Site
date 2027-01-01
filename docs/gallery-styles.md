@@ -1,6 +1,6 @@
 # Gallery styles
 
-Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 227 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
+Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 230 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
 
 **Making one:** 1024 × 1536 (2:3), same head-and-shoulders framing as the everyday portrait (glasses, beard braid), important details away from the edges. Props are welcome. Send the PNG and it gets converted to `public/avatars/<style>.webp` (576 × 864) and added to the gallery list.
 
@@ -29,7 +29,7 @@ Props are suggestions.
 - [x] ⭐ 16-bit JRPG dialogue portrait (SNES era) — prop: sword, potion — `16-bit-jrpg`
 - [x] Street Fighter II character select — prop: fireball between the hands — `street-fighter-ii`
 - [x] Mortal Kombat digitized fighter — prop: "FINISH HIM" text, dragon logo pin — `mortal-kombat`
-- [x] Doom status-bar face — prop: keycard, the health percentage — `doom`
+- [x] Doom status-bar face — prop: keycard, the health percentage — `doom`, plus a classic box-art poster version — `doom-poster`
 - [x] PS1 low-poly — prop: memory card, a slightly wobbly texture — `ps1-low-poly`
 - [x] ⭐ Zelda: Wind Waker cel shading — prop: sail, wind baton — `zelda-wind-waker`
 - [x] Cuphead 1930s cartoon — prop: steaming mug (coffee, of course) — `cuphead`
@@ -122,6 +122,8 @@ Props are suggestions.
 - [x] Sunday newspaper strip, four panels — `sunday-newspaper-strip`
 
 - [x] Miracleman (Alan Moore era) — `miracleman`
+- [x] V for Vendetta — `vendetta`
+- [x] Watchmen — `watchmen`
 ## Fine art
 
 - [x] ⭐ Van Gogh brushwork — prop: sunflowers — `van-gogh`
@@ -253,7 +255,7 @@ Costume-and-set tributes: him in the role's outfit, props and setting, shot with
 - [x] Mad Max: Fury Road — prop: chrome-sprayed grin, war-rig steering wheel — `mad-max-fury-road`
 - [x] Alien / Aliens — prop: Colonial Marine armor, motion tracker — `aliens`, plus a Xenomorph version — `aliens-xenomorph`
 - [x] Jurassic Park — prop: khaki shirt, amber-topped cane — `jurassic-park`
-- [x] Jaws — prop: fishing boat, a much bigger boat needed — `jaws`
+- [x] Jaws — `jaws`: his own poster parody, the shark wearing his glasses, beard and braid (in place of the fishing-boat idea)
 - [x] Top Gun — prop: aviators, flight jacket with patches — `top-gun`
 - [x] Die Hard — prop: tank top, skyscraper air duct — `die-hard`
 - [x] Rocky — prop: grey sweatsuit, museum steps at dawn — `rocky`
