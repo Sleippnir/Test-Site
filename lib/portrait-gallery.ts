@@ -44,6 +44,7 @@ export const GALLERY = [
   "/avatars/calvin-and-hobbes.webp",
   "/avatars/captain-tsubasa.webp",
   "/avatars/casablanca.webp",
+  "/avatars/castlevania-sotn.webp",
   "/avatars/cazador-jorge-lucas.webp",
   "/avatars/chalkboard-drawing.webp",
   "/avatars/charcoal.webp",
