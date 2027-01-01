@@ -1,6 +1,6 @@
 # Gallery styles
 
-Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 236 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
+Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 239 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
 
 **Making one:** 1024 × 1536 (2:3), same head-and-shoulders framing as the everyday portrait (glasses, beard braid), important details away from the edges. Props are welcome. Send the PNG and it gets converted to `public/avatars/<style>.webp` (576 × 864) and added to the gallery list.
 
@@ -300,7 +300,7 @@ Same rule: his face, the show's costume, set and look.
 Added 2027-01-01, not made yet. His face and build in each game's look. An entry marked (franchise) names a series: the best candidate from it gets picked.
 
 - [ ] Deep Rock Galactic
-- [ ] Bloodborne
+- [x] Bloodborne — `bloodborne`, plus an Astral Clocktower version — `bloodborne-astral-clocktower`
 - [ ] Like a Dragon (franchise)
 - [ ] Elden Ring / Dark Souls (franchise)
 - [x] Baldur's Gate 3 — `baldurs-gate-3`
@@ -334,7 +334,7 @@ Added 2027-01-01, not made yet. His face and build in each game's look. An entry
 - [ ] PowerWash Simulator
 - [ ] Katamari (franchise)
 - [ ] Warhammer 40,000 (franchise)
-- [ ] inFAMOUS (franchise)
+- [x] inFAMOUS (franchise) — `infamous`
 - [ ] Xenogears
 - [ ] LittleBigPlanet (franchise)
 - [ ] Tearaway
