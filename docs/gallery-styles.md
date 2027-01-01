@@ -47,7 +47,7 @@ Props are suggestions.
 - [x] Persona 5 menu art — prop: red-and-black calling card — `persona-5`
 - [x] The Sims — prop: green plumbob overhead — `the-sims`
 - [x] GTA loading-screen illustration — prop: sunglasses, palm trees — `gta-loading-screen`
-- [x] Hearthstone card — prop: mana gem, card frame — `hearthstone`
+- [x] Hearthstone card — prop: mana gem, card frame — `hearthstone` (replaced by the full card, "Marco, the Mechromanager")
 - [x] Tetris / arcade cabinet bezel — prop: falling blocks — `tetris`
 - [x] Portal — prop: portal gun, companion cube — `portal`
 - [x] Space Invaders / Pac-Man arcade — prop: power pellet — `space-invaders-pac-man`
