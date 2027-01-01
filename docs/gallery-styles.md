@@ -336,6 +336,8 @@ Added 2027-01-01, not made yet. His face and build in each game's look. An entry
 - [ ] Warhammer 40,000 (franchise)
 - [ ] inFAMOUS (franchise)
 - [ ] Xenogears
+- [ ] LittleBigPlanet (franchise)
+- [ ] Tearaway
 
 ## Manhwa
 
