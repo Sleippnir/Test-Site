@@ -337,6 +337,20 @@ Added 2027-01-01, not made yet. His face and build in each game's look. An entry
 - [ ] inFAMOUS (franchise)
 - [ ] Xenogears
 
+## Manhwa
+
+Added 2027-01-01, not made yet, after sourced research into manhwa with a recognizable style. His face and build in each series' look; the cues are limited to style, setting, props and wardrobe.
+
+- [ ] Priest (Hyung Min-woo) — angular, spiky black-and-white ink with very heavy solid blacks (the page around the panels filled black, like film stock), stark white negative space, no big manga eyes. Horror-Western setting: a frontier town, a desert or a gothic church; props such as a revolver or a worn bible; wardrobe from a long duster, a wide-brim hat or a clerical collar (one or two of these, not all three, to stay clear of the protagonist's look).
+- [ ] Solo Leveling (art by DUBU) — sharp, thin digital linework over glossy gradients; a dark navy and black palette with cyan-blue glow and orange embers; rim light, lens glow and speed lines; a full-width vertical-scroll panel with a translucent dark-blue game "system notification" box in colored text. Setting: a blue-lit dungeon gate or cave; props: a pair of daggers; wardrobe: a dark hooded jacket or hunter's tactical gear.
+- [ ] Leviathan (story Lee Kyung-tak, art Noh Mi-young) — hand-inked pen line with soft, painterly digital color, laid out as comic pages rather than a scroll; dieselpunk with sea creatures. A murky teal, navy and rust palette with bioluminescent highlights; a drowned city, or a floating city of ships lashed together; props: a vintage brass diving helmet, air hoses and rivets; wardrobe: a canvas or rubber diving suit, or oilskins.
+- [ ] The Horizon (JH) — stark black and white with heavy black fields, rough scribbled hatching around a finely drawn face, and one small burst of color; a bare, desolate landscape with a low horizon line.
+- [ ] Tower of God (SIU) — bold, tapered black outlines and flat cel shading in a limited, subdued palette; a near-black, void-like background, or for the early seasons' look, soft dark watercolor-wash backgrounds; vast, mysterious architecture receding into darkness; a tall vertical-scroll panel; plain modern clothes such as a shirt and tie or a coat.
+- [ ] Her Summon (Park Jin-jun) — an illustration-book-grade painted background behind a cleaner cel-shaded figure; a split or mirrored composition, a drab gray modern apartment or city on one side and a luminous blue-sky fantasy ruin on the other, with a glowing seam of light between them; a giant gothic monster looming in the distance; plain modern casual clothes.
+- [ ] Annarasumanara / The Sound of Magic (Ha Il-kwon) — everything in black and white except one burst of saturated pink and purple "magic", such as cards or sparkles; a dreary urban background.
+- [ ] Grass (Keum Suk Gendry-Kim) — traditional black meok ink with heavy, dry brushwork; a heavy black outline on a simply drawn face, against detailed brushed fields or farmland. (The book's subject is the wartime "comfort women"; a caption should name the art style with care.)
+- [ ] The Tarot Café (Park Sang-sun) — the portrait inside an ornate tarot-card border; black-and-white ink with hair and shading built from tight bundles of fine lines, some forms drawn with a single line; a gothic café setting.
+
 ## Revisions
 
 Proposed 2027-01-01 after a blind readability review: these nine did not read as their source. Each keeps his own face, glasses, beard and braid, and build; the changes are limited to style, setting, props and wardrobe. The cues were checked against the full-size images and the sources. A revision keeps its file name.
