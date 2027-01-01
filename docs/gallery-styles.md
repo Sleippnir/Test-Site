@@ -1,6 +1,6 @@
 # Gallery styles
 
-Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 226 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
+Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 227 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
 
 **Making one:** 1024 × 1536 (2:3), same head-and-shoulders framing as the everyday portrait (glasses, beard braid), important details away from the edges. Props are welcome. Send the PNG and it gets converted to `public/avatars/<style>.webp` (576 × 864) and added to the gallery list.
 
@@ -293,6 +293,7 @@ Same rule: his face, the show's costume, set and look.
 
 Images in the gallery beyond the checklist styles.
 
+- [x] Day of the Tentacle: the purple tentacle with his glasses, beard and braid — `day-of-the-tentacle`
 - [x] Street Fighter II costume variants, alongside the Ryu-inspired one — `street-fighter-ii-dhalsim`, `street-fighter-ii-zangief`
 - [x] Argentine historieta stretch goals: Enrique Breccia's Álvar Mayor and Jorge Lucas's Cazador — `alvar-mayor-enrique-breccia`, `cazador-jorge-lucas`
 - [x] The Sims: candidate B chosen over A for its closer match to the game's 3D render look (in the gallery as `the-sims`, trimmed from 3:4 to 2:3)

@@ -54,6 +54,7 @@ export const GALLERY = [
   "/avatars/cross-stitch.webp",
   "/avatars/cuphead.webp",
   "/avatars/dali-surrealism.webp",
+  "/avatars/day-of-the-tentacle.webp",
   "/avatars/detective-conan.webp",
   "/avatars/dexters-lab.webp",
   "/avatars/die-hard.webp",
