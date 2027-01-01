@@ -296,44 +296,44 @@ Same rule: his face, the show's costume, set and look.
 
 ## More games
 
-Added 2027-01-01, not made yet. His face and build in each game's look.
+Added 2027-01-01, not made yet. His face and build in each game's look. An entry marked (franchise) names a series: the best candidate from it gets picked.
 
 - [ ] Deep Rock Galactic
 - [ ] Bloodborne
-- [ ] Like a Dragon
-- [ ] Elden Ring / Dark Souls
+- [ ] Like a Dragon (franchise)
+- [ ] Elden Ring / Dark Souls (franchise)
 - [ ] Baldur's Gate 3
 - [ ] Cult of the Lamb
-- [ ] Hitman
-- [ ] Psychonauts
+- [ ] Hitman (franchise)
+- [ ] Psychonauts (franchise)
 - [ ] Resident Evil 4
 - [ ] Killer7
-- [ ] The Witcher
+- [ ] The Witcher (franchise)
 - [ ] Skyrim
-- [ ] SteamWorld
-- [ ] Plants vs. Zombies
+- [ ] SteamWorld (franchise)
+- [ ] Plants vs. Zombies (franchise)
 - [ ] Castlevania: Symphony of the Night
 - [ ] Mega Man X3
 - [ ] Control
-- [ ] Danganronpa
-- [ ] Darkest Dungeon
+- [ ] Danganronpa (franchise)
+- [ ] Darkest Dungeon (franchise)
 - [ ] Balatro (joker card)
-- [ ] Dead Space
-- [ ] Devil May Cry
-- [ ] God of War
-- [ ] Don't Starve
-- [ ] Deus Ex
-- [ ] Ace Attorney
-- [ ] Half-Life
+- [ ] Dead Space (franchise)
+- [ ] Devil May Cry (franchise)
+- [ ] God of War (franchise)
+- [ ] Don't Starve (franchise)
+- [ ] Deus Ex (franchise)
+- [ ] Ace Attorney (franchise)
+- [ ] Half-Life (franchise)
 - [ ] It Takes Two
-- [ ] Viewtiful Joe
-- [ ] Mass Effect
-- [ ] Monster Hunter
+- [ ] Viewtiful Joe (franchise)
+- [ ] Mass Effect (franchise)
+- [ ] Monster Hunter (franchise)
 - [ ] Ōkami
 - [ ] PowerWash Simulator
-- [ ] Katamari
-- [ ] Warhammer 40,000
-- [ ] inFAMOUS
+- [ ] Katamari (franchise)
+- [ ] Warhammer 40,000 (franchise)
+- [ ] inFAMOUS (franchise)
 - [ ] Xenogears
 
 ## Extras
