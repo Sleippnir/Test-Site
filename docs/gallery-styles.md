@@ -1,6 +1,6 @@
 # Gallery styles
 
-Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 169 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
+Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 188 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
 
 **Making one:** 1024 × 1536 (2:3), same head-and-shoulders framing as the everyday portrait (glasses, beard braid), important details away from the edges. Props are welcome. Send the PNG and it gets converted to `public/avatars/<style>.webp` (576 × 864) and added to the gallery list.
 
@@ -99,6 +99,7 @@ Props are suggestions.
 - [x] The Muppets felt puppet — `muppets`
 - [x] The Amazing Digital Circus — prop: jester collar, puzzle cube — `amazing-digital-circus`
 - [x] Hazbin Hotel — prop: demon horns, a fancy teacup — `hazbin-hotel`
+- [x] Megas XLR — `megas-xlr`
 
 ## Comics and strips
 
@@ -119,6 +120,7 @@ Props are suggestions.
 - [x] Moebius — `moebius`
 - [x] Sunday newspaper strip, four panels — `sunday-newspaper-strip`
 
+- [x] Miracleman (Alan Moore era) — `miracleman`
 ## Fine art
 
 - [x] ⭐ Van Gogh brushwork — prop: sunflowers — `van-gogh`
@@ -209,20 +211,20 @@ Props are suggestions.
 Costume-and-set tributes: him in the role's outfit, props and setting, shot with the film's cinematography (lighting, color grade, lens, film grain). Always his own face, never the actor's.
 
 - [x] The Terminator — `terminator`
-- [ ] ⭐ Back to the Future — prop: lab coat, goggles, glowing flux capacitor
-- [ ] ⭐ The Lord of the Rings — prop: grey wizard hat and staff, braid tucked into the beard
-- [ ] ⭐ The Godfather — prop: tuxedo, rose boutonniere, a cat in his lap (the film's own iconic image)
-- [ ] ⭐ Office Space — prop: red stapler, TPS report cover sheet
-- [ ] ⭐ 2001: A Space Odyssey — prop: HAL's red eye glowing behind him
-- [ ] ⭐ Scarface — prop: white suit, "The World Is Yours" globe
-- [ ] ⭐ RoboCop — prop: chrome helmet with the visor up
-- [ ] ⭐ Blade Runner — prop: neon rain, long coat, origami unicorn
+- [x] ⭐ Back to the Future — prop: lab coat, goggles, glowing flux capacitor — `back-to-the-future`
+- [x] ⭐ The Lord of the Rings — prop: grey wizard hat and staff, braid tucked into the beard — `lord-of-the-rings`
+- [x] ⭐ The Godfather — prop: tuxedo, rose boutonniere, a cat in his lap (the film's own iconic image) — `the-godfather`
+- [x] ⭐ Office Space — prop: red stapler, TPS report cover sheet — `office-space`
+- [x] ⭐ 2001: A Space Odyssey — prop: HAL's red eye glowing behind him — `2001-a-space-odyssey`
+- [x] ⭐ Scarface — prop: white suit, "The World Is Yours" globe — `scarface`
+- [x] ⭐ RoboCop — prop: chrome helmet with the visor up — `robocop`
+- [x] ⭐ Blade Runner — prop: neon rain, long coat, origami unicorn — `blade-runner`
 - [ ] The Matrix — prop: black trench coat, tiny sunglasses, red and blue pills
-- [ ] Indiana Jones — prop: fedora, whip, golden idol
-- [ ] Ghostbusters — prop: proton pack, beige jumpsuit
-- [ ] Pulp Fiction — prop: black suit, glowing briefcase
-- [ ] The Big Lebowski — prop: bathrobe, a White Russian (or coffee), bowling ball
-- [ ] Goodfellas — prop: 1970s suit, nightclub kitchen corridor
+- [x] Indiana Jones — prop: fedora, whip, golden idol — `indiana-jones`
+- [x] Ghostbusters — prop: proton pack, beige jumpsuit — `ghostbusters`
+- [x] Pulp Fiction — prop: black suit, glowing briefcase — `pulp-fiction`
+- [x] The Big Lebowski — prop: bathrobe, a White Russian (or coffee), bowling ball — `the-big-lebowski`
+- [x] Goodfellas — prop: 1970s suit, nightclub kitchen corridor — `goodfellas`
 - [ ] Taxi Driver — prop: army jacket, a mirror
 - [ ] Casablanca — prop: trench coat and fedora, black and white
 - [ ] Charlie Chaplin silent film — prop: bowler hat, cane, giant factory gears
@@ -235,16 +237,16 @@ Costume-and-set tributes: him in the role's outfit, props and setting, shot with
 - [ ] Top Gun — prop: aviators, flight jacket with patches
 - [ ] Die Hard — prop: tank top, skyscraper air duct
 - [ ] Rocky — prop: grey sweatsuit, museum steps at dawn
-- [ ] Kill Bill — prop: yellow tracksuit, katana
+- [x] Kill Bill — prop: yellow tracksuit, katana — `kill-bill`
 - [ ] John Wick — prop: black suit, a loyal dog
 - [ ] James Bond — prop: tuxedo, martini, gun-barrel framing
 - [ ] Gladiator — prop: armor, arena sand
 - [ ] Braveheart — prop: blue face paint, kilt
 - [ ] The Shining — prop: axe through a door
 - [ ] Willy Wonka (1971) — prop: purple coat, top hat, golden ticket
-- [ ] Up — prop: house lifted by balloons
+- [x] Up — prop: house lifted by balloons — `up`
 - [ ] Wes Anderson (The Grand Budapest Hotel) — prop: pastel symmetry, bellhop uniform
-- [ ] Monty Python and the Holy Grail — prop: coconut halves
+- [x] Monty Python and the Holy Grail — prop: coconut halves — `monty-python-and-the-holy-grail`
 - [ ] E.T. — prop: bicycle flying across the moon
 - [ ] Interstellar — prop: spacesuit, bookshelf tesseract
 - [ ] Dune — prop: stillsuit, desert dunes
@@ -259,7 +261,7 @@ Same rule: his face, the show's costume, set and look.
 - [ ] ⭐ Columbo — prop: rumpled raincoat, cigar, "just one more thing"
 - [ ] Mr. Robot — prop: black hoodie, fsociety mask
 - [ ] The Sopranos — prop: bathrobe, morning newspaper
-- [ ] Doctor Who — prop: sonic screwdriver, blue police box
+- [x] Doctor Who — prop: sonic screwdriver, blue police box — `doctor-who`
 - [ ] Stranger Things — prop: Christmas lights, 1980s bedroom
 - [ ] Game of Thrones — prop: fur cloak, a throne of swords
 - [ ] The Office — prop: "World's Best Boss" mug
