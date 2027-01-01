@@ -1,6 +1,6 @@
 # Gallery styles
 
-Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 233 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
+Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 236 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
 
 **Making one:** 1024 × 1536 (2:3), same head-and-shoulders framing as the everyday portrait (glasses, beard braid), important details away from the edges. Props are welcome. Send the PNG and it gets converted to `public/avatars/<style>.webp` (576 × 864) and added to the gallery list.
 
@@ -55,6 +55,7 @@ Props are suggestions.
 - [x] Warcraft — `warcraft`
 - [x] StarCraft II — `starcraft-ii`
 - [x] Command & Conquer — `command-and-conquer`
+- [x] Fallout (Vault Boy) — `vault-boy`
 
 ## Anime and manga
 
@@ -302,7 +303,7 @@ Added 2027-01-01, not made yet. His face and build in each game's look. An entry
 - [ ] Bloodborne
 - [ ] Like a Dragon (franchise)
 - [ ] Elden Ring / Dark Souls (franchise)
-- [ ] Baldur's Gate 3
+- [x] Baldur's Gate 3 — `baldurs-gate-3`
 - [ ] Cult of the Lamb
 - [ ] Hitman (franchise)
 - [ ] Psychonauts (franchise)
@@ -317,7 +318,7 @@ Added 2027-01-01, not made yet. His face and build in each game's look. An entry
 - [ ] Control
 - [ ] Danganronpa (franchise)
 - [ ] Darkest Dungeon (franchise)
-- [ ] Balatro (joker card)
+- [x] Balatro (joker card) — `balatro`
 - [ ] Dead Space (franchise)
 - [ ] Devil May Cry (franchise)
 - [ ] God of War (franchise)
