@@ -1,6 +1,6 @@
 # Gallery styles
 
-Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 240 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
+Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 242 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
 
 **Making one:** 1024 × 1536 (2:3), same head-and-shoulders framing as the everyday portrait (glasses, beard braid), important details away from the edges. Props are welcome. Send the PNG and it gets converted to `public/avatars/<style>.webp` (576 × 864) and added to the gallery list.
 
@@ -302,7 +302,7 @@ Added 2027-01-01, not made yet. His face and build in each game's look. An entry
 
 - [ ] Deep Rock Galactic
 - [x] Bloodborne — `bloodborne`, plus an Astral Clocktower version — `bloodborne-astral-clocktower`
-- [ ] Like a Dragon (franchise)
+- [x] Like a Dragon (franchise) — `like-a-dragon`
 - [ ] Elden Ring / Dark Souls (franchise)
 - [x] Baldur's Gate 3 — `baldurs-gate-3`
 - [ ] Cult of the Lamb
@@ -314,7 +314,7 @@ Added 2027-01-01, not made yet. His face and build in each game's look. An entry
 - [ ] Skyrim
 - [ ] SteamWorld (franchise)
 - [ ] Plants vs. Zombies (franchise)
-- [ ] Castlevania: Symphony of the Night
+- [x] Castlevania: Symphony of the Night — `castlevania-sotn`
 - [ ] Mega Man X3
 - [ ] Control
 - [ ] Danganronpa (franchise)
