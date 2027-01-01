@@ -1,6 +1,6 @@
 # Gallery styles
 
-Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 189 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
+Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 227 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
 
 **Making one:** 1024 × 1536 (2:3), same head-and-shoulders framing as the everyday portrait (glasses, beard braid), important details away from the edges. Props are welcome. Send the PNG and it gets converted to `public/avatars/<style>.webp` (576 × 864) and added to the gallery list.
 
@@ -34,7 +34,7 @@ Props are suggestions.
 - [x] ⭐ Zelda: Wind Waker cel shading — prop: sail, wind baton — `zelda-wind-waker`
 - [x] Cuphead 1930s cartoon — prop: steaming mug (coffee, of course) — `cuphead`
 - [x] Metal Slug sprite — prop: heavy-machine-gun crate — `metal-slug` (replaced by the game-sprite redraw with the bigger weapon)
-- [x] Monkey Island point-and-click — prop: rubber chicken with a pulley — `monkey-island`
+- [x] Monkey Island point-and-click — prop: rubber chicken with a pulley — `monkey-island` (replaced by the zombie pirate captain version)
 - [x] Super Mario (Nintendo 3D) — prop: question block, star — `super-mario-3d`
 - [x] Animal Crossing villager — prop: bells bag, fishing rod — `animal-crossing`
 - [x] Pokémon trainer card — prop: Poké Ball, badge case — `pokemon-trainer-card`
@@ -144,7 +144,7 @@ Props are suggestions.
 - [x] Seurat pointillism — `seurat-pointillism`
 - [x] Mondrian — `mondrian`
 - [x] Keith Haring — `keith-haring`
-- [ ] Banksy stencil (deferred: the image tool refused both attempts)
+- [x] Banksy stencil — `banksy`
 - [x] Byzantine icon — prop: gold halo — `byzantine-icon`
 - [x] Egyptian profile — prop: hieroglyphs — `egyptian-profile`
 - [x] Greek black-figure amphora — `greek-black-figure`
@@ -205,7 +205,7 @@ Props are suggestions.
 - [x] Comic book cover — prop: "Chaos Coordinator #1" — `comic-book-cover`
 - [x] Trading card — prop: stats panel — `trading-card`
 - [x] Vintage travel poster — `vintage-travel-poster` (replaced by the bolder redraw with the faithful beard)
-- [ ] Polaroid (generated at the instant-film shape; held off the site until there's a 2:3 version that keeps the frame)
+- [x] Polaroid — `polaroid` (the 2:3 redo with the whole instant-film frame and a plain shirt)
 
 ## Neapolitan heritage
 
@@ -239,60 +239,61 @@ Costume-and-set tributes: him in the role's outfit, props and setting, shot with
 - [x] ⭐ Scarface — prop: white suit, "The World Is Yours" globe — `scarface`
 - [x] ⭐ RoboCop — prop: chrome helmet with the visor up — `robocop`
 - [x] ⭐ Blade Runner — prop: neon rain, long coat, origami unicorn — `blade-runner`
-- [ ] The Matrix — prop: black trench coat, tiny sunglasses, red and blue pills
+- [ ] The Matrix — prop: black trench coat, tiny sunglasses, red and blue pills (skipped: overlaps `matrix-code-rain`)
 - [x] Indiana Jones — prop: fedora, whip, golden idol — `indiana-jones`
 - [x] Ghostbusters — prop: proton pack, beige jumpsuit — `ghostbusters`
 - [x] Pulp Fiction — prop: black suit, glowing briefcase — `pulp-fiction`
 - [x] The Big Lebowski — prop: bathrobe, a White Russian (or coffee), bowling ball — `the-big-lebowski`
 - [x] Goodfellas — prop: 1970s suit, nightclub kitchen corridor — `goodfellas`
-- [ ] Taxi Driver — prop: army jacket, a mirror
-- [ ] Casablanca — prop: trench coat and fedora, black and white
-- [ ] Charlie Chaplin silent film — prop: bowler hat, cane, giant factory gears
-- [ ] Metropolis (1927) — prop: Art Deco machine city
-- [ ] Sergio Leone western — prop: poncho, cigarillo, extreme close-up on the eyes
-- [ ] Mad Max: Fury Road — prop: chrome-sprayed grin, war-rig steering wheel
-- [ ] Alien / Aliens — prop: Colonial Marine armor, motion tracker
-- [ ] Jurassic Park — prop: khaki shirt, amber-topped cane
-- [ ] Jaws — prop: fishing boat, a much bigger boat needed
-- [ ] Top Gun — prop: aviators, flight jacket with patches
-- [ ] Die Hard — prop: tank top, skyscraper air duct
-- [ ] Rocky — prop: grey sweatsuit, museum steps at dawn
+- [x] Taxi Driver — prop: army jacket, a mirror — `taxi-driver`
+- [x] Casablanca — prop: trench coat and fedora, black and white — `casablanca`
+- [x] Charlie Chaplin silent film — prop: bowler hat, cane, giant factory gears — `charlie-chaplin`
+- [x] Metropolis (1927) — prop: Art Deco machine city — `metropolis`
+- [x] Sergio Leone western — prop: poncho, cigarillo, extreme close-up on the eyes — `sergio-leone`
+- [x] Mad Max: Fury Road — prop: chrome-sprayed grin, war-rig steering wheel — `mad-max-fury-road`
+- [x] Alien / Aliens — prop: Colonial Marine armor, motion tracker — `aliens`, plus a Xenomorph version — `aliens-xenomorph`
+- [x] Jurassic Park — prop: khaki shirt, amber-topped cane — `jurassic-park`
+- [x] Jaws — prop: fishing boat, a much bigger boat needed — `jaws`
+- [x] Top Gun — prop: aviators, flight jacket with patches — `top-gun`
+- [x] Die Hard — prop: tank top, skyscraper air duct — `die-hard`
+- [x] Rocky — prop: grey sweatsuit, museum steps at dawn — `rocky`
 - [x] Kill Bill — prop: yellow tracksuit, katana — `kill-bill`
-- [ ] John Wick — prop: black suit, a loyal dog
-- [ ] James Bond — prop: tuxedo, martini, gun-barrel framing
-- [ ] Gladiator — prop: armor, arena sand
-- [ ] Braveheart — prop: blue face paint, kilt
-- [ ] The Shining — prop: axe through a door
-- [ ] Willy Wonka (1971) — prop: purple coat, top hat, golden ticket
+- [x] John Wick — prop: black suit, a loyal dog — `john-wick`
+- [x] James Bond — prop: tuxedo, martini, gun-barrel framing — `james-bond`
+- [x] Gladiator — prop: armor, arena sand — `gladiator`
+- [x] Braveheart — prop: blue face paint, kilt — `braveheart`
+- [x] The Shining — prop: axe through a door — `the-shining` (the axe was left out)
+- [x] Willy Wonka (1971) — prop: purple coat, top hat, golden ticket — `willy-wonka`
 - [x] Up — prop: house lifted by balloons — `up`
-- [ ] Wes Anderson (The Grand Budapest Hotel) — prop: pastel symmetry, bellhop uniform
+- [x] Wes Anderson (The Grand Budapest Hotel) — prop: pastel symmetry, bellhop uniform — `grand-budapest-hotel`
 - [x] Monty Python and the Holy Grail — prop: coconut halves — `monty-python-and-the-holy-grail`
-- [ ] E.T. — prop: bicycle flying across the moon
-- [ ] Interstellar — prop: spacesuit, bookshelf tesseract
-- [ ] Dune — prop: stillsuit, desert dunes
-- [ ] Forrest Gump — prop: bench, box of chocolates
+- [x] E.T. — prop: bicycle flying across the moon — `et`
+- [x] Interstellar — prop: spacesuit, bookshelf tesseract — `interstellar`
+- [x] Dune — prop: stillsuit, desert dunes — `dune`
+- [x] Forrest Gump — prop: bench, box of chocolates — `forrest-gump`
 
 ## TV
 
 Same rule: his face, the show's costume, set and look.
 
-- [ ] ⭐ Breaking Bad — prop: pork-pie hat, desert RV
-- [ ] ⭐ Star Trek: The Next Generation — prop: red command uniform, combadge
-- [ ] ⭐ Columbo — prop: rumpled raincoat, cigar, "just one more thing"
-- [ ] Mr. Robot — prop: black hoodie, fsociety mask
-- [ ] The Sopranos — prop: bathrobe, morning newspaper
+- [x] ⭐ Breaking Bad — prop: pork-pie hat, desert RV — `breaking-bad`
+- [x] ⭐ Star Trek: The Next Generation — prop: red command uniform, combadge — `star-trek-tng`
+- [x] ⭐ Columbo — prop: rumpled raincoat, cigar, "just one more thing" — `columbo`
+- [x] Mr. Robot — prop: black hoodie, fsociety mask — `mr-robot`
+- [x] The Sopranos — prop: bathrobe, morning newspaper — `the-sopranos`
 - [x] Doctor Who — prop: sonic screwdriver, blue police box — `doctor-who`
-- [ ] Stranger Things — prop: Christmas lights, 1980s bedroom
-- [ ] Game of Thrones — prop: fur cloak, a throne of swords
-- [ ] The Office — prop: "World's Best Boss" mug
-- [ ] MacGyver — prop: paper clip and duct tape
-- [ ] The X-Files — prop: "I want to believe" poster, flashlight
-- [ ] Twin Peaks — prop: cherry pie, damn fine coffee
+- [x] Stranger Things — prop: Christmas lights, 1980s bedroom — `stranger-things`
+- [x] Game of Thrones — prop: fur cloak, a throne of swords — `game-of-thrones`
+- [x] The Office — prop: "World's Best Boss" mug — `the-office`
+- [x] MacGyver — prop: paper clip and duct tape — `macgyver`
+- [x] The X-Files — prop: "I want to believe" poster, flashlight — `the-x-files`
+- [x] Twin Peaks — prop: cherry pie, damn fine coffee — `twin-peaks`
 
 ## Extras
 
 Images in the gallery beyond the checklist styles.
 
+- [x] Day of the Tentacle: the purple tentacle with his glasses, beard and braid — `day-of-the-tentacle`
 - [x] Street Fighter II costume variants, alongside the Ryu-inspired one — `street-fighter-ii-dhalsim`, `street-fighter-ii-zangief`
 - [x] Argentine historieta stretch goals: Enrique Breccia's Álvar Mayor and Jorge Lucas's Cazador — `alvar-mayor-enrique-breccia`, `cazador-jorge-lucas`
 - [x] The Sims: candidate B chosen over A for its closer match to the game's 3D render look (in the gallery as `the-sims`, trimmed from 3:4 to 2:3)
