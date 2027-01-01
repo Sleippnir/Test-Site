@@ -294,6 +294,48 @@ Same rule: his face, the show's costume, set and look.
 - [x] The X-Files — prop: "I want to believe" poster, flashlight — `the-x-files`
 - [x] Twin Peaks — prop: cherry pie, damn fine coffee — `twin-peaks`
 
+## More games
+
+Added 2027-01-01, not made yet. His face and build in each game's look. An entry marked (franchise) names a series: the best candidate from it gets picked.
+
+- [ ] Deep Rock Galactic
+- [ ] Bloodborne
+- [ ] Like a Dragon (franchise)
+- [ ] Elden Ring / Dark Souls (franchise)
+- [ ] Baldur's Gate 3
+- [ ] Cult of the Lamb
+- [ ] Hitman (franchise)
+- [ ] Psychonauts (franchise)
+- [ ] Resident Evil 4
+- [ ] Killer7
+- [ ] The Witcher (franchise)
+- [ ] Skyrim
+- [ ] SteamWorld (franchise)
+- [ ] Plants vs. Zombies (franchise)
+- [ ] Castlevania: Symphony of the Night
+- [ ] Mega Man X3
+- [ ] Control
+- [ ] Danganronpa (franchise)
+- [ ] Darkest Dungeon (franchise)
+- [ ] Balatro (joker card)
+- [ ] Dead Space (franchise)
+- [ ] Devil May Cry (franchise)
+- [ ] God of War (franchise)
+- [ ] Don't Starve (franchise)
+- [ ] Deus Ex (franchise)
+- [ ] Ace Attorney (franchise)
+- [ ] Half-Life (franchise)
+- [ ] It Takes Two
+- [ ] Viewtiful Joe (franchise)
+- [ ] Mass Effect (franchise)
+- [ ] Monster Hunter (franchise)
+- [ ] Ōkami
+- [ ] PowerWash Simulator
+- [ ] Katamari (franchise)
+- [ ] Warhammer 40,000 (franchise)
+- [ ] inFAMOUS (franchise)
+- [ ] Xenogears
+
 ## Extras
 
 Images in the gallery beyond the checklist styles.
