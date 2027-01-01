@@ -9,7 +9,7 @@ Tick a box when the image is in. ⭐ marks the suggested first picks.
 ## The original 11 (remade at 2:3 with style props)
 
 - [x] Adventure Time
-- [x] Berserk
+- [x] Berserk (replaced by the black-and-white ink redraw with the slab sword)
 - [x] CLAMP
 - [x] Fist of the North Star
 - [x] Gravity Falls
