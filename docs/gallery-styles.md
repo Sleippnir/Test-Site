@@ -294,6 +294,48 @@ Same rule: his face, the show's costume, set and look.
 - [x] The X-Files — prop: "I want to believe" poster, flashlight — `the-x-files`
 - [x] Twin Peaks — prop: cherry pie, damn fine coffee — `twin-peaks`
 
+## More games
+
+Added 2027-01-01, not made yet. His face and build in each game's look.
+
+- [ ] Deep Rock Galactic
+- [ ] Bloodborne
+- [ ] Like a Dragon
+- [ ] Elden Ring / Dark Souls
+- [ ] Baldur's Gate 3
+- [ ] Cult of the Lamb
+- [ ] Hitman
+- [ ] Psychonauts
+- [ ] Resident Evil 4
+- [ ] Killer7
+- [ ] The Witcher
+- [ ] Skyrim
+- [ ] SteamWorld
+- [ ] Plants vs. Zombies
+- [ ] Castlevania: Symphony of the Night
+- [ ] Mega Man X3
+- [ ] Control
+- [ ] Danganronpa
+- [ ] Darkest Dungeon
+- [ ] Balatro (joker card)
+- [ ] Dead Space
+- [ ] Devil May Cry
+- [ ] God of War
+- [ ] Don't Starve
+- [ ] Deus Ex
+- [ ] Ace Attorney
+- [ ] Half-Life
+- [ ] It Takes Two
+- [ ] Viewtiful Joe
+- [ ] Mass Effect
+- [ ] Monster Hunter
+- [ ] Ōkami
+- [ ] PowerWash Simulator
+- [ ] Katamari
+- [ ] Warhammer 40,000
+- [ ] inFAMOUS
+- [ ] Xenogears
+
 ## Extras
 
 Images in the gallery beyond the checklist styles.
