@@ -85,6 +85,7 @@ export const GALLERY = [
   "/avatars/game-boy.webp",
   "/avatars/game-of-thrones.webp",
   "/avatars/ghost-in-the-shell.webp",
+  "/avatars/ghost-of-tsushima.webp",
   "/avatars/ghostbusters.webp",
   "/avatars/gladiator.webp",
   "/avatars/glitch-art.webp",
