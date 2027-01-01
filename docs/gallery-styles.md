@@ -1,6 +1,6 @@
 # Gallery styles
 
-Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 166 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
+Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 169 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
 
 **Making one:** 1024 × 1536 (2:3), same head-and-shoulders framing as the everyday portrait (glasses, beard braid), important details away from the edges. Props are welcome. Send the PNG and it gets converted to `public/avatars/<style>.webp` (576 × 864) and added to the gallery list.
 
@@ -51,6 +51,7 @@ Props are suggestions.
 - [x] Tetris / arcade cabinet bezel — prop: falling blocks — `tetris`
 - [x] Portal — prop: portal gun, companion cube — `portal`
 - [x] Space Invaders / Pac-Man arcade — prop: power pellet — `space-invaders-pac-man`
+- [x] Poppy Playtime toy factory — prop: grabber-hand glove — `poppy-playtime`
 
 ## Anime and manga
 
@@ -96,6 +97,8 @@ Props are suggestions.
 - [x] Wallace & Gromit claymation — prop: cheese, tea — `wallace-and-gromit`
 - [x] Tim Burton stop-motion — prop: stripes — `tim-burton-stop-motion`
 - [x] The Muppets felt puppet — `muppets`
+- [x] The Amazing Digital Circus — prop: jester collar, puzzle cube — `amazing-digital-circus`
+- [x] Hazbin Hotel — prop: demon horns, a fancy teacup — `hazbin-hotel`
 
 ## Comics and strips
 
