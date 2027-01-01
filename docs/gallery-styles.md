@@ -1,6 +1,6 @@
 # Gallery styles
 
-Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 188 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
+Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 189 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
 
 **Making one:** 1024 × 1536 (2:3), same head-and-shoulders framing as the everyday portrait (glasses, beard braid), important details away from the edges. Props are welcome. Send the PNG and it gets converted to `public/avatars/<style>.webp` (576 × 864) and added to the gallery list.
 
@@ -9,7 +9,7 @@ Tick a box when the image is in. ⭐ marks the suggested first picks.
 ## The original 11 (remade at 2:3 with style props)
 
 - [x] Adventure Time
-- [x] Berserk (replaced by the black-and-white ink redraw with the slab sword)
+- [x] Berserk (replaced by the ink redraw with the cloak, armor and slab sword)
 - [x] CLAMP
 - [x] Fist of the North Star
 - [x] Gravity Falls
@@ -99,7 +99,8 @@ Props are suggestions.
 - [x] The Muppets felt puppet — `muppets`
 - [x] The Amazing Digital Circus — prop: jester collar, puzzle cube — `amazing-digital-circus`
 - [x] Hazbin Hotel — prop: demon horns, a fancy teacup — `hazbin-hotel`
-- [x] Megas XLR — `megas-xlr`
+- [x] Megas XLR — `megas-xlr` (replaced by a newer version)
+- [x] Transformers, comic style — `transformers`
 
 ## Comics and strips
 
@@ -195,7 +196,7 @@ Props are suggestions.
 ## Formats
 
 - [x] ⭐ Fileteado porteño — prop: ornate lettering — `fileteado-porteno`
-- [x] Lotería card — `loteria-card`
+- [x] Lotería card — `loteria-card` (the blueprint now shows a software architecture diagram)
 - [x] Tarot card — prop: "The Architect" — `tarot-card`
 - [x] Wild West wanted poster — prop: "for herding cats" — `wild-west-wanted-poster`
 - [x] Postage stamp — `postage-stamp`
