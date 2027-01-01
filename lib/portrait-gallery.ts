@@ -167,6 +167,7 @@ export const GALLERY = [
   "/avatars/one-piece.webp",
   "/avatars/origami-papercraft.webp",
   "/avatars/osamu-tezuka.webp",
+  "/avatars/papercraft.webp",
   "/avatars/patoruzu.webp",
   "/avatars/peanuts.webp",
   "/avatars/pencil-sketch.webp",
