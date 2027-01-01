@@ -1,6 +1,6 @@
 # Gallery styles
 
-Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 233 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
+Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 236 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
 
 **Making one:** 1024 × 1536 (2:3), same head-and-shoulders framing as the everyday portrait (glasses, beard braid), important details away from the edges. Props are welcome. Send the PNG and it gets converted to `public/avatars/<style>.webp` (576 × 864) and added to the gallery list.
 
@@ -55,6 +55,7 @@ Props are suggestions.
 - [x] Warcraft — `warcraft`
 - [x] StarCraft II — `starcraft-ii`
 - [x] Command & Conquer — `command-and-conquer`
+- [x] Fallout (Vault Boy) — `vault-boy`
 
 ## Anime and manga
 
@@ -302,7 +303,7 @@ Added 2027-01-01, not made yet. His face and build in each game's look. An entry
 - [ ] Bloodborne
 - [ ] Like a Dragon (franchise)
 - [ ] Elden Ring / Dark Souls (franchise)
-- [ ] Baldur's Gate 3
+- [x] Baldur's Gate 3 — `baldurs-gate-3`
 - [ ] Cult of the Lamb
 - [ ] Hitman (franchise)
 - [ ] Psychonauts (franchise)
@@ -317,7 +318,7 @@ Added 2027-01-01, not made yet. His face and build in each game's look. An entry
 - [ ] Control
 - [ ] Danganronpa (franchise)
 - [ ] Darkest Dungeon (franchise)
-- [ ] Balatro (joker card)
+- [x] Balatro (joker card) — `balatro`
 - [ ] Dead Space (franchise)
 - [ ] Devil May Cry (franchise)
 - [ ] God of War (franchise)
@@ -335,6 +336,20 @@ Added 2027-01-01, not made yet. His face and build in each game's look. An entry
 - [ ] Warhammer 40,000 (franchise)
 - [ ] inFAMOUS (franchise)
 - [ ] Xenogears
+
+## Revisions
+
+Proposed 2027-01-01 after a blind readability review: these nine did not read as their source. Each keeps his own face, glasses, beard and braid, and build; the changes are limited to style, setting, props and wardrobe. The cues were checked against the full-size images and the sources. A revision keeps its file name.
+
+- [ ] Patoruzú — `patoruzu`: keep the Patagonian steppe, lake and snowy mountains and the vintage comic-page print. Add the estancia: a ranch house, sheep or an oil derrick on the steppe. Dress him in the strip's yellow poncho, rolled-up trousers, ojotas and boleadoras at the belt, in place of the red neckerchief, and drop the rail fence (both read as a Western). Add a speech balloon with "¡Ahijuna!", "¡Huija!" or "¡Canejo!".
+- [ ] Cazador — `cazador-jorge-lucas`: keep the coarse, scratchy ink, the grin and the purple headband. Turn the cross on the headband upside down (his emblem is the inverted cross). Set it at an abandoned church on the outskirts of Buenos Aires in place of the generic industrial skyline. Add a prop: an oversized automatic revolver, a machine gun or knives. Optional: black-and-white art, like the first seven issues.
+- [ ] El Eternauta — `el-eternauta`: keep the snowy Buenos Aires street, the round falling flakes and the breathing hose. Replace the clear fishbowl helmet with the comic's flat, diving-style mask on a home-sewn insulating suit. Show the rifle in his hands, not just its strap. Make the flakes faintly luminescent. Use one of the story's locations (Avenida General Paz, the Monumental stadium, the Plaza Italia subway entrance, or the Congress under a dome) in place of the obelisk, and the realistic 1950s comic-strip rendering in place of engraving-style hatching. Optional: a cascarudo (giant beetle) in the background.
+- [ ] The Amazing Digital Circus — `amazing-digital-circus`: keep the big-top interior, the checkered floor, the jester ruff and the harlequin diamonds. Render it in the show's simpler, plasticky early-2000s pre-rendered CG look in place of the high-gloss finish. Replace the floating puzzle cube and the puzzle-piece emblem, which have no basis in the show. Show a stage or the circus grounds beyond the arches, and add the title lettering (red, yellow and blue, with white dots on "Circus").
+- [ ] 1990s Disney 2D animation — `disney-1990s-2d`: set it in the world of one named Disney Renaissance film (1989–1999), such as the Beauty and the Beast village or castle, Aladdin's Agrabah or Notre Dame, with wardrobe from that world, in place of the generic tavern. Keep the hand-drawn feature-film look, without the muted, watercolor-soft background that reads as Studio Ghibli.
+- [ ] The Sopranos — `the-sopranos`: keep the bathrobe, the ribbed undershirt and the morning newspaper. Add the series logo (a pistol as the "r"), or a recognizable location: the Satriale's Pork Store front, the Bada Bing! sign, or the New Jersey Turnpike tollbooth from the opening credits.
+- [ ] 1990s office clip art — `1990s-office-clip-art`: keep the handshake and the SYNERGY wordmark. Simplify to the era's technical look: simple line art with fewer details, or a low-resolution bitmap or WMF-style vector. Place it in a 1990s office document, such as a newsletter page or a presentation slide with a period title.
+- [ ] Chalkboard drawing — `chalkboard-drawing`: draw it on an actual board, a black or dark green board surface with a chalk tray holding an eraser and chalk sticks, in place of the dark paper. Keep the colored chalk strokes. Add chalk lettering, or a classroom or restaurant specials-board context.
+- [ ] Mortal Kombat — `mortal-kombat`: based on the most recent Mortal Kombat game, not the 1992 digitized sprites, so no pixelation: render the arch, torches and red fog in the same high-detail look as him, in place of the pixel-mosaic backdrop. Add more recognizable detail from that game: the dragon logo, one of its stages, or fight-screen elements such as health bars with fighter names.
 
 ## Extras
 
