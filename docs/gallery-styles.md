@@ -1,6 +1,6 @@
 # Gallery styles
 
-Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 188 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
+Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 189 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
 
 **Making one:** 1024 × 1536 (2:3), same head-and-shoulders framing as the everyday portrait (glasses, beard braid), important details away from the edges. Props are welcome. Send the PNG and it gets converted to `public/avatars/<style>.webp` (576 × 864) and added to the gallery list.
 
@@ -9,7 +9,7 @@ Tick a box when the image is in. ⭐ marks the suggested first picks.
 ## The original 11 (remade at 2:3 with style props)
 
 - [x] Adventure Time
-- [x] Berserk (replaced by the black-and-white ink redraw with the slab sword)
+- [x] Berserk (replaced by the ink redraw with the cloak, armor and slab sword)
 - [x] CLAMP
 - [x] Fist of the North Star
 - [x] Gravity Falls
@@ -99,7 +99,8 @@ Props are suggestions.
 - [x] The Muppets felt puppet — `muppets`
 - [x] The Amazing Digital Circus — prop: jester collar, puzzle cube — `amazing-digital-circus`
 - [x] Hazbin Hotel — prop: demon horns, a fancy teacup — `hazbin-hotel`
-- [x] Megas XLR — `megas-xlr`
+- [x] Megas XLR — `megas-xlr` (replaced by a newer version)
+- [x] Transformers, comic style — `transformers`
 
 ## Comics and strips
 
@@ -195,7 +196,7 @@ Props are suggestions.
 ## Formats
 
 - [x] ⭐ Fileteado porteño — prop: ornate lettering — `fileteado-porteno`
-- [x] Lotería card — `loteria-card`
+- [x] Lotería card — `loteria-card` (the blueprint now shows a software architecture diagram)
 - [x] Tarot card — prop: "The Architect" — `tarot-card`
 - [x] Wild West wanted poster — prop: "for herding cats" — `wild-west-wanted-poster`
 - [x] Postage stamp — `postage-stamp`
@@ -205,6 +206,25 @@ Props are suggestions.
 - [x] Trading card — prop: stats panel — `trading-card`
 - [x] Vintage travel poster — `vintage-travel-poster` (replaced by the bolder redraw with the faithful beard)
 - [ ] Polaroid (generated at the instant-film shape; held off the site until there's a 2:3 version that keeps the frame)
+
+## Neapolitan heritage
+
+Portraits from his Neapolitan side, companions to the Argentine ones (Fileteado porteño, Mafalda, El Eternauta, Patoruzú, Nippur de Lagash, Molina Campos, Quinquela Martín, Xul Solar, the historietas).
+
+- [ ] Carte napoletane — prop: a Re di Denari (King of Coins) card, with the flat woodcut colors and card frame
+- [ ] Tombola / La Smorfia card — prop: one number and its illustrated figure
+- [ ] Pompeii fresco — prop: Pompeian red wall, in the manner of the Terentius Neo portrait
+- [ ] Neapolitan Baroque tenebrism (Caravaggio and Ribera in Naples) — prop: candle-lit darkness
+- [ ] Gouache napoletana — prop: Vesuvius smoking over the bay
+- [ ] Presepe napoletano terracotta figure — prop: a San Gregorio Armeno market stall
+- [ ] Capodimonte porcelain figurine
+- [ ] Maiolica tiles, like the Santa Chiara cloister
+- [ ] Pulcinella (commedia dell'arte) — prop: white smock, black half-mask, tall hat
+- [ ] 1950s Italian film poster, Totò era
+- [ ] Quartieri Spagnoli mural — prop: sky-blue jersey (Naples and Argentina in one wall)
+- [ ] Neapolitan street-art portrait, in the manner of the city's large hyperreal murals
+
+Props that say Naples in any style: a red cornicello, a flip coffee pot (cuccuma), a pizza peel by a wood-fired oven, a Vespa, laundry lines across a vicolo, Vesuvius behind him.
 
 ## Movies
 

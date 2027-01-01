@@ -177,6 +177,7 @@ export const GALLERY = [
   "/avatars/tintin-ligne-claire.webp",
   "/avatars/trading-card.webp",
   "/avatars/traditional-tattoo-flash.webp",
+  "/avatars/transformers.webp",
   "/avatars/tron-neon.webp",
   "/avatars/ukiyo-e-hokusai.webp",
   "/avatars/undertale-earthbound.webp",
