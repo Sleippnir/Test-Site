@@ -206,6 +206,25 @@ Props are suggestions.
 - [x] Vintage travel poster — `vintage-travel-poster` (replaced by the bolder redraw with the faithful beard)
 - [ ] Polaroid (generated at the instant-film shape; held off the site until there's a 2:3 version that keeps the frame)
 
+## Neapolitan heritage
+
+Portraits from his Neapolitan side, companions to the Argentine ones (Fileteado porteño, Mafalda, El Eternauta, Patoruzú, Nippur de Lagash, Molina Campos, Quinquela Martín, Xul Solar, the historietas).
+
+- [ ] Carte napoletane — prop: a Re di Denari (King of Coins) card, with the flat woodcut colors and card frame
+- [ ] Tombola / La Smorfia card — prop: one number and its illustrated figure
+- [ ] Pompeii fresco — prop: Pompeian red wall, in the manner of the Terentius Neo portrait
+- [ ] Neapolitan Baroque tenebrism (Caravaggio and Ribera in Naples) — prop: candle-lit darkness
+- [ ] Gouache napoletana — prop: Vesuvius smoking over the bay
+- [ ] Presepe napoletano terracotta figure — prop: a San Gregorio Armeno market stall
+- [ ] Capodimonte porcelain figurine
+- [ ] Maiolica tiles, like the Santa Chiara cloister
+- [ ] Pulcinella (commedia dell'arte) — prop: white smock, black half-mask, tall hat
+- [ ] 1950s Italian film poster, Totò era
+- [ ] Quartieri Spagnoli mural — prop: sky-blue jersey (Naples and Argentina in one wall)
+- [ ] Neapolitan street-art portrait, in the manner of the city's large hyperreal murals
+
+Props that say Naples in any style: a red cornicello, a flip coffee pot (cuccuma), a pizza peel by a wood-fired oven, a Vespa, laundry lines across a vicolo, Vesuvius behind him.
+
 ## Movies
 
 Costume-and-set tributes: him in the role's outfit, props and setting, shot with the film's cinematography (lighting, color grade, lens, film grain). Always his own face, never the actor's.
