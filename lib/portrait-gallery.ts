@@ -145,6 +145,7 @@ export const GALLERY = [
   "/avatars/mazinger-z.webp",
   "/avatars/medieval-illuminated-manuscript.webp",
   "/avatars/megas-xlr.webp",
+  "/avatars/metal-gear-solid-action.webp",
   "/avatars/metal-gear-solid-salute.webp",
   "/avatars/metal-gear-solid.webp",
   "/avatars/metal-slug.webp",
