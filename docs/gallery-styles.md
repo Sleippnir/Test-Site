@@ -1,6 +1,6 @@
 # Gallery styles
 
-Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 268 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
+Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 270 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
 
 **Making one:** 1024 × 1536 (2:3), same head-and-shoulders framing as the everyday portrait (glasses, beard braid), important details away from the edges. Props are welcome. Send the PNG and it gets converted to `public/avatars/<category>_<source>_<content>.webp` (576 × 864) and added to the gallery list; names follow [naming.md](naming.md).
 
@@ -24,14 +24,14 @@ Tick a box when the image is in. ⭐ marks the suggested first picks.
 
 Props are suggestions.
 
-- [x] ⭐ 8-bit NES sprite — prop: NES controller, 1-up mushroom — `game_8-bit-nes_controller-mushroom`
-- [x] Game Boy, four shades of green — prop: Game Boy, link cable — `game_game-boy_four-shade-green`
+- [x] ⭐ 8-bit NES sprite — prop: NES controller, 1-up mushroom — `game_8-bit-nes_controller-mushroom` (hands fixed 2027-01-02)
+- [x] Game Boy, four shades of green — prop: Game Boy, link cable — `game_game-boy_four-shade-green` (hands fixed 2027-01-02)
 - [x] ⭐ 16-bit JRPG dialogue portrait (SNES era) — prop: sword, potion — `game_16-bit-jrpg_adventurer-library-potion`
 - [x] Street Fighter II character select — prop: fireball between the hands — `game_street-fighter-ii_ryu-headband-gi`
 - [x] Mortal Kombat digitized fighter — prop: "FINISH HIM" text, dragon logo pin — `game_mortal-kombat_fighter-arch-torches`
-- [x] Doom status-bar face — prop: keycard, the health percentage — `game_doom_marine-plasma-rifle-hell`, plus a classic box-art poster version — `game_doom_box-art-poster`
+- [x] Doom status-bar face — prop: keycard, the health percentage — `game_doom_marine-plasma-rifle-hell`, plus a classic box-art poster version — `game_doom_box-art-poster` (hands fixed 2027-01-02)
 - [x] PS1 low-poly — prop: memory card, a slightly wobbly texture — `game_ps1-low-poly_memory-card`
-- [x] ⭐ Zelda: Wind Waker cel shading — prop: sail, wind baton — `game_zelda-wind-waker_wind-baton-sail`
+- [x] ⭐ Zelda: Wind Waker cel shading — prop: sail, wind baton — `game_zelda-wind-waker_wind-baton-sail` (hands fixed 2027-01-02)
 - [x] Cuphead 1930s cartoon — prop: steaming mug (coffee, of course) — `game_cuphead_1930s-coffee-mug`
 - [x] Metal Slug sprite — prop: heavy-machine-gun crate — `game_metal-slug_heavy-machine-gun-sprite` (replaced by the game-sprite redraw with the bigger weapon)
 - [x] Monkey Island point-and-click — prop: rubber chicken with a pulley — `game_monkey-island_zombie-pirate-captain` (replaced by the zombie pirate captain version)
@@ -40,7 +40,7 @@ Props are suggestions.
 - [x] Pokémon trainer card — prop: Poké Ball, badge case — `game_pokemon_trainer-card-pokeball` (hands fixed 2027-01-02)
 - [x] Undertale / EarthBound pixel — prop: dialogue box — `game_undertale-earthbound_you-feel-determined`
 - [x] Stardew Valley farmer — prop: watering can, coffee — `game_stardew-valley_watering-can-coffee`
-- [x] Hades painterly — prop: glowing boon — `game_hades_laurel-glowing-boon`
+- [x] Hades painterly — prop: glowing boon — `game_hades_laurel-glowing-boon` (hands fixed 2027-01-02)
 - [x] Disco Elysium oil-paint portrait — prop: tie on the head — `game_disco-elysium_tie-headband-rain`
 - [x] Borderlands cel-shaded — prop: loot chest — `game_borderlands_vault-hunter-gadget`
 - [x] Team Fortress 2 painterly — prop: wrench, sandvich — `game_team-fortress-2_engineer-wrench-sandvich`
@@ -57,7 +57,7 @@ Props are suggestions.
 - [x] Command & Conquer — `game_command-and-conquer_visor-peace-through-power`
 - [x] Fallout (Vault Boy) — `game_fallout_vault-boy-thumbs-up`
 - [x] Ghost of Tsushima — `game_ghost-of-tsushima_samurai-oni-mask`
-- [x] Duke Nukem — `game_duke-nukem_bandoliers-mushroom-cloud`
+- [x] Duke Nukem — `game_duke-nukem_bandoliers-mushroom-cloud` (hands fixed 2027-01-02)
 - [x] Metal Gear Solid — `game_metal-gear-solid_ink-red-stripe-pistol`, plus a salute version — `game_metal-gear-solid_salute-beret-eyepatch` and an ink action version — `game_metal-gear-solid_ink-action-aim`
 - [x] No More Heroes — `game_no-more-heroes_beam-katana-motel`
 
@@ -106,7 +106,7 @@ Props are suggestions.
 - [x] Tim Burton stop-motion — prop: stripes — `cartoon_tim-burton_stop-motion-goblet`
 - [x] The Muppets felt puppet — `tv_muppets_felt-puppet-stage`
 - [x] The Amazing Digital Circus — prop: jester collar, puzzle cube — `cartoon_amazing-digital-circus_jester-big-top`
-- [x] Hazbin Hotel — prop: demon horns, a fancy teacup — `cartoon_hazbin-hotel_red-suit-teacup`
+- [x] Hazbin Hotel — prop: demon horns, a fancy teacup — `cartoon_hazbin-hotel_red-suit-teacup` (hands fixed 2027-01-02)
 - [x] Megas XLR — `cartoon_megas-xlr_mech-junkyard` (replaced by a newer version)
 - [x] Transformers, comic style — `comic_transformers_covenant-of-primus`
 
@@ -156,7 +156,7 @@ Props are suggestions.
 - [x] Mondrian — `art_mondrian_primary-grid`
 - [x] Keith Haring — `art_keith-haring_yellow-outline`
 - [x] Banksy stencil — `art_banksy_stencil-rose-wall`
-- [x] Byzantine icon — prop: gold halo — `art_byzantine-icon_gold-halo-book`
+- [x] Byzantine icon — prop: gold halo — `art_byzantine-icon_gold-halo-book` (hands fixed 2027-01-02)
 - [x] Egyptian profile — prop: hieroglyphs — `art_egyptian-art_profile-hieroglyphs`
 - [x] Greek black-figure amphora — `art_greek-black-figure_amphora-profile`
 - [x] Medieval illuminated manuscript — `art_illuminated-manuscript_scribe-gold-initial`
@@ -275,7 +275,7 @@ Costume-and-set tributes: him in the role's outfit, props and setting, shot with
 - [x] Gladiator — prop: armor, arena sand — `movie_gladiator_colosseum-armor`
 - [x] Braveheart — prop: blue face paint, kilt — `movie_braveheart_woad-kilt-sword`
 - [x] The Shining — prop: axe through a door — `movie_the-shining_door-breakthrough` (the axe was left out)
-- [x] Willy Wonka (1971) — prop: purple coat, top hat, golden ticket — `movie_willy-wonka_golden-ticket`
+- [x] Willy Wonka (1971) — prop: purple coat, top hat, golden ticket — `movie_willy-wonka_golden-ticket` (hands fixed 2027-01-02)
 - [x] Up — prop: house lifted by balloons — `movie_up_balloons-bow-tie`
 - [x] Wes Anderson (The Grand Budapest Hotel) — prop: pastel symmetry, bellhop uniform — `movie_grand-budapest-hotel_concierge-bell`
 - [x] Monty Python and the Holy Grail — prop: coconut halves — `movie_monty-python-holy-grail_king-arthur-coconuts`
@@ -308,7 +308,7 @@ Added 2027-01-01; ticked entries are in the gallery. His face and build in each 
 - [x] Deep Rock Galactic — `game_deep-rock-galactic_dwarf-miner-lava`
 - [x] Bloodborne — `game_bloodborne_hunter-saw-cleaver`, plus an Astral Clocktower version — `game_bloodborne_astral-clocktower-throne`
 - [x] Like a Dragon (franchise) — `game_like-a-dragon_mini-4wd-hobby-shop` (replaced by a version with the extra fingers on the car hand fixed)
-- [ ] Elden Ring / Dark Souls (franchise)
+- [x] Elden Ring / Dark Souls (franchise) — `game_dark-souls_sun-tabard-praise-pose`
 - [x] Baldur's Gate 3 — `game_baldurs-gate-3_wizard-d20-spellbook`
 - [x] Cult of the Lamb — `game_cult-of-the-lamb_lamb-red-crown`
 - [x] Hitman (franchise) — `game_hitman_fiber-wire-red-tie`
@@ -318,13 +318,13 @@ Added 2027-01-01; ticked entries are in the gallery. His face and build in each 
 - [ ] The Witcher (franchise)
 - [x] Skyrim — `game_skyrim_dragonborn-iron-helmet`
 - [x] SteamWorld (franchise) — `game_steamworld_steambot-miner-pickaxe`
-- [x] Plants vs. Zombies (franchise) — `game_plants-vs-zombies_crazy-dave-saucepan`
+- [x] Plants vs. Zombies (franchise) — `game_plants-vs-zombies_crazy-dave-saucepan` (hands fixed 2027-01-02)
 - [x] Castlevania: Symphony of the Night — `game_castlevania-sotn_silver-hair-sword-moon`
 - [ ] Mega Man X3
 - [ ] Control
 - [x] Danganronpa (franchise) — `game_danganronpa_monokuma-trial-room`
 - [ ] Darkest Dungeon (franchise)
-- [x] Balatro (joker card) — `game_balatro_orchestrator-joker-card`
+- [x] Balatro (joker card) — `game_balatro_orchestrator-joker-card` (hands fixed 2027-01-02)
 - [ ] Dead Space (franchise)
 - [ ] Devil May Cry (franchise)
 - [ ] God of War (franchise)
@@ -332,12 +332,12 @@ Added 2027-01-01; ticked entries are in the gallery. His face and build in each 
 - [ ] Deus Ex (franchise)
 - [x] Ace Attorney (franchise) — `game_ace-attorney_prosecutor-pointing`
 - [x] Half-Life (franchise) — `game_half-life_hev-suit-crowbar`
-- [x] It Takes Two — `game_it-takes-two_toy-doll-vacuum`
+- [x] It Takes Two — `game_it-takes-two_toy-doll-vacuum` (hands fixed 2027-01-02)
 - [x] Viewtiful Joe (franchise) — `game_viewtiful-joe_v-helmet-film-strip`
 - [x] Mass Effect (franchise) — `game_mass-effect_n7-armor-omni-tool` (a 2:3 crop centered on him, from a 16:9 squad shot)
 - [ ] Monster Hunter (franchise)
 - [ ] Ōkami
-- [ ] PowerWash Simulator
+- [x] PowerWash Simulator — `game_powerwash-simulator_pressure-washer-peace-sign`
 - [x] Katamari (franchise) — `game_katamari_king-of-all-cosmos`
 - [ ] Warhammer 40,000 (franchise)
 - [x] inFAMOUS (franchise) — `game_infamous_karma-lightning`
@@ -378,6 +378,6 @@ Proposed 2027-01-01 after a blind readability review: these nine did not read as
 Images in the gallery beyond the checklist styles.
 
 - [x] Day of the Tentacle: the purple tentacle with his glasses, beard and braid — `game_day-of-the-tentacle_purple-tentacle`
-- [x] Street Fighter II costume variants, alongside the Ryu-inspired one — `game_street-fighter-ii_dhalsim-skull-necklace`, `game_street-fighter-ii_zangief-mohawk`
+- [x] Street Fighter II costume variants, alongside the Ryu-inspired one — `game_street-fighter-ii_dhalsim-skull-necklace`, `game_street-fighter-ii_zangief-mohawk` (hands fixed 2027-01-02)
 - [x] Argentine historieta stretch goals: Enrique Breccia's Álvar Mayor and Jorge Lucas's Cazador — `comic_alvar-mayor_wide-hat-poncho-ink`, `comic_cazador_inverted-cross-gun`
 - [x] The Sims: candidate B chosen over A for its closer match to the game's 3D render look (in the gallery as `game_the-sims_plumbob-living-room`, trimmed from 3:4 to 2:3)
