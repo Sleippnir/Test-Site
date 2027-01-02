@@ -13,6 +13,8 @@ game_metal-gear-solid_salute-beret-eyepatch.webp
 
 The original and the deployed file share the same stem; only the extension differs (`….png` in the package, `….webp` on the site). A replacement keeps the stem unless its content changes.
 
+Every new file is renamed to this structure as soon as it arrives, before anything else is done with it, including references and candidates that never reach the site.
+
 ## Categories
 
 | Category | For |
