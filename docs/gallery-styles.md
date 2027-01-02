@@ -340,7 +340,7 @@ Added 2027-01-01; ticked entries are in the gallery. His face and build in each 
 - [x] PowerWash Simulator — `game_powerwash-simulator_pressure-washer-peace-sign`
 - [x] Katamari (franchise) — `game_katamari_king-of-all-cosmos`
 - [x] Warhammer 40,000 (franchise) — `game_warhammer-40k_emperor-of-mankind-miniature`
-- [x] inFAMOUS (franchise) — `game_infamous_karma-lightning`
+- [x] inFAMOUS (franchise) — `game_infamous_karma-lightning` (hands fixed 2027-01-02)
 - [ ] Xenogears
 - [x] LittleBigPlanet (franchise) — `game_littlebigplanet_sackboy-knit`
 - [x] Tearaway — `game_tearaway_paper-messenger`
