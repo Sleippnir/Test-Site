@@ -1,6 +1,6 @@
 # Gallery styles
 
-Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 263 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
+Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 266 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
 
 **Making one:** 1024 × 1536 (2:3), same head-and-shoulders framing as the everyday portrait (glasses, beard braid), important details away from the edges. Props are welcome. Send the PNG and it gets converted to `public/avatars/<category>_<source>_<content>.webp` (576 × 864) and added to the gallery list; names follow [naming.md](naming.md).
 
@@ -312,12 +312,12 @@ Added 2027-01-01, not made yet. His face and build in each game's look. An entry
 - [x] Baldur's Gate 3 — `game_baldurs-gate-3_wizard-d20-spellbook`
 - [x] Cult of the Lamb — `game_cult-of-the-lamb_lamb-red-crown`
 - [x] Hitman (franchise) — `game_hitman_fiber-wire-red-tie`
-- [ ] Psychonauts (franchise)
+- [x] Psychonauts (franchise) — `game_psychonauts_goggles-psychic-pose`
 - [ ] Resident Evil 4
 - [x] Killer7 — `game_killer7_suit-pistol-flat-shadows`
 - [ ] The Witcher (franchise)
 - [ ] Skyrim
-- [ ] SteamWorld (franchise)
+- [x] SteamWorld (franchise) — `game_steamworld_steambot-miner-pickaxe`
 - [ ] Plants vs. Zombies (franchise)
 - [x] Castlevania: Symphony of the Night — `game_castlevania-sotn_silver-hair-sword-moon`
 - [ ] Mega Man X3
@@ -333,7 +333,7 @@ Added 2027-01-01, not made yet. His face and build in each game's look. An entry
 - [x] Ace Attorney (franchise) — `game_ace-attorney_prosecutor-pointing`
 - [x] Half-Life (franchise) — `game_half-life_hev-suit-crowbar`
 - [x] It Takes Two — `game_it-takes-two_toy-doll-vacuum`
-- [ ] Viewtiful Joe (franchise)
+- [x] Viewtiful Joe (franchise) — `game_viewtiful-joe_v-helmet-film-strip`
 - [x] Mass Effect (franchise) — `game_mass-effect_n7-armor-omni-tool` (a 2:3 crop centered on him, from a 16:9 squad shot)
 - [ ] Monster Hunter (franchise)
 - [ ] Ōkami
