@@ -1,6 +1,6 @@
 # Gallery styles
 
-Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 260 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
+Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 268 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
 
 **Making one:** 1024 × 1536 (2:3), same head-and-shoulders framing as the everyday portrait (glasses, beard braid), important details away from the edges. Props are welcome. Send the PNG and it gets converted to `public/avatars/<category>_<source>_<content>.webp` (576 × 864) and added to the gallery list; names follow [naming.md](naming.md).
 
@@ -37,7 +37,7 @@ Props are suggestions.
 - [x] Monkey Island point-and-click — prop: rubber chicken with a pulley — `game_monkey-island_zombie-pirate-captain` (replaced by the zombie pirate captain version)
 - [x] Super Mario (Nintendo 3D) — prop: question block, star — `game_super-mario_star-question-block`
 - [x] Animal Crossing villager — prop: bells bag, fishing rod — `game_animal-crossing_villager-fishing-rod`
-- [x] Pokémon trainer card — prop: Poké Ball, badge case — `game_pokemon_trainer-card-pokeball`
+- [x] Pokémon trainer card — prop: Poké Ball, badge case — `game_pokemon_trainer-card-pokeball` (hands fixed 2027-01-02)
 - [x] Undertale / EarthBound pixel — prop: dialogue box — `game_undertale-earthbound_you-feel-determined`
 - [x] Stardew Valley farmer — prop: watering can, coffee — `game_stardew-valley_watering-can-coffee`
 - [x] Hades painterly — prop: glowing boon — `game_hades_laurel-glowing-boon`
@@ -267,7 +267,7 @@ Costume-and-set tributes: him in the role's outfit, props and setting, shot with
 - [x] Jurassic Park — prop: khaki shirt, amber-topped cane — `movie_jurassic-park_safari-hat-amber-cane`
 - [x] Jaws — `movie_jaws_shark-poster`: his own poster parody, the shark wearing his glasses, beard and braid (in place of the fishing-boat idea)
 - [x] Top Gun — prop: aviators, flight jacket with patches — `movie_top-gun_flight-jacket-aviators`
-- [x] Die Hard — prop: tank top, skyscraper air duct — `movie_die-hard_air-duct-lighter`
+- [x] Die Hard — prop: tank top, skyscraper air duct — `movie_die-hard_air-duct-lighter` (hands fixed 2027-01-02)
 - [x] Rocky — prop: grey sweatsuit, museum steps at dawn — `movie_rocky_steps-fists-up`
 - [x] Kill Bill — prop: yellow tracksuit, katana — `movie_kill-bill_pai-mei-white-beard`
 - [x] John Wick — prop: black suit, a loyal dog — `movie_john-wick_suit-pit-bull`
@@ -295,7 +295,7 @@ Same rule: his face, the show's costume, set and look.
 - [x] The Sopranos — prop: bathrobe, morning newspaper — `tv_the-sopranos_bathrobe-newspaper`
 - [x] Doctor Who — prop: sonic screwdriver, blue police box — `tv_doctor-who_scarf-sonic-tardis`
 - [x] Stranger Things — prop: Christmas lights, 1980s bedroom — `tv_stranger-things_alphabet-lights`
-- [x] Game of Thrones — prop: fur cloak, a throne of swords — `tv_game-of-thrones_iron-throne-fur`
+- [x] Game of Thrones — prop: fur cloak, a throne of swords — `tv_game-of-thrones_iron-throne-fur` (hands fixed 2027-01-02)
 - [x] The Office — prop: "World's Best Boss" mug — `tv_the-office_worlds-best-boss-mug`
 - [x] MacGyver — prop: paper clip and duct tape — `tv_macgyver_paperclip-duct-tape`
 - [x] The X-Files — prop: "I want to believe" poster, flashlight — `tv_the-x-files_flashlight-i-want-to-believe`
@@ -307,22 +307,22 @@ Added 2027-01-01, not made yet. His face and build in each game's look. An entry
 
 - [x] Deep Rock Galactic — `game_deep-rock-galactic_dwarf-miner-lava`
 - [x] Bloodborne — `game_bloodborne_hunter-saw-cleaver`, plus an Astral Clocktower version — `game_bloodborne_astral-clocktower-throne`
-- [x] Like a Dragon (franchise) — `game_like-a-dragon_mini-4wd-hobby-shop`
+- [x] Like a Dragon (franchise) — `game_like-a-dragon_mini-4wd-hobby-shop` (replaced by a version with the extra fingers on the car hand fixed)
 - [ ] Elden Ring / Dark Souls (franchise)
 - [x] Baldur's Gate 3 — `game_baldurs-gate-3_wizard-d20-spellbook`
 - [x] Cult of the Lamb — `game_cult-of-the-lamb_lamb-red-crown`
-- [ ] Hitman (franchise)
-- [ ] Psychonauts (franchise)
+- [x] Hitman (franchise) — `game_hitman_fiber-wire-red-tie`
+- [x] Psychonauts (franchise) — `game_psychonauts_goggles-psychic-pose`
 - [ ] Resident Evil 4
 - [x] Killer7 — `game_killer7_suit-pistol-flat-shadows`
 - [ ] The Witcher (franchise)
-- [ ] Skyrim
-- [ ] SteamWorld (franchise)
-- [ ] Plants vs. Zombies (franchise)
+- [x] Skyrim — `game_skyrim_dragonborn-iron-helmet`
+- [x] SteamWorld (franchise) — `game_steamworld_steambot-miner-pickaxe`
+- [x] Plants vs. Zombies (franchise) — `game_plants-vs-zombies_crazy-dave-saucepan`
 - [x] Castlevania: Symphony of the Night — `game_castlevania-sotn_silver-hair-sword-moon`
 - [ ] Mega Man X3
 - [ ] Control
-- [ ] Danganronpa (franchise)
+- [x] Danganronpa (franchise) — `game_danganronpa_monokuma-trial-room`
 - [ ] Darkest Dungeon (franchise)
 - [x] Balatro (joker card) — `game_balatro_orchestrator-joker-card`
 - [ ] Dead Space (franchise)
@@ -331,9 +331,9 @@ Added 2027-01-01, not made yet. His face and build in each game's look. An entry
 - [x] Don't Starve (franchise) — `game_dont-starve_torch-campfire`
 - [ ] Deus Ex (franchise)
 - [x] Ace Attorney (franchise) — `game_ace-attorney_prosecutor-pointing`
-- [ ] Half-Life (franchise)
+- [x] Half-Life (franchise) — `game_half-life_hev-suit-crowbar`
 - [x] It Takes Two — `game_it-takes-two_toy-doll-vacuum`
-- [ ] Viewtiful Joe (franchise)
+- [x] Viewtiful Joe (franchise) — `game_viewtiful-joe_v-helmet-film-strip`
 - [x] Mass Effect (franchise) — `game_mass-effect_n7-armor-omni-tool` (a 2:3 crop centered on him, from a 16:9 squad shot)
 - [ ] Monster Hunter (franchise)
 - [ ] Ōkami
