@@ -309,7 +309,7 @@ Added 2027-01-01; ticked entries are in the gallery. His face and build in each 
 - [x] Bloodborne — `game_bloodborne_hunter-saw-cleaver`, plus an Astral Clocktower version — `game_bloodborne_astral-clocktower-throne`
 - [x] Like a Dragon (franchise) — `game_like-a-dragon_mini-4wd-hobby-shop` (replaced by a version with the extra fingers on the car hand fixed)
 - [x] Elden Ring / Dark Souls (franchise) — `game_dark-souls_sun-tabard-praise-pose`
-- [x] Baldur's Gate 3 — `game_baldurs-gate-3_wizard-d20-spellbook`
+- [x] Baldur's Gate 3 — `game_baldurs-gate-3_wizard-d20-spellbook` (hands fixed 2027-01-02)
 - [x] Cult of the Lamb — `game_cult-of-the-lamb_lamb-red-crown`
 - [x] Hitman (franchise) — `game_hitman_fiber-wire-red-tie`
 - [x] Psychonauts (franchise) — `game_psychonauts_goggles-psychic-pose`
