@@ -1,6 +1,6 @@
 # Gallery styles
 
-Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 254 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
+Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 258 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
 
 **Making one:** 1024 × 1536 (2:3), same head-and-shoulders framing as the everyday portrait (glasses, beard braid), important details away from the edges. Props are welcome. Send the PNG and it gets converted to `public/avatars/<style>.webp` (576 × 864) and added to the gallery list.
 
@@ -58,6 +58,8 @@ Props are suggestions.
 - [x] Fallout (Vault Boy) — `vault-boy`
 - [x] Ghost of Tsushima — `ghost-of-tsushima`
 - [x] Duke Nukem — `duke-nukem`
+- [x] Metal Gear Solid — `metal-gear-solid`, plus a salute version — `metal-gear-solid-salute`
+- [x] No More Heroes — `no-more-heroes`
 
 ## Anime and manga
 
@@ -129,6 +131,7 @@ Props are suggestions.
 
 - [x] Miracleman (Alan Moore era) — `miracleman`
 - [x] V for Vendetta — `vendetta`
+- [x] Preacher's Saint of Killers (Glenn Fabry cover style) — `saint-of-killers`
 - [x] Watchmen — `watchmen`
 ## Fine art
 
