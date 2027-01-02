@@ -1,8 +1,9 @@
 // Which portrait the hero starts on, by the visitor's own local date and time.
 // The first rule that matches wins: personal dates, holidays, tech days, then times of day.
-// To add one: put a 576×864 WebP in public/avatars/occasions and add a rule.
+// To add one: put a 576×864 WebP in public/avatars/occasions, named
+// occasion_<occasion>_<content>.webp (docs/naming.md), and add a rule.
 
-export const EVERYDAY_AVATAR = "/avatars/marco.webp"
+export const EVERYDAY_AVATAR = "/avatars/everyday_marco_nes-shirt-sky.webp"
 
 type Occasion = {
   name: string
@@ -51,41 +52,41 @@ const between = (fromHour: number, toHour: number) => (now: Date) => {
 export const OCCASIONS: Occasion[] = [
   // Personal dates, all day. Listed first so they win over everything else
   // (May 4 can also be World Password Day).
-  { name: "Birthday", image: "/avatars/occasions/birthday.webp", matches: on(11, 3) },
-  { name: "Star Wars Day, and a family birthday", image: "/avatars/occasions/may-the-4th.webp", matches: on(5, 4) },
-  { name: "Family birthday", image: "/avatars/occasions/family-june-6.webp", matches: on(6, 6) },
-  { name: "Family birthday", image: "/avatars/occasions/family-july-10.webp", matches: on(7, 10) },
-  { name: "Anniversary", image: "/avatars/occasions/anniversary.webp", matches: on(7, 18) },
+  { name: "Birthday", image: "/avatars/occasions/occasion_birthday_party-hat-cupcake.webp", matches: on(11, 3) },
+  { name: "Star Wars Day, and a family birthday", image: "/avatars/occasions/occasion_may-the-4th_jedi-robes-galaxy-cake.webp", matches: on(5, 4) },
+  { name: "Family birthday", image: "/avatars/occasions/occasion_family-june-6_unicorn-cake.webp", matches: on(6, 6) },
+  { name: "Family birthday", image: "/avatars/occasions/occasion_family-july-10_dinosaur-cake.webp", matches: on(7, 10) },
+  { name: "Anniversary", image: "/avatars/occasions/occasion_anniversary_sunset-table-flowers.webp", matches: on(7, 18) },
 
   // Holidays, all day.
-  { name: "New Year's Day", image: "/avatars/occasions/new-years-day.webp", matches: on(1, 1) },
-  { name: "Valentine's Day", image: "/avatars/occasions/valentines.webp", matches: on(2, 14) },
-  { name: "St. Patrick's Day", image: "/avatars/occasions/st-patricks.webp", matches: on(3, 17) },
-  { name: "Easter", image: "/avatars/occasions/easter.webp", matches: onEaster },
-  { name: "Fourth of July", image: "/avatars/occasions/july-4th.webp", matches: on(7, 4) },
-  { name: "Halloween", image: "/avatars/occasions/halloween.webp", matches: on(10, 31) },
-  { name: "Thanksgiving", image: "/avatars/occasions/thanksgiving.webp", matches: nthWeekday(11, 4, 4) },
-  { name: "Christmas", image: "/avatars/occasions/christmas.webp", matches: (now) => on(12, 24)(now) || on(12, 25)(now) },
-  { name: "New Year's Eve", image: "/avatars/occasions/new-years-eve.webp", matches: on(12, 31) },
+  { name: "New Year's Day", image: "/avatars/occasions/occasion_new-years-day_gold-hat-confetti.webp", matches: on(1, 1) },
+  { name: "Valentine's Day", image: "/avatars/occasions/occasion_valentines_red-rose-hearts.webp", matches: on(2, 14) },
+  { name: "St. Patrick's Day", image: "/avatars/occasions/occasion_st-patricks_shamrock-vest-stout.webp", matches: on(3, 17) },
+  { name: "Easter", image: "/avatars/occasions/occasion_easter_bunny-ears-egg.webp", matches: onEaster },
+  { name: "Fourth of July", image: "/avatars/occasions/occasion_july-4th_uncle-sam-hat-fireworks.webp", matches: on(7, 4) },
+  { name: "Halloween", image: "/avatars/occasions/occasion_halloween_vampire-cape-goblet.webp", matches: on(10, 31) },
+  { name: "Thanksgiving", image: "/avatars/occasions/occasion_thanksgiving_pumpkin-pie.webp", matches: nthWeekday(11, 4, 4) },
+  { name: "Christmas", image: "/avatars/occasions/occasion_christmas_santa-hat-gift.webp", matches: (now) => on(12, 24)(now) || on(12, 25)(now) },
+  { name: "New Year's Eve", image: "/avatars/occasions/occasion_new-years-eve_champagne-fireworks.webp", matches: on(12, 31) },
 
   // Tech days, all day. Listed after the holidays so a holiday wins if they
   // share a date (Easter can land on Mar 31 or Apr 4).
-  { name: "Data Privacy Day", image: "/avatars/occasions/data-privacy.webp", matches: on(1, 28) },
-  { name: "Pi Day", image: "/avatars/occasions/pi-day.webp", matches: on(3, 14) },
-  { name: "World Backup Day", image: "/avatars/occasions/backup-day.webp", matches: on(3, 31) },
-  { name: "404 Day", image: "/avatars/occasions/404-day.webp", matches: on(4, 4) },
-  { name: "World Password Day", image: "/avatars/occasions/world-password.webp", matches: nthWeekday(5, 4, 1) },
-  { name: "SysAdmin Day", image: "/avatars/occasions/sysadmin-day.webp", matches: lastWeekday(7, 5) },
-  { name: "Programmers' Day", image: "/avatars/occasions/programmers-day.webp", matches: (now) => dayOfYear(now) === 256 },
-  { name: "International Coffee Day", image: "/avatars/occasions/coffee-day.webp", matches: on(10, 1) },
-  { name: "Ada Lovelace Day", image: "/avatars/occasions/ada-lovelace-day.webp", matches: nthWeekday(10, 2, 2) },
+  { name: "Data Privacy Day", image: "/avatars/occasions/occasion_data-privacy_lock-shield.webp", matches: on(1, 28) },
+  { name: "Pi Day", image: "/avatars/occasions/occasion_pi-day_pie-chalkboard.webp", matches: on(3, 14) },
+  { name: "World Backup Day", image: "/avatars/occasions/occasion_backup-day_nas-drive-hug.webp", matches: on(3, 31) },
+  { name: "404 Day", image: "/avatars/occasions/occasion_404-day_not-found-screen.webp", matches: on(4, 4) },
+  { name: "World Password Day", image: "/avatars/occasions/occasion_world-password_golden-key-lock.webp", matches: nthWeekday(5, 4, 1) },
+  { name: "SysAdmin Day", image: "/avatars/occasions/occasion_sysadmin-day_network-cable-rack.webp", matches: lastWeekday(7, 5) },
+  { name: "Programmers' Day", image: "/avatars/occasions/occasion_programmers-day_256-shirt-laptop.webp", matches: (now) => dayOfYear(now) === 256 },
+  { name: "International Coffee Day", image: "/avatars/occasions/occasion_coffee-day_emotional-support-bucket.webp", matches: on(10, 1) },
+  { name: "Ada Lovelace Day", image: "/avatars/occasions/occasion_ada-lovelace-day_analytical-engine-notes.webp", matches: nthWeekday(10, 2, 2) },
 
   // Times of day; any hour not listed shows the everyday portrait.
-  { name: "Early bird", image: "/avatars/occasions/early-bird.webp", matches: between(5, 7) },
-  { name: "First coffee", image: "/avatars/occasions/first-coffee.webp", matches: between(7, 10) },
-  { name: "Golden hour", image: "/avatars/occasions/golden-hour.webp", matches: between(17, 20) },
-  { name: "Night owl", image: "/avatars/occasions/night-owl.webp", matches: between(20, 2) },
-  { name: "Past bedtime", image: "/avatars/occasions/past-bedtime.webp", matches: between(2, 5) },
+  { name: "Early bird", image: "/avatars/occasions/occasion_early-bird_sunrise.webp", matches: between(5, 7) },
+  { name: "First coffee", image: "/avatars/occasions/occasion_first-coffee_worlds-okayest-mug.webp", matches: between(7, 10) },
+  { name: "Golden hour", image: "/avatars/occasions/occasion_golden-hour_sunset-glow.webp", matches: between(17, 20) },
+  { name: "Night owl", image: "/avatars/occasions/occasion_night-owl_moonlit-night.webp", matches: between(20, 2) },
+  { name: "Past bedtime", image: "/avatars/occasions/occasion_past-bedtime_sleepy-dark.webp", matches: between(2, 5) },
 ]
 
 export function startingAvatar(now: Date) {

@@ -6,10 +6,10 @@ import { useEffect, useRef, useState } from "react"
 // removed, the irises (moved, and clipped to the eye openings by a still mask),
 // and the glasses on top. Made at 1024×1536; served at 576×864.
 const LAYERS = {
-  base: "/avatars/live/base.webp",
-  irises: "/avatars/live/irises.webp",
-  glasses: "/avatars/live/glasses.webp",
-  mask: "/avatars/live/eye-mask.png",
+  base: "/avatars/live/everyday_marco_live-base.webp",
+  irises: "/avatars/live/everyday_marco_live-irises.webp",
+  glasses: "/avatars/live/everyday_marco_live-glasses.webp",
+  mask: "/avatars/live/everyday_marco_live-eye-mask.png",
 }
 
 // Furthest the irises travel, as a share of the portrait (13 × 7 px on the original).
