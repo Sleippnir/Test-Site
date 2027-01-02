@@ -196,6 +196,7 @@ export const GALLERY = [
   "/avatars/silver-age-marvel.webp",
   "/avatars/simpsons.webp",
   "/avatars/sin-city.webp",
+  "/avatars/solo-leveling.webp",
   "/avatars/south-park.webp",
   "/avatars/soviet-constructivist.webp",
   "/avatars/space-invaders-pac-man.webp",
