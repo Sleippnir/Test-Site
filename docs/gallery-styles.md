@@ -1,6 +1,6 @@
 # Gallery styles
 
-Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 266 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
+Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 268 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
 
 **Making one:** 1024 × 1536 (2:3), same head-and-shoulders framing as the everyday portrait (glasses, beard braid), important details away from the edges. Props are welcome. Send the PNG and it gets converted to `public/avatars/<category>_<source>_<content>.webp` (576 × 864) and added to the gallery list; names follow [naming.md](naming.md).
 
@@ -316,9 +316,9 @@ Added 2027-01-01, not made yet. His face and build in each game's look. An entry
 - [ ] Resident Evil 4
 - [x] Killer7 — `game_killer7_suit-pistol-flat-shadows`
 - [ ] The Witcher (franchise)
-- [ ] Skyrim
+- [x] Skyrim — `game_skyrim_dragonborn-iron-helmet`
 - [x] SteamWorld (franchise) — `game_steamworld_steambot-miner-pickaxe`
-- [ ] Plants vs. Zombies (franchise)
+- [x] Plants vs. Zombies (franchise) — `game_plants-vs-zombies_crazy-dave-saucepan`
 - [x] Castlevania: Symphony of the Night — `game_castlevania-sotn_silver-hair-sword-moon`
 - [ ] Mega Man X3
 - [ ] Control
