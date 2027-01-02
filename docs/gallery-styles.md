@@ -99,7 +99,7 @@ Props are suggestions.
 - [x] King of the Hill — prop: propane tank — `cartoon_king-of-the-hill_propane-backyard`
 - [x] Avatar: The Last Airbender — prop: element swirl — `cartoon_avatar-the-last-airbender_firebender-flame`
 - [x] Samurai Jack — prop: katana — `cartoon_samurai-jack_katana-gi`
-- [x] The Powerpuff Girls / Dexter's Lab — prop: lab goggles — `cartoon_dexters-lab_goggles-lab-coat`
+- [x] The Powerpuff Girls / Dexter's Lab — prop: lab goggles — `cartoon_dexters-lab_goggles-lab-coat` (pose changed 2027-01-02 so the arms do not show)
 - [x] Arcane painterly 3D — prop: hextech glow — `cartoon_arcane_hextech-crystal`
 - [x] ⭐ Spider-Verse comic halftone — prop: glitch frames — `cartoon_spider-verse_halftone-city`
 - [x] Wallace & Gromit claymation — prop: cheese, tea — `cartoon_wallace-and-gromit_cheese-tea`
