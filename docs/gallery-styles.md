@@ -323,7 +323,7 @@ Added 2027-01-01; ticked entries are in the gallery. His face and build in each 
 - [ ] Mega Man X3
 - [x] Control — `game_control_telekinesis-service-weapon`
 - [x] Danganronpa (franchise) — `game_danganronpa_monokuma-trial-room`
-- [x] Darkest Dungeon (franchise) — `game_darkest-dungeon_crusader-mace-shield`
+- [x] Darkest Dungeon (franchise) — `game_darkest-dungeon_man-at-arms-mace-shield`
 - [x] Balatro (joker card) — `game_balatro_orchestrator-joker-card` (hands fixed 2027-01-02)
 - [ ] Dead Space (franchise)
 - [ ] Devil May Cry (franchise)
@@ -339,7 +339,7 @@ Added 2027-01-01; ticked entries are in the gallery. His face and build in each 
 - [ ] Ōkami
 - [x] PowerWash Simulator — `game_powerwash-simulator_pressure-washer-peace-sign`
 - [x] Katamari (franchise) — `game_katamari_king-of-all-cosmos`
-- [x] Warhammer 40,000 (franchise) — `game_warhammer-40k_painted-miniature-flame-sword`
+- [x] Warhammer 40,000 (franchise) — `game_warhammer-40k_emperor-of-mankind-miniature`
 - [x] inFAMOUS (franchise) — `game_infamous_karma-lightning`
 - [ ] Xenogears
 - [x] LittleBigPlanet (franchise) — `game_littlebigplanet_sackboy-knit`
