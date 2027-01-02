@@ -1,7 +1,8 @@
 // The scroll-away gallery: every time the hero portrait is scrolled fully out
 // of view, it comes back as one of these art-style portraits.
-// To add one: put a 576×864 WebP in public/avatars, named as in docs/naming.md,
-// and list it here (sorted); the style checklist is docs/gallery-styles.md.
+// To add one: build a 576×864 WebP from its full-size original, put it in
+// public/avatars named as in docs/naming.md, and list it here (sorted); the
+// style checklist is docs/gallery-styles.md.
 export const GALLERY = [
   "/avatars/anime_akira_red-motorcycle.webp",
   "/avatars/anime_berserk_slab-sword-armor.webp",

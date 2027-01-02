@@ -303,7 +303,7 @@ Same rule: his face, the show's costume, set and look.
 
 ## More games
 
-Added 2027-01-01, not made yet. His face and build in each game's look. An entry marked (franchise) names a series: the best candidate from it gets picked.
+Added 2027-01-01; ticked entries are in the gallery. His face and build in each game's look. An entry marked (franchise) names a series: the best candidate from it gets picked.
 
 - [x] Deep Rock Galactic — `game_deep-rock-galactic_dwarf-miner-lava`
 - [x] Bloodborne — `game_bloodborne_hunter-saw-cleaver`, plus an Astral Clocktower version — `game_bloodborne_astral-clocktower-throne`
@@ -347,7 +347,7 @@ Added 2027-01-01, not made yet. His face and build in each game's look. An entry
 
 ## Manhwa
 
-Added 2027-01-01, not made yet, after sourced research into manhwa with a recognizable style. His face and build in each series' look; the cues are limited to style, setting, props and wardrobe.
+Added 2027-01-01, after sourced research into manhwa with a recognizable style; ticked entries are in the gallery. His face and build in each series' look; the cues are limited to style, setting, props and wardrobe.
 
 - [ ] Priest (Hyung Min-woo) — angular, spiky black-and-white ink with very heavy solid blacks (the page around the panels filled black, like film stock), stark white negative space, no big manga eyes. Horror-Western setting: a frontier town, a desert or a gothic church; props such as a revolver or a worn bible; wardrobe from a long duster, a wide-brim hat or a clerical collar (one or two of these, not all three, to stay clear of the protagonist's look).
 - [x] Solo Leveling (art by DUBU) — sharp, thin digital linework over glossy gradients; a dark navy and black palette with cyan-blue glow and orange embers; rim light, lens glow and speed lines; a full-width vertical-scroll panel with a translucent dark-blue game "system notification" box in colored text. Setting: a blue-lit dungeon gate or cave; props: a pair of daggers; wardrobe: a dark hooded jacket or hunter's tactical gear. — `manhwa_solo-leveling_suit-shadow-army`. Added 2027-01-02 as his own version, following two reference images he chose: a black suit and tie, hands in pockets, glowing blue eyes, shadow soldiers with glowing eyes behind, a purple aura and blue lightning.

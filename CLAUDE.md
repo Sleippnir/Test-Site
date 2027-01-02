@@ -14,9 +14,11 @@ These were agreed with the owner. Follow them in every session, including after 
 
 - Vercel deploys `main` to production (www.pantalonemarco.com), so a merge goes live. Open PRs freely, but merge only when the owner asks, per PR.
 - New files he drops in Downloads: review each one; if it is his avatar, add it to the gallery PR without asking (rename, convert, docs, tests). Merging still waits for his word.
-- After a merge: confirm the changed images on the live site match the repo, run a full gallery swap check in a browser, then reset the working branch from `main`.
+- After a merge: confirm the changed images on the live site match the repo, run a full gallery swap check in a browser, reset the working branch from `main`, move the newly live originals from `queue/` to `originals/`, and update the manifest and handoff in the portfolio folder.
 - Gallery portraits are 576 × 864 WebP at quality 82. Crop non-2:3 images to 2:3; never stretch or pad them. A replacement keeps its file name.
-- Name every portrait file `<category>_<source>_<content>`, for what the image shows, as set out in `docs/naming.md`. Give the original and the package file the same stem as the deployed file. Every new file that lands in Downloads, references and candidates included, is renamed to this structure as the first step of handling it. Then it moves out of Downloads into the portfolio folder on the owner's Mac, `~/portfolio-avatars`: `queue/` until it is live, `originals/` once it is, and `archive/` for references and versions that were not chosen. The package, manifest and handoff sit at the top of that folder. Update `docs/gallery-styles.md` and `docs/ledger.md`, and run `pnpm test`.
+- Name every portrait file `<category>_<source>_<content>`, for what the image shows, as set out in `docs/naming.md`. Every new file that lands in Downloads, references and candidates included, is renamed to this structure first, then moved to the owner's portfolio folder (`~/portfolio-avatars`): `queue/` until it is live, `originals/` once it is, `archive/` for references and versions that were not chosen.
+- One source per live image: its full-size original in `originals/`, with the same stem as the site file, and the site WebP is built from it. Keep no other copies anywhere: no package zip, no duplicates, no leftover temp copies. A replaced original goes to the Trash, or to `archive/` as `<stem>_superseded` if the owner wants it kept.
+- With every gallery change, update `docs/gallery-styles.md` and `docs/ledger.md`, and run `pnpm test`.
 
 ## Privacy (this repository is public)
 
