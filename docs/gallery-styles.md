@@ -1,6 +1,6 @@
 # Gallery styles
 
-Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 260 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
+Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 263 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
 
 **Making one:** 1024 × 1536 (2:3), same head-and-shoulders framing as the everyday portrait (glasses, beard braid), important details away from the edges. Props are welcome. Send the PNG and it gets converted to `public/avatars/<category>_<source>_<content>.webp` (576 × 864) and added to the gallery list; names follow [naming.md](naming.md).
 
@@ -311,7 +311,7 @@ Added 2027-01-01, not made yet. His face and build in each game's look. An entry
 - [ ] Elden Ring / Dark Souls (franchise)
 - [x] Baldur's Gate 3 — `game_baldurs-gate-3_wizard-d20-spellbook`
 - [x] Cult of the Lamb — `game_cult-of-the-lamb_lamb-red-crown`
-- [ ] Hitman (franchise)
+- [x] Hitman (franchise) — `game_hitman_fiber-wire-red-tie`
 - [ ] Psychonauts (franchise)
 - [ ] Resident Evil 4
 - [x] Killer7 — `game_killer7_suit-pistol-flat-shadows`
@@ -322,7 +322,7 @@ Added 2027-01-01, not made yet. His face and build in each game's look. An entry
 - [x] Castlevania: Symphony of the Night — `game_castlevania-sotn_silver-hair-sword-moon`
 - [ ] Mega Man X3
 - [ ] Control
-- [ ] Danganronpa (franchise)
+- [x] Danganronpa (franchise) — `game_danganronpa_monokuma-trial-room`
 - [ ] Darkest Dungeon (franchise)
 - [x] Balatro (joker card) — `game_balatro_orchestrator-joker-card`
 - [ ] Dead Space (franchise)
@@ -331,7 +331,7 @@ Added 2027-01-01, not made yet. His face and build in each game's look. An entry
 - [x] Don't Starve (franchise) — `game_dont-starve_torch-campfire`
 - [ ] Deus Ex (franchise)
 - [x] Ace Attorney (franchise) — `game_ace-attorney_prosecutor-pointing`
-- [ ] Half-Life (franchise)
+- [x] Half-Life (franchise) — `game_half-life_hev-suit-crowbar`
 - [x] It Takes Two — `game_it-takes-two_toy-doll-vacuum`
 - [ ] Viewtiful Joe (franchise)
 - [x] Mass Effect (franchise) — `game_mass-effect_n7-armor-omni-tool` (a 2:3 crop centered on him, from a 16:9 squad shot)
