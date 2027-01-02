@@ -24,14 +24,14 @@ Tick a box when the image is in. ⭐ marks the suggested first picks.
 
 Props are suggestions.
 
-- [x] ⭐ 8-bit NES sprite — prop: NES controller, 1-up mushroom — `game_8-bit-nes_controller-mushroom`
-- [x] Game Boy, four shades of green — prop: Game Boy, link cable — `game_game-boy_four-shade-green`
+- [x] ⭐ 8-bit NES sprite — prop: NES controller, 1-up mushroom — `game_8-bit-nes_controller-mushroom` (hands fixed 2027-01-02)
+- [x] Game Boy, four shades of green — prop: Game Boy, link cable — `game_game-boy_four-shade-green` (hands fixed 2027-01-02)
 - [x] ⭐ 16-bit JRPG dialogue portrait (SNES era) — prop: sword, potion — `game_16-bit-jrpg_adventurer-library-potion`
 - [x] Street Fighter II character select — prop: fireball between the hands — `game_street-fighter-ii_ryu-headband-gi`
 - [x] Mortal Kombat digitized fighter — prop: "FINISH HIM" text, dragon logo pin — `game_mortal-kombat_fighter-arch-torches`
 - [x] Doom status-bar face — prop: keycard, the health percentage — `game_doom_marine-plasma-rifle-hell`, plus a classic box-art poster version — `game_doom_box-art-poster` (hands fixed 2027-01-02)
 - [x] PS1 low-poly — prop: memory card, a slightly wobbly texture — `game_ps1-low-poly_memory-card`
-- [x] ⭐ Zelda: Wind Waker cel shading — prop: sail, wind baton — `game_zelda-wind-waker_wind-baton-sail`
+- [x] ⭐ Zelda: Wind Waker cel shading — prop: sail, wind baton — `game_zelda-wind-waker_wind-baton-sail` (hands fixed 2027-01-02)
 - [x] Cuphead 1930s cartoon — prop: steaming mug (coffee, of course) — `game_cuphead_1930s-coffee-mug`
 - [x] Metal Slug sprite — prop: heavy-machine-gun crate — `game_metal-slug_heavy-machine-gun-sprite` (replaced by the game-sprite redraw with the bigger weapon)
 - [x] Monkey Island point-and-click — prop: rubber chicken with a pulley — `game_monkey-island_zombie-pirate-captain` (replaced by the zombie pirate captain version)
@@ -332,7 +332,7 @@ Added 2027-01-01; ticked entries are in the gallery. His face and build in each 
 - [ ] Deus Ex (franchise)
 - [x] Ace Attorney (franchise) — `game_ace-attorney_prosecutor-pointing`
 - [x] Half-Life (franchise) — `game_half-life_hev-suit-crowbar`
-- [x] It Takes Two — `game_it-takes-two_toy-doll-vacuum`
+- [x] It Takes Two — `game_it-takes-two_toy-doll-vacuum` (hands fixed 2027-01-02)
 - [x] Viewtiful Joe (franchise) — `game_viewtiful-joe_v-helmet-film-strip`
 - [x] Mass Effect (franchise) — `game_mass-effect_n7-armor-omni-tool` (a 2:3 crop centered on him, from a 16:9 squad shot)
 - [ ] Monster Hunter (franchise)
