@@ -38,7 +38,7 @@ Update the status as things move; add new items at the end of their section.
 
 | Item | Status | Notes |
 |---|---|---|
-| Tests in the Vercel build | Waiting | `pnpm build` runs the date tests first. Confirm in a Vercel build log ("# tests 7", "# pass 7"); if missing, set the project's Build Command to `pnpm build`. |
+| Tests in the Vercel build | Waiting | `pnpm build` runs all the tests first (the occasion rules and the portrait gallery). Confirm in a Vercel build log that the test summary appears ("# tests 12", "# pass 12" today); if it is missing, set the project's Build Command to `pnpm build`. |
 | Lint on every change | Idea | Builds stop on type errors and failing tests, not on lint. A small CI workflow could run `pnpm lint` too. |
 | Midday portrait | Idea | An image exists (`occasion_midday_nes-shirt-clouds_candidate`, in the portfolio folder's archive) but has no time slot. |
 | Review bot apps | Waiting | Qodo reviews are paused on Marco's account; CodeRabbit skips reviews (repo under 10 stars) and shows a billing notice. Keep, upgrade or remove at github.com/settings/installations. |
