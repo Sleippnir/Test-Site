@@ -37,7 +37,7 @@ Props are suggestions.
 - [x] Monkey Island point-and-click — prop: rubber chicken with a pulley — `game_monkey-island_zombie-pirate-captain` (replaced by the zombie pirate captain version)
 - [x] Super Mario (Nintendo 3D) — prop: question block, star — `game_super-mario_star-question-block`
 - [x] Animal Crossing villager — prop: bells bag, fishing rod — `game_animal-crossing_villager-fishing-rod`
-- [x] Pokémon trainer card — prop: Poké Ball, badge case — `game_pokemon_trainer-card-pokeball`
+- [x] Pokémon trainer card — prop: Poké Ball, badge case — `game_pokemon_trainer-card-pokeball` (hands fixed 2027-01-02)
 - [x] Undertale / EarthBound pixel — prop: dialogue box — `game_undertale-earthbound_you-feel-determined`
 - [x] Stardew Valley farmer — prop: watering can, coffee — `game_stardew-valley_watering-can-coffee`
 - [x] Hades painterly — prop: glowing boon — `game_hades_laurel-glowing-boon`
@@ -267,7 +267,7 @@ Costume-and-set tributes: him in the role's outfit, props and setting, shot with
 - [x] Jurassic Park — prop: khaki shirt, amber-topped cane — `movie_jurassic-park_safari-hat-amber-cane`
 - [x] Jaws — `movie_jaws_shark-poster`: his own poster parody, the shark wearing his glasses, beard and braid (in place of the fishing-boat idea)
 - [x] Top Gun — prop: aviators, flight jacket with patches — `movie_top-gun_flight-jacket-aviators`
-- [x] Die Hard — prop: tank top, skyscraper air duct — `movie_die-hard_air-duct-lighter`
+- [x] Die Hard — prop: tank top, skyscraper air duct — `movie_die-hard_air-duct-lighter` (hands fixed 2027-01-02)
 - [x] Rocky — prop: grey sweatsuit, museum steps at dawn — `movie_rocky_steps-fists-up`
 - [x] Kill Bill — prop: yellow tracksuit, katana — `movie_kill-bill_pai-mei-white-beard`
 - [x] John Wick — prop: black suit, a loyal dog — `movie_john-wick_suit-pit-bull`
@@ -295,7 +295,7 @@ Same rule: his face, the show's costume, set and look.
 - [x] The Sopranos — prop: bathrobe, morning newspaper — `tv_the-sopranos_bathrobe-newspaper`
 - [x] Doctor Who — prop: sonic screwdriver, blue police box — `tv_doctor-who_scarf-sonic-tardis`
 - [x] Stranger Things — prop: Christmas lights, 1980s bedroom — `tv_stranger-things_alphabet-lights`
-- [x] Game of Thrones — prop: fur cloak, a throne of swords — `tv_game-of-thrones_iron-throne-fur`
+- [x] Game of Thrones — prop: fur cloak, a throne of swords — `tv_game-of-thrones_iron-throne-fur` (hands fixed 2027-01-02)
 - [x] The Office — prop: "World's Best Boss" mug — `tv_the-office_worlds-best-boss-mug`
 - [x] MacGyver — prop: paper clip and duct tape — `tv_macgyver_paperclip-duct-tape`
 - [x] The X-Files — prop: "I want to believe" poster, flashlight — `tv_the-x-files_flashlight-i-want-to-believe`
