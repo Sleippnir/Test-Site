@@ -307,7 +307,7 @@ Added 2027-01-01, not made yet. His face and build in each game's look. An entry
 
 - [x] Deep Rock Galactic — `game_deep-rock-galactic_dwarf-miner-lava`
 - [x] Bloodborne — `game_bloodborne_hunter-saw-cleaver`, plus an Astral Clocktower version — `game_bloodborne_astral-clocktower-throne`
-- [x] Like a Dragon (franchise) — `game_like-a-dragon_mini-4wd-hobby-shop`
+- [x] Like a Dragon (franchise) — `game_like-a-dragon_mini-4wd-hobby-shop` (replaced by a version with the extra fingers on the car hand fixed)
 - [ ] Elden Ring / Dark Souls (franchise)
 - [x] Baldur's Gate 3 — `game_baldurs-gate-3_wizard-d20-spellbook`
 - [x] Cult of the Lamb — `game_cult-of-the-lamb_lamb-red-crown`
