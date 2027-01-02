@@ -141,6 +141,7 @@ export const GALLERY = [
   "/avatars/mafalda.webp",
   "/avatars/magritte.webp",
   "/avatars/marble-bust.webp",
+  "/avatars/mass-effect.webp",
   "/avatars/matrix-code-rain.webp",
   "/avatars/mazinger-z.webp",
   "/avatars/medieval-illuminated-manuscript.webp",
