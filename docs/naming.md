@@ -11,9 +11,13 @@ game_metal-gear-solid_salute-beret-eyepatch.webp
 - **source** — the work, artist, technique or format the image follows: `metal-gear-solid`, `van-gogh`, `cross-stitch`, `polaroid`.
 - **content** — one to four words for what is in this image: the costume, pose, prop or scene that sets it apart (`salute-beret-eyepatch`, `ink-action-aim`). Never a generic word such as `portrait`, `image`, `final` or a number on its own.
 
-The original and the deployed file share the same stem; only the extension differs (`….png` in the package, `….webp` on the site). A replacement keeps the stem unless its content changes.
+The original and the deployed file share the same stem; only the extension differs (`….png` for the original, `….webp` on the site). A replacement keeps the stem unless its content changes.
 
 Every new file is renamed to this structure as soon as it arrives, before anything else is done with it, including references and candidates that never reach the site. It then moves to the owner's portfolio folder: `queue/` until it is live, `originals/` once it is, `archive/` for references and versions that were not chosen.
+
+## One source per image
+
+Each live image has exactly one full-size original, in the owner's portfolio folder (`originals/`), and the site WebP (576 × 864, quality 82, cropped to 2:3) is built from it. No other copies are kept: no package zip, no duplicates, no crops saved on the side. A replaced original goes to the Trash, or to the archive as `<stem>_superseded` if the owner wants it kept.
 
 ## Categories
 
@@ -42,7 +46,4 @@ Files that are not deployed add a fourth part, or use a `ref-` content, so they 
 | --- | --- |
 | `<category>_<source>_ref-<what>` | a reference picture, such as `game_ace-attorney_ref-edgeworth-arms-crossed` |
 | `<stem>_candidate` or `_candidate-<n>` | a version that was not chosen |
-| `<stem>_superseded` | a version that was live and was replaced |
-| `<stem>_crop-2x3` | a prepared crop |
-| `<stem>_duplicate` | a byte-identical copy |
-| `<stem>_site-copy` | a copy of the deployed file |
+| `<stem>_superseded` | an earlier live version the owner chose to keep |

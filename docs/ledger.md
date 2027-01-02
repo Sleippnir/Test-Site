@@ -32,7 +32,7 @@ Update the status as things move; add new items at the end of their section.
 | Custom 404 page | Idea | The 404 Day portrait with a way back home. |
 | Tab title when away | Idea | "The cats miss you 🐱" while the tab is in the background. |
 | Portrait reactions | Idea | Blinking (needs a closed-eyes layer), a worried glance when the mouse is over "FUBAR", an annoyed look after five quick clicks on the portrait. |
-| More gallery styles | Planned | 268 portraits are in the gallery (diff 29 added 17 Movies and TV portraits plus Megas XLR and Miracleman; a comic-style Transformers portrait followed; diff 47 added the remaining 34 Movies and TV portraits, a Xenomorph take on Aliens, the Banksy stencil and the Polaroid redo; a Day of the Tentacle portrait followed, then V for Vendetta, Watchmen and a classic Doom poster, then Warcraft, StarCraft II and Command & Conquer, then Baldur's Gate 3, Balatro and a Fallout Vault Boy, then two Bloodborne portraits, inFAMOUS and Ghost of Tsushima, then Castlevania: Symphony of the Night and Like a Dragon, then Deep Rock Galactic, Cult of the Lamb, Don't Starve, It Takes Two, Katamari, LittleBigPlanet, Ace Attorney and Tearaway, plus a cut-paper papercraft portrait). Berserk, the Lotería card, Megas XLR, Monkey Island and the Hearthstone card were replaced with newer versions. The final-review swaps are in (Cuphead, now also covering the rubber-hose style, Mafalda, Dragon Ball, Doom, Asterix, Borderlands) and Dr. Slump was added. Still to make: Chainsaw Man (refused by the image tool), 15 more game ideas, 8 manhwa ideas and 8 proposed revisions in `docs/gallery-styles.md` (Cazador was replaced on 2027-01-02), and 12 Neapolitan heritage ideas (costume-and-set tributes in his own likeness, never an actor's face). The Matrix was skipped because it overlaps the Matrix code rain portrait. Metal Slug (newest sprite version, bigger weapon) and the travel poster (bolder v2 with the faithful beard) were swapped for the latest candidates. Open in review: the Funko Pop box's real POP! VINYL logo; Mafalda's real *Toda Mafalda* cover with Quino's drawing. A replaced image keeps its file name, so swaps need no code change. Keep the site versions of Mazinger Z, The Sims (candidate B) and the Naruto crop over older package copies. |
+| More gallery styles | Planned | 268 portraits are in the gallery, named as in `docs/naming.md`; each is a 576 × 864 WebP built from one full-size original kept in the owner's portfolio folder, with no other copies. Added on 2027-01-02: Solo Leveling, Duke Nukem, Killer7, Metal Gear Solid (three versions), No More Heroes, Saint of Killers, Mass Effect, Hitman, Danganronpa, Half-Life, Psychonauts, SteamWorld, Viewtiful Joe, Skyrim and Plants vs. Zombies; Cazador was replaced, and the hands were fixed in Like a Dragon, Pokémon, Die Hard and Game of Thrones. Still to make: Chainsaw Man (refused by the image tool), 15 more game ideas, 8 manhwa ideas, 8 proposed revisions and 12 Neapolitan heritage ideas (costume-and-set tributes in his own likeness, never an actor's face), all in `docs/gallery-styles.md`. The Matrix was skipped because it overlaps the Matrix code rain portrait. Open in review: the Funko Pop box's real POP! VINYL logo; Mafalda's real *Toda Mafalda* cover with Quino's drawing. A replaced image keeps its file name, so swaps need no code change. |
 
 ## Housekeeping
 
@@ -40,9 +40,9 @@ Update the status as things move; add new items at the end of their section.
 |---|---|---|
 | Tests in the Vercel build | Waiting | `pnpm build` runs the date tests first. Confirm in a Vercel build log ("# tests 7", "# pass 7"); if missing, set the project's Build Command to `pnpm build`. |
 | Lint on every change | Idea | Builds stop on type errors and failing tests, not on lint. A small CI workflow could run `pnpm lint` too. |
-| Midday portrait | Idea | An image exists but has no time slot. |
+| Midday portrait | Idea | An image exists (`occasion_midday_nes-shirt-clouds_candidate`, in the portfolio folder's archive) but has no time slot. |
 | Review bot apps | Waiting | Qodo reviews are paused on Marco's account; CodeRabbit skips reviews (repo under 10 stars) and shows a billing notice. Keep, upgrade or remove at github.com/settings/installations. |
-| Adobe transfer folder | Waiting | The "portfolio-avatar" folder in Adobe Creative Cloud held images in transit and can be deleted. |
+| Adobe transfer folders | Waiting | The "portfolio-avatar" and "portfolio-transfer" folders in Adobe Creative Cloud hold copies of images sent between machines. Delete both, so no copies remain outside the portfolio folder. |
 
 ## Done
 
@@ -56,3 +56,5 @@ Update the status as things move; add new items at the end of their section.
 | Click on the title brings the robot cats with a meow | #11 |
 | Builds fail on type errors; date-rule tests | #12 |
 | Desktop and mobile banner images for 66degrees, Bridge Partners, Anyone AI, Ministry and CFRSL; one naming scheme | this ledger's PR |
+| Portrait files renamed to `<category>_<source>_<content>` | #37 |
+| One full-size original per live image; five site files rebuilt from theirs | this PR |
