@@ -1,6 +1,6 @@
 # Gallery styles
 
-Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 270 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
+Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 273 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
 
 **Making one:** 1024 × 1536 (2:3), same head-and-shoulders framing as the everyday portrait (glasses, beard braid), important details away from the edges. Props are welcome. Send the PNG and it gets converted to `public/avatars/<category>_<source>_<content>.webp` (576 × 864) and added to the gallery list; names follow [naming.md](naming.md).
 
@@ -313,7 +313,7 @@ Added 2027-01-01; ticked entries are in the gallery. His face and build in each 
 - [x] Cult of the Lamb — `game_cult-of-the-lamb_lamb-red-crown`
 - [x] Hitman (franchise) — `game_hitman_fiber-wire-red-tie`
 - [x] Psychonauts (franchise) — `game_psychonauts_goggles-psychic-pose`
-- [ ] Resident Evil 4
+- [x] Resident Evil 4 — `game_resident-evil-4_pistol-misty-forest`
 - [x] Killer7 — `game_killer7_suit-pistol-flat-shadows`
 - [ ] The Witcher (franchise)
 - [x] Skyrim — `game_skyrim_dragonborn-iron-helmet`
@@ -321,7 +321,7 @@ Added 2027-01-01; ticked entries are in the gallery. His face and build in each 
 - [x] Plants vs. Zombies (franchise) — `game_plants-vs-zombies_crazy-dave-saucepan` (hands fixed 2027-01-02)
 - [x] Castlevania: Symphony of the Night — `game_castlevania-sotn_silver-hair-sword-moon`
 - [ ] Mega Man X3
-- [ ] Control
+- [x] Control — `game_control_telekinesis-service-weapon`
 - [x] Danganronpa (franchise) — `game_danganronpa_monokuma-trial-room`
 - [ ] Darkest Dungeon (franchise)
 - [x] Balatro (joker card) — `game_balatro_orchestrator-joker-card` (hands fixed 2027-01-02)
@@ -329,7 +329,7 @@ Added 2027-01-01; ticked entries are in the gallery. His face and build in each 
 - [ ] Devil May Cry (franchise)
 - [ ] God of War (franchise)
 - [x] Don't Starve (franchise) — `game_dont-starve_torch-campfire`
-- [ ] Deus Ex (franchise)
+- [x] Deus Ex (franchise) — `game_deus-ex_trench-coat-shades`
 - [x] Ace Attorney (franchise) — `game_ace-attorney_prosecutor-pointing`
 - [x] Half-Life (franchise) — `game_half-life_hev-suit-crowbar`
 - [x] It Takes Two — `game_it-takes-two_toy-doll-vacuum` (hands fixed 2027-01-02)
