@@ -1,6 +1,6 @@
 # Gallery styles
 
-Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 251 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
+Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 259 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
 
 **Making one:** 1024 × 1536 (2:3), same head-and-shoulders framing as the everyday portrait (glasses, beard braid), important details away from the edges. Props are welcome. Send the PNG and it gets converted to `public/avatars/<style>.webp` (576 × 864) and added to the gallery list.
 
@@ -57,6 +57,9 @@ Props are suggestions.
 - [x] Command & Conquer — `command-and-conquer`
 - [x] Fallout (Vault Boy) — `vault-boy`
 - [x] Ghost of Tsushima — `ghost-of-tsushima`
+- [x] Duke Nukem — `duke-nukem`
+- [x] Metal Gear Solid — `metal-gear-solid`, plus a salute version — `metal-gear-solid-salute` and an ink action version — `metal-gear-solid-action`
+- [x] No More Heroes — `no-more-heroes`
 
 ## Anime and manga
 
@@ -128,6 +131,7 @@ Props are suggestions.
 
 - [x] Miracleman (Alan Moore era) — `miracleman`
 - [x] V for Vendetta — `vendetta`
+- [x] Preacher's Saint of Killers (Glenn Fabry cover style) — `saint-of-killers`
 - [x] Watchmen — `watchmen`
 ## Fine art
 
@@ -310,7 +314,7 @@ Added 2027-01-01, not made yet. His face and build in each game's look. An entry
 - [ ] Hitman (franchise)
 - [ ] Psychonauts (franchise)
 - [ ] Resident Evil 4
-- [ ] Killer7
+- [x] Killer7 — `killer7`
 - [ ] The Witcher (franchise)
 - [ ] Skyrim
 - [ ] SteamWorld (franchise)
@@ -346,7 +350,7 @@ Added 2027-01-01, not made yet. His face and build in each game's look. An entry
 Added 2027-01-01, not made yet, after sourced research into manhwa with a recognizable style. His face and build in each series' look; the cues are limited to style, setting, props and wardrobe.
 
 - [ ] Priest (Hyung Min-woo) — angular, spiky black-and-white ink with very heavy solid blacks (the page around the panels filled black, like film stock), stark white negative space, no big manga eyes. Horror-Western setting: a frontier town, a desert or a gothic church; props such as a revolver or a worn bible; wardrobe from a long duster, a wide-brim hat or a clerical collar (one or two of these, not all three, to stay clear of the protagonist's look).
-- [ ] Solo Leveling (art by DUBU) — sharp, thin digital linework over glossy gradients; a dark navy and black palette with cyan-blue glow and orange embers; rim light, lens glow and speed lines; a full-width vertical-scroll panel with a translucent dark-blue game "system notification" box in colored text. Setting: a blue-lit dungeon gate or cave; props: a pair of daggers; wardrobe: a dark hooded jacket or hunter's tactical gear.
+- [x] Solo Leveling (art by DUBU) — sharp, thin digital linework over glossy gradients; a dark navy and black palette with cyan-blue glow and orange embers; rim light, lens glow and speed lines; a full-width vertical-scroll panel with a translucent dark-blue game "system notification" box in colored text. Setting: a blue-lit dungeon gate or cave; props: a pair of daggers; wardrobe: a dark hooded jacket or hunter's tactical gear. — `solo-leveling`. Added 2027-01-02 as his own version, following two reference images he chose: a black suit and tie, hands in pockets, glowing blue eyes, shadow soldiers with glowing eyes behind, a purple aura and blue lightning.
 - [ ] Leviathan (story Lee Kyung-tak, art Noh Mi-young) — hand-inked pen line with soft, painterly digital color, laid out as comic pages rather than a scroll; dieselpunk with sea creatures. A murky teal, navy and rust palette with bioluminescent highlights; a drowned city, or a floating city of ships lashed together; props: a vintage brass diving helmet, air hoses and rivets; wardrobe: a canvas or rubber diving suit, or oilskins.
 - [ ] The Horizon (JH) — stark black and white with heavy black fields, rough scribbled hatching around a finely drawn face, and one small burst of color; a bare, desolate landscape with a low horizon line.
 - [ ] Tower of God (SIU) — bold, tapered black outlines and flat cel shading in a limited, subdued palette; a near-black, void-like background, or for the early seasons' look, soft dark watercolor-wash backgrounds; vast, mysterious architecture receding into darkness; a tall vertical-scroll panel; plain modern clothes such as a shirt and tie or a coat.
@@ -360,7 +364,7 @@ Added 2027-01-01, not made yet, after sourced research into manhwa with a recogn
 Proposed 2027-01-01 after a blind readability review: these nine did not read as their source. Each keeps his own face, glasses, beard and braid, and build; the changes are limited to style, setting, props and wardrobe. The cues were checked against the full-size images and the sources. A revision keeps its file name.
 
 - [ ] Patoruzú — `patoruzu`: keep the Patagonian steppe, lake and snowy mountains and the vintage comic-page print. Add the estancia: a ranch house, sheep or an oil derrick on the steppe. Dress him in the strip's yellow poncho, rolled-up trousers, ojotas and boleadoras at the belt, in place of the red neckerchief, and drop the rail fence (both read as a Western). Add a speech balloon with "¡Ahijuna!", "¡Huija!" or "¡Canejo!".
-- [ ] Cazador — `cazador-jorge-lucas`: keep the coarse, scratchy ink, the grin and the purple headband. Turn the cross on the headband upside down (his emblem is the inverted cross). Set it at an abandoned church on the outskirts of Buenos Aires in place of the generic industrial skyline. Add a prop: an oversized automatic revolver, a machine gun or knives. Optional: black-and-white art, like the first seven issues.
+- [x] Cazador — `cazador-jorge-lucas`: keep the coarse, scratchy ink, the grin and the purple headband. Turn the cross on the headband upside down (his emblem is the inverted cross). Set it at an abandoned church on the outskirts of Buenos Aires in place of the generic industrial skyline. Add a prop: an oversized automatic revolver, a machine gun or knives. Optional: black-and-white art, like the first seven issues. **Replaced 2027-01-02** with his new version: the inverted cross on a purple hood, an oversized gun, a skull belt buckle and ammunition belts; the setting stays industrial (pipes, scaffolding, lightning).
 - [ ] El Eternauta — `el-eternauta`: keep the snowy Buenos Aires street, the round falling flakes and the breathing hose. Replace the clear fishbowl helmet with the comic's flat, diving-style mask on a home-sewn insulating suit. Show the rifle in his hands, not just its strap. Make the flakes faintly luminescent. Use one of the story's locations (Avenida General Paz, the Monumental stadium, the Plaza Italia subway entrance, or the Congress under a dome) in place of the obelisk, and the realistic 1950s comic-strip rendering in place of engraving-style hatching. Optional: a cascarudo (giant beetle) in the background.
 - [ ] The Amazing Digital Circus — `amazing-digital-circus`: keep the big-top interior, the checkered floor, the jester ruff and the harlequin diamonds. Render it in the show's simpler, plasticky early-2000s pre-rendered CG look in place of the high-gloss finish. Replace the floating puzzle cube and the puzzle-piece emblem, which have no basis in the show. Show a stage or the circus grounds beyond the arches, and add the title lettering (red, yellow and blue, with white dots on "Circus").
 - [ ] 1990s Disney 2D animation — `disney-1990s-2d`: set it in the world of one named Disney Renaissance film (1989–1999), such as the Beauty and the Beast village or castle, Aladdin's Agrabah or Notre Dame, with wardrobe from that world, in place of the generic tavern. Keep the hand-drawn feature-film look, without the muted, watercolor-soft background that reads as Studio Ghibli.
