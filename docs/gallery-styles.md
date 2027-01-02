@@ -1,6 +1,6 @@
 # Gallery styles
 
-Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 252 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
+Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 254 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
 
 **Making one:** 1024 × 1536 (2:3), same head-and-shoulders framing as the everyday portrait (glasses, beard braid), important details away from the edges. Props are welcome. Send the PNG and it gets converted to `public/avatars/<style>.webp` (576 × 864) and added to the gallery list.
 
@@ -57,6 +57,7 @@ Props are suggestions.
 - [x] Command & Conquer — `command-and-conquer`
 - [x] Fallout (Vault Boy) — `vault-boy`
 - [x] Ghost of Tsushima — `ghost-of-tsushima`
+- [x] Duke Nukem — `duke-nukem`
 
 ## Anime and manga
 
@@ -310,7 +311,7 @@ Added 2027-01-01, not made yet. His face and build in each game's look. An entry
 - [ ] Hitman (franchise)
 - [ ] Psychonauts (franchise)
 - [ ] Resident Evil 4
-- [ ] Killer7
+- [x] Killer7 — `killer7`
 - [ ] The Witcher (franchise)
 - [ ] Skyrim
 - [ ] SteamWorld (franchise)
