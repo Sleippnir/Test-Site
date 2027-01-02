@@ -9,12 +9,14 @@ import { EVERYDAY_AVATAR, OCCASIONS, startingAvatar } from "./avatar-occasions.t
 // never shifts an hour under the tests.
 process.env.TZ = "UTC"
 
-// Which portrait the page opens on at a local date and time (`month` is 1–12).
+// Which portrait the page opens on at a local date and time (`month` is 1–12),
+// as the occasion part of its file name: `occasion_night-owl_moonlit-night.webp`
+// reads as "night-owl", and the everyday `everyday_marco_….webp` as "marco".
 const portrait = (year: number, month: number, day: number, hour = 12, minute = 30) =>
   startingAvatar(new Date(year, month - 1, day, hour, minute))
     .split("/")
     .pop()!
-    .replace(".webp", "")
+    .split("_")[1]
 
 test("every rule's image exists", () => {
   for (const { name, image } of [{ name: "Everyday", image: EVERYDAY_AVATAR }, ...OCCASIONS]) {
