@@ -1,6 +1,6 @@
 # Gallery styles
 
-Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 268 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
+Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 270 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
 
 **Making one:** 1024 × 1536 (2:3), same head-and-shoulders framing as the everyday portrait (glasses, beard braid), important details away from the edges. Props are welcome. Send the PNG and it gets converted to `public/avatars/<category>_<source>_<content>.webp` (576 × 864) and added to the gallery list; names follow [naming.md](naming.md).
 
@@ -308,7 +308,7 @@ Added 2027-01-01; ticked entries are in the gallery. His face and build in each 
 - [x] Deep Rock Galactic — `game_deep-rock-galactic_dwarf-miner-lava`
 - [x] Bloodborne — `game_bloodborne_hunter-saw-cleaver`, plus an Astral Clocktower version — `game_bloodborne_astral-clocktower-throne`
 - [x] Like a Dragon (franchise) — `game_like-a-dragon_mini-4wd-hobby-shop` (replaced by a version with the extra fingers on the car hand fixed)
-- [ ] Elden Ring / Dark Souls (franchise)
+- [x] Elden Ring / Dark Souls (franchise) — `game_dark-souls_sun-tabard-praise-pose`
 - [x] Baldur's Gate 3 — `game_baldurs-gate-3_wizard-d20-spellbook`
 - [x] Cult of the Lamb — `game_cult-of-the-lamb_lamb-red-crown`
 - [x] Hitman (franchise) — `game_hitman_fiber-wire-red-tie`
@@ -318,13 +318,13 @@ Added 2027-01-01; ticked entries are in the gallery. His face and build in each 
 - [ ] The Witcher (franchise)
 - [x] Skyrim — `game_skyrim_dragonborn-iron-helmet`
 - [x] SteamWorld (franchise) — `game_steamworld_steambot-miner-pickaxe`
-- [x] Plants vs. Zombies (franchise) — `game_plants-vs-zombies_crazy-dave-saucepan`
+- [x] Plants vs. Zombies (franchise) — `game_plants-vs-zombies_crazy-dave-saucepan` (hands fixed 2027-01-02)
 - [x] Castlevania: Symphony of the Night — `game_castlevania-sotn_silver-hair-sword-moon`
 - [ ] Mega Man X3
 - [ ] Control
 - [x] Danganronpa (franchise) — `game_danganronpa_monokuma-trial-room`
 - [ ] Darkest Dungeon (franchise)
-- [x] Balatro (joker card) — `game_balatro_orchestrator-joker-card`
+- [x] Balatro (joker card) — `game_balatro_orchestrator-joker-card` (hands fixed 2027-01-02)
 - [ ] Dead Space (franchise)
 - [ ] Devil May Cry (franchise)
 - [ ] God of War (franchise)
@@ -337,7 +337,7 @@ Added 2027-01-01; ticked entries are in the gallery. His face and build in each 
 - [x] Mass Effect (franchise) — `game_mass-effect_n7-armor-omni-tool` (a 2:3 crop centered on him, from a 16:9 squad shot)
 - [ ] Monster Hunter (franchise)
 - [ ] Ōkami
-- [ ] PowerWash Simulator
+- [x] PowerWash Simulator — `game_powerwash-simulator_pressure-washer-peace-sign`
 - [x] Katamari (franchise) — `game_katamari_king-of-all-cosmos`
 - [ ] Warhammer 40,000 (franchise)
 - [x] inFAMOUS (franchise) — `game_infamous_karma-lightning`
