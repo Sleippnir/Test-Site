@@ -1,6 +1,6 @@
 # Gallery styles
 
-Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 278 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
+Art styles for the scroll-away gallery, the portraits the hero swaps to each time it is scrolled out of view. The goal is 50, ideally 100, so repeats are rare. **Now: 288 portraits in the gallery.** Each visitor already sees every portrait once before any repeats (`lib/portrait-gallery.ts`).
 
 **Making one:** 1024 × 1536 (2:3), same head-and-shoulders framing as the everyday portrait (glasses, beard braid), important details away from the edges. Props are welcome. Send the PNG and it gets converted to `public/avatars/<category>_<source>_<content>.webp` (576 × 864) and added to the gallery list; names follow [naming.md](naming.md).
 
@@ -223,7 +223,7 @@ Props are suggestions.
 
 Portraits from his Neapolitan side, companions to the Argentine ones (Fileteado porteño, Mafalda, El Eternauta, Patoruzú, Nippur de Lagash, Molina Campos, Quinquela Martín, Xul Solar, the historietas).
 
-- [ ] Carte napoletane — prop: a Re di Denari (King of Coins) card, with the flat woodcut colors and card frame
+- [x] Carte napoletane — the Re di Spade card, with the flat woodcut colors and card frame — `naples_carte-napoletane_re-di-spade`
 - [ ] Tombola / La Smorfia card — prop: one number and its illustrated figure
 - [ ] Pompeii fresco — prop: Pompeian red wall, in the manner of the Terentius Neo portrait
 - [ ] Neapolitan Baroque tenebrism (Caravaggio and Ribera in Naples) — prop: candle-lit darkness
@@ -231,10 +231,17 @@ Portraits from his Neapolitan side, companions to the Argentine ones (Fileteado 
 - [ ] Presepe napoletano terracotta figure — prop: a San Gregorio Armeno market stall
 - [ ] Capodimonte porcelain figurine
 - [ ] Maiolica tiles, like the Santa Chiara cloister
-- [ ] Pulcinella (commedia dell'arte) — prop: white smock, black half-mask, tall hat
-- [ ] 1950s Italian film poster, Totò era
+- [x] Pulcinella (commedia dell'arte) — white smock, black half-mask, tall hat, a mandolin and Vesuvius — `naples_pulcinella_mandolin-vesuvius`
+- [x] Totò era — a 1950s black-and-white film still, eating spaghetti — `naples_toto_spaghetti-film-still`
 - [ ] Quartieri Spagnoli mural — prop: sky-blue jersey (Naples and Argentina in one wall)
 - [ ] Neapolitan street-art portrait, in the manner of the city's large hyperreal murals
+- [x] Pizzaiuolo at the wood-fired oven — `naples_pizzaiuolo_dough-wood-oven`
+- [x] The Munaciello, the little monk of Neapolitan folklore — `naples_munaciello_hooded-lantern-hush`
+- [x] The Pazzariello, the street herald — `naples_pazzariello_plumed-hat-staff`
+- [x] Luca Cupiello building the presepe (*Natale in casa Cupiello*) — `naples_luca-cupiello_building-the-presepe`
+- [x] 'A cuccumella, coffee and a sfogliatella on a terrace — `naples_cuccumella_coffee-sfogliatella-terrace`
+- [x] San Gennaro, with the mitre and the reliquary — `naples_san-gennaro_mitre-reliquary`
+- [x] Napoli, 1987, in the Buitoni shirt at the stadium — `naples_napoli-1987_buitoni-shirt-stadium`
 
 Props that say Naples in any style: a red cornicello, a flip coffee pot (cuccuma), a pizza peel by a wood-fired oven, a Vespa, laundry lines across a vicolo, Vesuvius behind him.
 
